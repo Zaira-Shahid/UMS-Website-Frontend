@@ -9,16 +9,10 @@ import type { ComponentProps } from "react";
  * view (see components/ui/Defer.tsx). The server still renders their full HTML, so they look and read exactly the same before
  * and after; they just come alive a little later. This keeps the first seconds of the page free for painting.
  */
-const Ticker = dynamic(() => import("./ServicesTicker").then((m) => m.ServicesTicker));
 const Featured = dynamic(() => import("./FeaturedProjects").then((m) => m.FeaturedProjects));
 const Faq = dynamic(() => import("@/components/ui/FaqAccordion").then((m) => m.FaqAccordion));
 const Centre = dynamic(() => import("./ClientsCentre").then((m) => m.ClientsCentre));
 
-export const ServicesTickerIsland = () => (
-  <Defer>
-    <Ticker />
-  </Defer>
-);
 export const FeaturedProjectsIsland = () => (
   <Defer>
     <Featured />

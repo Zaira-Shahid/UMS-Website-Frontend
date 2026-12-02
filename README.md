@@ -34,9 +34,9 @@ Taken from a production build at 1440 px (desktop) and 390 px (phone). They are 
 
 ### Home
 
-| Our Services ticker | How We Deliver |
+| Our Services | How We Deliver |
 | --- | --- |
-| ![Our Services heading and the six-service ticker](docs/screenshots/home-services.webp) | ![How We Deliver, five steps](docs/screenshots/home-delivery.webp) |
+| ![Our Services heading and the service cards](docs/screenshots/home-services.webp) | ![How We Deliver, five steps](docs/screenshots/home-delivery.webp) |
 
 ![Featured Projects with slanted sector tabs and cards](docs/screenshots/home-projects.webp)
 
@@ -71,7 +71,7 @@ Taken from a production build at 1440 px (desktop) and 390 px (phone). They are 
 
 | Area | Routes |
 | --- | --- |
-| Home | `/` — hero with a living building and service chips, services ticker, How We Deliver, Featured Projects, Clients, Credentials, FAQ, quote band |
+| Home | `/` — hero with a living building and service chips, services (core offer + five cards), How We Deliver, Featured Projects, Clients, Credentials, FAQ, quote band |
 | About | `/about`, `/about/mission-values`, `/about/capabilities`, `/quality-safety-delivery` |
 | Services | `/services` and one page per discipline, `/services/[slug]` (six) |
 | Industries | `/industries` |
@@ -158,7 +158,7 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 - **Services — `content/services.ts` and `content/service-pages.ts`** (card line, intro, what is included, applications).
   Photos: save `public/images/services/<slug>/<role>.jpg` with roles `card`, `hero`, `included`, `app-1`, `app-2`. A file named
   like that replaces the stand-in automatically (`lib/service-images.ts`).
-- **Homepage text — `content/home.ts`** (ticker lines, delivery steps, FAQ).
+- **Homepage text — `content/home.ts`** (service card text, delivery steps, FAQ).
 - **Blog — `content/insights.ts`, `content/articles.ts`, `content/articles-company.ts`.** Each post gets a photo chosen from its
   service (`lib/blog-image.ts`).
 - **Team page — `content/team.ts`.** Set `showTeamPage = true` and add people (name, role, photo). Until then the page returns
@@ -180,11 +180,15 @@ Everything the company says about itself lives in `content/`. Edit the data, not
   in hidden tabs, and are off with reduced motion.
 - **If the hero artwork is replaced,** re-cut the masks and re-detect the node positions.
 
-### The services ticker
+### Our Services and Featured Projects
 
-`components/home/ServicesTicker.tsx` is a continuous loop of the six service cards (about 40 seconds a loop, `LOOP_S`). It pauses
-on hover, keyboard focus, off-screen and with the pause button; a touch drag takes over and the loop resumes 3 seconds later; with
-reduced motion it is a plain scrollable row. Card text and pictures: `sliderTitle`, `sliderLine` and `sliderArt` in `content/home.ts`.
+`components/home/ServicesSection.tsx` is plain server-rendered HTML: one large "Our core offer" card (Integrated MEP) and five
+discipline cards below it. Titles, lines, bullet points and chips: `sliderTitle`, `sliderLine`, `serviceBullets` and
+`integratedChips` in `content/home.ts`.
+
+`components/home/FeaturedProjects.tsx` shows up to five slanted photo panels per sector tab; one is open (tags, key figures and
+"View Case Study"), the others are folded. The open panel's year, tags and figures come from `featuredDetails` in `content/home.ts`
+and are **placeholders in [square brackets]** until real details are supplied; "Client: [Name]" is a placeholder too.
 
 ## How the Home page stays fast
 

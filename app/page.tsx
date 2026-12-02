@@ -5,7 +5,8 @@ import { Credentials } from "@/components/home/Credentials";
 import { Hero } from "@/components/home/Hero";
 import { HomeFaq } from "@/components/home/HomeFaq";
 import { HowWeDeliver } from "@/components/home/HowWeDeliver";
-import { FeaturedProjectsIsland, ServicesTickerIsland } from "@/components/home/islands";
+import { FeaturedProjectsIsland } from "@/components/home/islands";
+import { ServicesSection } from "@/components/home/ServicesSection";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { homeFaqs } from "@/content/home";
 import { site } from "@/content/site";
@@ -50,7 +51,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <ServicesTickerIsland />
+      <ServicesSection />
       <Defer>
         <HowWeDeliver />
       </Defer>

@@ -92,12 +92,11 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
 - [ ] High-resolution versions of the pack artwork: hero building (desktop and mobile), `services/hvac.png`,
   `services/fire-fighting.png`, `delivery/01 to 05`, `sections/*`. The mobile hero has a faint top edge; the
   `wireframe-building-projects.png` has a small artefact at its bottom-left.
-- [ ] Artwork missing for Plumbing, Electrical & ELV, Integrated MEP and Pools & Fountains in the homepage services slider
-  (a large icon tile is shown instead)
 - [ ] **Hero artwork:** the "click a chip to highlight a system" overlays were cut from the current hero images by colour. If you
       supply new or higher-resolution hero artwork, tell the developer so the overlays can be cut again
-- [ ] **Services ticker pictures:** only HVAC and Fire Fighting have an illustration; the other four show their icon in the same
-      picture frame until artwork is supplied
+- [ ] **Home page Featured Projects panels:** the year, services tags, key figures (beds, floors, kVA and so on) and "Client: [Name]"
+      are placeholders in [square brackets] (`featuredDetails` in `content/home.ts`). Send the real details per project. Panels for
+      projects without a stock photo use the small profile picture, which is soft at this size
 - [ ] **Official logo (vector):** the site uses the official PNG that is on https://umss.pk (`img/logo.png`, 668 x 203, now at
       `public/brand/ums-logo-official.png`). Send the original SVG or a larger PNG if one exists, so it stays sharp on large screens
 - [ ] Confirm the brand colours: blue `#1BA6E8` (used for accents and large headings; buttons and small text use a deeper
