@@ -79,6 +79,8 @@ export interface FeaturedDetail {
   year: string;
   tags: string[];
   stats: { value: string; label: string }[];
+  /** One line of description, shown on the card view. */
+  blurb: string;
 }
 export const featuredDetails: Record<string, FeaturedDetail> = {
   "buch-international-hospital": {
@@ -89,6 +91,7 @@ export const featuredDetails: Record<string, FeaturedDetail> = {
       { value: "[600]", label: "TR cooling" },
       { value: "[14]", label: "Months" },
     ],
+    blurb: "[Full MEP incl. OT clean-room HVAC and sprinklers.]",
   },
   "lady-reading-hospital": {
     year: "[2023]",
@@ -98,6 +101,7 @@ export const featuredDetails: Record<string, FeaturedDetail> = {
       { value: "[12]", label: "OT clean rooms" },
       { value: "[2,000]", label: "kVA power" },
     ],
+    blurb: "[HVAC and fire protection, new surgical block.]",
   },
 };
 export const featuredDefaults: FeaturedDetail = {
@@ -108,6 +112,7 @@ export const featuredDefaults: FeaturedDetail = {
     { value: "[00]", label: "Area" },
     { value: "[00]", label: "Months" },
   ],
+  blurb: "[Short project description.]",
 };
 
 /** Homepage FAQ (mockup 07). The answers describe how the site works and make no claims about UMS. */

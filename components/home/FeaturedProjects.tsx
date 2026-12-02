@@ -22,6 +22,7 @@ const MAX_PANELS = 5;
 export function FeaturedProjects() {
   const [sector, setSector] = useState(0);
   const [open, setOpen] = useState(0);
+  const [view, setView] = useState<"cards" | "panels">("panels");
   // A fixed id, not useId: this section hydrates late (components/ui/Defer.tsx), and useId would not match the server's HTML.
   const id = "featured-projects";
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -30,7 +31,8 @@ export function FeaturedProjects() {
   const moreTabs = useScrollRow(tabList, sector);
   const industry = featuredSectors[sector].industry;
   const sectorLabel = featuredSectors[sector].label;
-  const shown = projects.filter((p) => p.sector === industry).slice(0, MAX_PANELS);
+  const inSector = projects.filter((p) => p.sector === industry);
+  const shown = inSector.slice(0, MAX_PANELS);
 
   const choose = (to: number) => {
     setSector(to);
@@ -86,13 +88,36 @@ export function FeaturedProjects() {
           <span aria-hidden className="w-[var(--wrap-pad)] shrink-0 lg:hidden" />
         </div>
 
+        <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-navy" role="group" aria-label="Layout">
+          <span className="text-muted">View:</span>
+          {(["panels", "cards"] as const).map((v) => (
+            <button
+              key={v}
+              type="button"
+              aria-pressed={view === v}
+              onClick={() => setView(v)}
+              className={cn("border px-3 py-1 capitalize transition-colors", view === v ? "border-blue-700 bg-blue-700 text-white" : "border-blue-700/40 hover:border-blue-700")}
+            >
+              {v}
+            </button>
+          ))}
+        </div>
+
         <div id={`${id}-panel`} role="tabpanel" aria-labelledby={`${id}-tab-${sector}`} className="mt-8 lg:mt-10">
           {shown.length === 0 ? (
             <p className="rounded-card border border-border bg-white px-6 py-10 text-center text-muted">
               Projects in this sector will be listed here. See all projects below.
             </p>
+          ) : view === "cards" ? (
+            <ul className="grid gap-5 lg:grid-cols-2">
+              {inSector.slice(0, 2).map((p) => (
+                <li key={p.slug} className="flex">
+                  <ProjectCard project={p} sectorLabel={sectorLabel} />
+                </li>
+              ))}
+            </ul>
           ) : (
-            <ul className="flex flex-col gap-2 lg:h-[29rem] lg:flex-row lg:gap-0 lg:[--sl:3.5rem]">
+            <ul className="flex flex-col gap-2 lg:h-[29rem] lg:flex-row lg:gap-0 lg:[--sl:4rem]">
               {shown.map((p, i) => (
                 <li
                   key={p.slug}
@@ -121,6 +146,54 @@ export function FeaturedProjects() {
         </div>
       </div>
     </section>
+  );
+}
+
+function ProjectCard({ project: p, sectorLabel }: { project: Project; sectorLabel: string }) {
+  const stock = featuredGallery[p.slug]?.[0];
+  const photo = stock ?? p.image;
+  const d = featuredDetails[p.slug] ?? featuredDefaults;
+  return (
+    <article
+      aria-label={p.name}
+      className="relative isolate flex min-h-[26rem] w-full overflow-hidden bg-navy-950 text-white lg:[clip-path:polygon(2.5rem_0,100%_0,100%_100%,0_100%,0_2.5rem)]"
+    >
+      <Image src={photo.src} alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="-z-20 object-cover" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-r from-navy-950 via-navy-950/85 to-navy-950/10 max-lg:bg-gradient-to-t max-lg:from-navy-950/95 max-lg:via-navy-950/75 max-lg:to-navy-950/30" />
+      {stock && <p className="absolute bottom-3 right-4 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
+      <div className="flex max-w-[34rem] flex-col justify-center gap-3 p-6 lg:pl-12 lg:pr-6">
+        <p className="w-fit bg-sky-300 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-navy-950">
+          {sectorLabel} · Completed {d.year}
+        </p>
+        <h3 className="font-heading text-[clamp(1.75rem,1.1rem+1.6vw,2.75rem)] font-extrabold leading-[1.05] text-white">{p.name}</h3>
+        <p className="text-[1.0625rem] text-white/90">
+          {p.city ? `${p.city} · ` : ""}Client: [Name]
+        </p>
+        {d.tags.length > 0 && (
+          <ul aria-label="Services" className="flex flex-wrap gap-2">
+            {d.tags.map((t) => (
+              <li key={t} className="border border-white/35 bg-white/10 px-2.5 py-0.5 text-[0.8125rem] font-medium">
+                {t}
+              </li>
+            ))}
+          </ul>
+        )}
+        <dl className="mt-1 flex gap-5">
+          {d.stats.map((s) => (
+            <div key={s.label} className="border-l-[3px] border-blue pl-3">
+              <dd className="font-heading text-2xl font-bold leading-none">{s.value}</dd>
+              <dt className="mt-1 text-[0.8125rem] text-white/80">{s.label}</dt>
+            </div>
+          ))}
+        </dl>
+        <p className="text-[0.9375rem] text-white/90">{d.blurb}</p>
+        <div className="mt-1">
+          <SlantedButton href={`/projects/${p.slug}`} className="py-2.5">
+            View Case Study →
+          </SlantedButton>
+        </div>
+      </div>
+    </article>
   );
 }
 
@@ -159,7 +232,7 @@ function ProjectPanel({
         aria-hidden
         className={cn(
           "absolute inset-0 -z-10 transition-colors duration-500",
-          active ? "bg-gradient-to-t from-navy-950/95 via-navy-950/60 to-navy-950/30" : "bg-navy-950/65 group-hover:bg-navy-950/45",
+          active ? "bg-gradient-to-t from-navy-950/95 via-navy-950/55 to-navy-950/20" : "bg-gradient-to-t from-navy-950/90 via-navy-950/55 to-navy-950/25 group-hover:from-navy-950/75",
         )}
       />
 
