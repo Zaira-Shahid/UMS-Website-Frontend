@@ -3,9 +3,16 @@
 Corporate website for **UMS**, an MEP contractor for complex buildings, with offices in **Islamabad** and **Lahore**.
 Six disciplines, one coordinated delivery: Integrated MEP, HVAC, Fire Fighting, Plumbing, Electrical & ELV, and Pools & Fountains.
 
-**Live site:** https://ums-website-frontend.vercel.app/ · deployed on Vercel from `main` · latest release `v1.3.2`
+**Live site:** https://ums-website-frontend.vercel.app/ · deployed on Vercel from `main` · latest release `v1.4.0`
 
 ![UMS home page: hero with the living building and service chips](docs/screenshots/home-hero.webp)
+
+**Highlights**
+
+- Mockup-exact, mobile-first design: slanted sector tabs and project panels, a core-offer card plus five service cards, a clean footer.
+- Fast Home page: server-rendered header and services, sections that hydrate only when needed (Lighthouse mobile about 87 / 97).
+- Honest content: only confirmed facts are shown, and a field without data is hidden, never invented.
+- Built-in AI assistant, quote / contact / careers forms with spam protection, site search (Ctrl+K), sitemap and structured data.
 
 ---
 
@@ -30,7 +37,8 @@ Six disciplines, one coordinated delivery: Integrated MEP, HVAC, Fire Fighting, 
 
 ## Screenshots
 
-Taken from a production build at 1440 px (desktop) and 390 px (phone). They are in `docs/screenshots/`.
+Taken from a production build at 1440 px (desktop) and 390 px (phone). They are in `docs/screenshots/`; the Home ones show the
+v1.4.0 design.
 
 ### Home
 
@@ -38,7 +46,9 @@ Taken from a production build at 1440 px (desktop) and 390 px (phone). They are 
 | --- | --- |
 | ![Our Services heading and the service cards](docs/screenshots/home-services.webp) | ![How We Deliver, five steps](docs/screenshots/home-delivery.webp) |
 
-![Featured Projects with slanted sector tabs and cards](docs/screenshots/home-projects.webp)
+| Featured Projects (hover opens a panel) | Footer |
+| --- | --- |
+| ![Featured Projects: slanted sector tabs and expanding panels](docs/screenshots/home-projects.webp) | ![Footer with intro, quote button and four columns](docs/screenshots/home-footer.webp) |
 
 ### Inner pages
 
@@ -50,7 +60,7 @@ Taken from a production build at 1440 px (desktop) and 390 px (phone). They are 
 | --- | --- |
 | ![Projects page with sector filters](docs/screenshots/projects.webp) | ![Blog index](docs/screenshots/blog.webp) |
 
-| Request a Quote | Phone (390 px) |
+| Request a Quote | Phone (390 px): Featured Projects |
 | --- | --- |
 | ![Request a quote form](docs/screenshots/quote.webp) | <img src="docs/screenshots/mobile-home.webp" alt="Home page on a phone" width="260"> |
 
@@ -151,8 +161,9 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 - **Projects — `content/projects.ts`.** The 37 projects from the company profile (name, place, client, consultant, contractors,
   and the picture in `public/images/projects/real/`). A project has a sector only when its name says what kind of building it
   is; the others appear under "More Projects". Nothing else is stated about a project (no scope, dates or values). The sitemap,
-  search, assistant and structured data all read this one list. The home page Featured Projects cards use their own stock photos
-  (`featuredGallery` in `content/home.ts`), labelled "Illustrative imagery".
+  search, assistant and structured data all read this one list. The home page Featured Projects panels use the project's profile
+  picture, except Buch International Hospital and Lady Reading Hospital, which use stock photos (`featuredGallery` in
+  `content/home.ts`) labelled "Illustrative imagery".
 - **Clients — `content/clients.ts`.** An entry shows only with `verified: true` and a logo file in `public/images/clients/`.
   With no verified clients the whole homepage section is hidden.
 - **Services — `content/services.ts` and `content/service-pages.ts`** (card line, intro, what is included, applications).
@@ -179,6 +190,14 @@ Everything the company says about itself lives in `content/`. Edit the data, not
   in `content/hero-fx.ts` (separate sets for desktop and mobile). Effects start after the page has loaded, pause off-screen and
   in hidden tabs, and are off with reduced motion.
 - **If the hero artwork is replaced,** re-cut the masks and re-detect the node positions.
+
+### Footer
+
+`components/layout/Footer.tsx`: a top row (official logo on a white badge, one-line intro from `site.description`, "Have a project
+in mind?" and Request a Quote), then Company, Services, Offices and Contact columns, and a bottom bar (© current year, Privacy
+Policy, Sitemap). On phones and tablets the columns are accordions (`FooterColumn.tsx`). Offices, phone and email come from
+`content/site.ts`; WhatsApp, Get Directions and the social icons appear only once set there. The bottom bar carries
+`data-footer-bar`, which the chat button uses to lift itself above the bar.
 
 ### Our Services and Featured Projects
 
@@ -239,7 +258,7 @@ caps the body size, rate-limits per IP, drops honeypot hits and validates with t
 
 Work on `main`, pull with rebase before each push, and commit after every logical piece once lint, type check and build pass
 (Conventional Commits: `feat`, `fix`, `docs`, `refactor`, `perf`, `chore`). Never force-push, never move a published tag. No AI
-or tool attribution in commits, tags or files. Releases are tagged `vX.Y.Z` (latest: `v1.3.2`); the original build phases are
+or tool attribution in commits, tags or files. Releases are tagged `vX.Y.Z` (latest: `v1.4.0`); the original build phases are
 tagged `final-phase-F1` to `final-phase-F6`.
 
 ## Troubleshooting
