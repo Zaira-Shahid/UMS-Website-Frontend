@@ -94,9 +94,35 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
   `wireframe-building-projects.png` has a small artefact at its bottom-left.
 - [ ] **Hero artwork:** the "click a chip to highlight a system" overlays were cut from the current hero images by colour. If you
       supply new or higher-resolution hero artwork, tell the developer so the overlays can be cut again
-- [ ] **Home page Featured Projects panels:** the year, services tags, key figures (beds, floors, kVA and so on) and "Client: [Name]"
-      are placeholders in [square brackets] (`featuredDetails` in `content/home.ts`). Send the real details per project. Panels for
-      projects without a stock photo use the small profile picture, which is soft at this size
+- [ ] **Home page Featured Projects panels** show only what `content/projects.ts` holds (sector, name, city, client, consultant);
+      a field the data does not have is hidden, never invented. For **every** featured project below these are still missing:
+      **completion year, status (completed / ongoing), services provided (tags), up to three key figures (for example beds,
+      floors, kVA, months) and a one-line description.** Extra missing fields per project are listed after its name:
+  - Healthcare:
+    - Buch International Hospital
+    - Lady Reading Hospital
+    - Peshawar General Hospital
+    - 500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital
+    - Sahiwal International Hospital, consultant
+  - Commercial & Retail:
+    - Elanza Mall
+    - Mall of Sargodha
+    - D8 Mall Gulberg
+    - Gulberg Mall and Signature Living, city
+    - Centro Commercial Eighteen
+  - Residential:
+    - The Garden Residencia, city
+    - CGGC Apartment Building at Eighteen
+    - Mint Properties Apartments
+    - Rhodium Apartment Building
+  - Institutional:
+    - Islamabad High Court
+    - Pakistan Cricket Board House
+    - Conference Hall and Office Block at Prime Minister House
+    - Philippine Embassy
+    - Turkish Embassy Staff Lodges
+      Pictures: Buch International Hospital and Lady Reading Hospital show stock photos labelled "Illustrative imagery"; every
+      other panel uses the small profile picture (about 270 px wide), which is soft at panel size. Send larger project photos.
 - [ ] **Official logo (vector):** the site uses the official PNG that is on https://umss.pk (`img/logo.png`, 668 x 203, now at
       `public/brand/ums-logo-official.png`). Send the original SVG or a larger PNG if one exists, so it stays sharp on large screens
 - [ ] Confirm the brand colours: blue `#1BA6E8` (used for accents and large headings; buttons and small text use a deeper

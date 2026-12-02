@@ -186,9 +186,11 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 discipline cards below it. Titles, lines, bullet points and chips: `sliderTitle`, `sliderLine`, `serviceBullets` and
 `integratedChips` in `content/home.ts`.
 
-`components/home/FeaturedProjects.tsx` shows up to five slanted photo panels per sector tab; one is open (tags, key figures and
-"View Case Study"), the others are folded. The open panel's year, tags and figures come from `featuredDetails` in `content/home.ts`
-and are **placeholders in [square brackets]** until real details are supplied; "Client: [Name]" is a placeholder too.
+`components/home/FeaturedProjects.tsx` is a row of slanted photo panels (up to five per sector tab). One panel is wide and shows
+the sector, name, city, client, consultant and a case-study button; the others are narrow. Hovering, focusing or tapping a narrow
+one opens it in the first position. It shows only what `content/projects.ts` holds: a year, status, services list, key figures or
+description appear once those exist in the data (see `CONTENT_TO_VERIFY.md`); nothing is made up. On phones it is one card with
+a row of chips.
 
 ## How the Home page stays fast
 

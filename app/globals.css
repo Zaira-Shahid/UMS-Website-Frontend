@@ -549,6 +549,22 @@ label[for],
   }
 }
 
+/* Featured Projects: the text of a panel that has just opened fades in once the panel is mostly open. */
+@keyframes fp-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+.fp-in {
+  animation: fp-in 0.35s ease-out 0.2s both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fp-in {
+    animation: none;
+  }
+}
+
 /* Clients row: the list is duplicated, so moving it by half its width loops seamlessly */
 @keyframes clients-scroll {
   to {

@@ -70,51 +70,6 @@ export const featuredGallery: Record<string, { src: string; width: number; heigh
   ],
 };
 
-/**
- * Featured Projects panels: the detail lines shown on the open panel. Everything in [square brackets] is a PLACEHOLDER from the
- * design reference (UMS Featured Projects — improved section reference.pdf) and has to be replaced with confirmed details
- * (see CONTENT_TO_VERIFY.md). A project without an entry here shows `featuredDefaults`.
- */
-export interface FeaturedDetail {
-  year: string;
-  tags: string[];
-  stats: { value: string; label: string }[];
-  /** One line of description, shown on the card view. */
-  blurb: string;
-}
-export const featuredDetails: Record<string, FeaturedDetail> = {
-  "buch-international-hospital": {
-    year: "[2024]",
-    tags: ["HVAC", "Fire Fighting", "Electrical & ELV", "Plumbing"],
-    stats: [
-      { value: "[250]", label: "Beds" },
-      { value: "[600]", label: "TR cooling" },
-      { value: "[14]", label: "Months" },
-    ],
-    blurb: "[Full MEP incl. OT clean-room HVAC and sprinklers.]",
-  },
-  "lady-reading-hospital": {
-    year: "[2023]",
-    tags: ["HVAC", "Fire Fighting", "Medical Gases"],
-    stats: [
-      { value: "[8]", label: "Floors" },
-      { value: "[12]", label: "OT clean rooms" },
-      { value: "[2,000]", label: "kVA power" },
-    ],
-    blurb: "[HVAC and fire protection, new surgical block.]",
-  },
-};
-export const featuredDefaults: FeaturedDetail = {
-  year: "[Year]",
-  tags: [],
-  stats: [
-    { value: "[00]", label: "Floors" },
-    { value: "[00]", label: "Area" },
-    { value: "[00]", label: "Months" },
-  ],
-  blurb: "[Short project description.]",
-};
-
 /** Homepage FAQ (mockup 07). The answers describe how the site works and make no claims about UMS. */
 export const homeFaqs = [
   { question: "What services does UMS provide?", answer: "UMS provides integrated MEP, HVAC, fire protection, plumbing, electrical & ELV, and pools & fountains services." },
