@@ -56,10 +56,10 @@ export function ServicesSection() {
         </article>
 
         {/* The five disciplines */}
-        <ul className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+        <ul className="mt-5 grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
           {serviceCardOrder.map((slug) => (
             <li key={slug} className="flex">
-              <article className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-[#dce7f1] bg-white shadow-card transition-shadow duration-200 hover:shadow-lg">
+              <article className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-[#dce7f1] bg-white shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0">
                 <div className="relative h-[120px] shrink-0 overflow-hidden bg-[#e4eef7] lg:h-[110px] xl:h-[130px]">
                   <Image src={`/images/services/${slug}/card.jpg`} alt="" fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                 </div>
