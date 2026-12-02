@@ -9,8 +9,11 @@ import type { FaqItem } from "@/types";
  * Accordion of white rounded cards (mockup 07): the open one shows a divider, the answer and a minus; closed ones a
  * plus. One panel open at a time. Up/Down/Home/End move between questions. The page emits any FAQPage JSON-LD.
  */
-export function FaqAccordion({ faqs, className }: { faqs: readonly FaqItem[]; className?: string }) {
-  const base = useId();
+export function FaqAccordion({ faqs, className, idBase }: { faqs: readonly FaqItem[]; className?: string; idBase?: string }) {
+  // useId depends on where the component sits in the tree, and a section whose hydration is deferred sits differently on the
+  // client than in the server's HTML. Such sections pass a fixed `idBase` so the ids always match.
+  const auto = useId();
+  const base = idBase ?? auto;
   const [open, setOpen] = useState<number | null>(0);
   const buttons = useRef<(HTMLButtonElement | null)[]>([]);
 

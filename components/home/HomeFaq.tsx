@@ -27,7 +27,7 @@ export function HomeFaq() {
           />
         </div>
 
-        <FaqAccordionIsland faqs={homeFaqs} className="lg:pt-2" />
+        <FaqAccordionIsland idBase="home-faq" faqs={homeFaqs} className="lg:pt-2" />
       </div>
     </section>
   );
