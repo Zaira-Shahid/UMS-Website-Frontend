@@ -9,7 +9,7 @@ Six disciplines, one coordinated delivery: Integrated MEP, HVAC, Fire Fighting, 
 
 **Highlights**
 
-- Mockup-exact, mobile-first design: slanted sector tabs and project panels, a core-offer card plus five service cards, a clean footer.
+- Mockup-exact, mobile-first design: slanted sector tabs and project panels, a core-offer card plus five service cards.
 - Fast Home page: server-rendered header and services, sections that hydrate only when needed (Lighthouse mobile about 87 / 97).
 - Honest content: only confirmed facts are shown, and a field without data is hidden, never invented.
 - Built-in AI assistant, quote / contact / careers forms with spam protection, site search (Ctrl+K), sitemap and structured data.
@@ -48,7 +48,7 @@ v1.4.0 design.
 
 | Featured Projects (hover opens a panel) | Footer |
 | --- | --- |
-| ![Featured Projects: slanted sector tabs and expanding panels](docs/screenshots/home-projects.webp) | ![Footer with intro, quote button and four columns](docs/screenshots/home-footer.webp) |
+| ![Featured Projects: slanted sector tabs and expanding panels](docs/screenshots/home-projects.webp) | ![Footer with logo, four columns and bottom bar](docs/screenshots/home-footer.webp) |
 
 ### Inner pages
 
@@ -193,11 +193,11 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 
 ### Footer
 
-`components/layout/Footer.tsx`: a top row (official logo on a white badge, one-line intro from `site.description`, "Have a project
-in mind?" and Request a Quote), then Company, Services, Offices and Contact columns, and a bottom bar (© current year, Privacy
-Policy, Sitemap). On phones and tablets the columns are accordions (`FooterColumn.tsx`). Offices, phone and email come from
-`content/site.ts`; WhatsApp, Get Directions and the social icons appear only once set there. The bottom bar carries
-`data-footer-bar`, which the chat button uses to lift itself above the bar.
+`components/layout/Footer.tsx`: the dark navy footer from mockup 09. Left: the official logo on a white badge, "Ultimate Mechanical
+Solutions", social icons and the building illustration; then Explore, Services, Offices and Contact Us columns separated by thin
+cyan lines, and a bottom bar with the company name and Privacy Policy. Offices and links come from `content/site.ts`; social
+icons, Get Directions and WhatsApp appear only once set there. The bottom bar carries `data-footer-bar`, which the chat button
+uses to lift itself above the bar.
 
 ### Our Services and Featured Projects
 
