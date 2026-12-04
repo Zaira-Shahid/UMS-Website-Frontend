@@ -2,6 +2,7 @@
 
 import Image from "@/components/ui/StaticImage";
 import { useRouter } from "next/navigation";
+import { ChevronLeft, ChevronRight } from "@/components/ui/lucide";
 import { useEffect, useRef, useState, type CSSProperties, type KeyboardEvent, type PointerEvent } from "react";
 import { SectionTitle } from "@/components/ui/SectionTitle";
 import { SlantedButton, SlantedTab } from "@/components/ui/Slanted";
@@ -64,6 +65,13 @@ export function FeaturedProjects() {
   const open = (slug: string) => {
     cancelIntent();
     setOpenSlug(slug);
+  };
+
+  /** Previous and next arrows: the neighbouring project, round the ends. */
+  const step = (by: number) => {
+    const list = current.list;
+    const i = list.findIndex((p) => p.slug === openSlug);
+    open(list[(i + by + list.length) % list.length].slug);
   };
 
   const choose = (to: number) => {
@@ -199,9 +207,30 @@ export function FeaturedProjects() {
               </ul>
             )}
           </div>
+
+          {/* Arrows and dots: change the project by clicking. The order of the strips never changes. */}
+          {current.list.length > 1 && (
+            <div className="mt-4 flex items-center justify-center gap-3">
+              <button type="button" aria-label="Previous project" onClick={() => step(-1)} className={arrow}>
+                <ChevronLeft aria-hidden className="size-5" />
+              </button>
+              <ul className="flex items-center gap-1" aria-label="Choose a project">
+                {current.list.map((p) => (
+                  <li key={p.slug}>
+                    <button type="button" aria-label={`Show ${p.name}`} aria-current={p.slug === openSlug ? "true" : undefined} onClick={() => open(p.slug)} className="group/dot flex size-7 items-center justify-center focus-visible:outline-2 focus-visible:outline-blue">
+                      <span aria-hidden className={cn("h-2.5 rounded-full transition-all motion-reduce:transition-none", p.slug === openSlug ? "w-6 bg-blue-700" : "w-2.5 bg-blue-700/30 group-hover/dot:bg-blue-700/60")} />
+                    </button>
+                  </li>
+                ))}
+              </ul>
+              <button type="button" aria-label="Next project" onClick={() => step(1)} className={arrow}>
+                <ChevronRight aria-hidden className="size-5" />
+              </button>
+            </div>
+          )}
         </div>
 
-        <div className="mt-8 flex justify-center lg:mt-10">
+        <div className="mt-6 flex justify-center lg:mt-8">
           <SlantedButton href="/projects" variant="outline" className="px-14">
             View All Projects
           </SlantedButton>
@@ -210,6 +239,8 @@ export function FeaturedProjects() {
     </section>
   );
 }
+
+const arrow = "flex size-10 items-center justify-center rounded-full border border-blue-700 bg-white text-blue-700 transition-colors hover:bg-blue-700 hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue";
 
 /** What the open project shows: only data the project actually has. */
 function Details({ project: p, sectorLabel }: { project: Project; sectorLabel: string }) {
