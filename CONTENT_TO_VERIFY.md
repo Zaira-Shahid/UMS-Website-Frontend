@@ -178,6 +178,11 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
 
 ## 8. Wording to approve
 
+- [ ] **Three new blog articles** (`content/articles-seo.ts`): fire sprinklers, fire hose reels vs hydrants, concealed
+      plumbing fixtures. General technical guidance that cites NFPA 13, NFPA 25, EN 671 and the fire safety provisions of the
+      Building Code of Pakistan: please have an engineer check them
+- [ ] **Industries page** (`content/industries.ts`): new challenges and disciplines for each of the six sectors
+
 - [ ] **About page, "More About UMS":** four new paragraphs (`content/about.ts`, `moreAbout`). "Mission & Values" quotes the
       company profile, while the Mission & Values page itself still shows general placeholder wording and values (Precision,
       Safety, Integrity, Collaboration, Reliability, Craft); say whether that page should show the profile's mission, vision and

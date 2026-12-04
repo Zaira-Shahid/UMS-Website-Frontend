@@ -1,4 +1,4 @@
-import type { InsightCategory, InsightSection, ServiceSlug } from "@/types";
+import type { FaqItem, InsightCategory, InsightSection, ServiceSlug } from "@/types";
 
 /**
  * Insight articles: general technical knowledge about building services. They are written in the third person
@@ -14,6 +14,8 @@ export interface Article {
   /** Intro paragraph shown above the first heading. */
   intro: string;
   sections: InsightSection[];
+  metaDescription?: string;
+  faqs?: FaqItem[];
 }
 
 export const articles: Article[] = [

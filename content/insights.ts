@@ -1,6 +1,7 @@
 import type { Insight, InsightCategory } from "@/types";
 import { articles } from "./articles";
 import { companyArticles } from "./articles-company";
+import { seoArticles } from "./articles-seo";
 
 /** The only attribution used on posts. There are no personal authors and no publication dates. */
 export const insightAuthor = "UMS Engineering Team";
@@ -36,7 +37,12 @@ export const insightCategories: { slug: InsightCategory; name: string; summary: 
 const words = (text: string) => text.trim().split(/\s+/).length;
 
 /** The articles, with reading time computed from the text. */
-export const insights: Insight[] = [...companyArticles, ...articles].map((a) => {
-  const total = words(a.intro) + a.sections.reduce((n, s) => n + s.body.reduce((m, b) => m + words(b), 0), 0);
+const all = (list: string[]) => list.reduce((n, t) => n + words(t), 0);
+
+export const insights: Insight[] = [...seoArticles, ...companyArticles, ...articles].map((a) => {
+  const total =
+    words(a.intro) +
+    a.sections.reduce((n, s) => n + all(s.body) + (s.sub ?? []).reduce((m, x) => m + words(x.heading) + all(x.body), 0), 0) +
+    all((a.faqs ?? []).flatMap((f) => [f.question, f.answer]));
   return { ...a, readingMinutes: Math.max(1, Math.round(total / 200)) };
 });

@@ -130,7 +130,10 @@ export type InsightCategory = "company" | "our-work" | "safety-compliance" | "me
 
 export interface InsightSection {
   heading: string;
+  /** Paragraphs; internal links may be written as [text](/path). */
   body: string[];
+  /** Sub-sections (H3). */
+  sub?: { heading: string; body: string[] }[];
 }
 
 export interface Insight {
@@ -143,6 +146,10 @@ export interface Insight {
   /** Opening paragraph, shown above the first heading. */
   intro: string;
   sections: InsightSection[];
+  /** Meta description, where it differs from the excerpt. */
+  metaDescription?: string;
+  /** Questions shown at the end of the article and described as an FAQPage. */
+  faqs?: FaqItem[];
 }
 
 export type CareerType = "Full-time" | "Contract";

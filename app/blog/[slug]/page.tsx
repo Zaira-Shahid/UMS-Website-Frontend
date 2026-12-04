@@ -5,6 +5,8 @@ import { ArrowRight } from "@/components/ui/lucide";
 import { InsightRow } from "@/components/insights/InsightRow";
 import { ReadingProgress } from "@/components/insights/ReadingProgress";
 import { CenterTitle } from "@/components/ui/CenterTitle";
+import { CtaBar } from "@/components/ui/CtaBar";
+import { quoteHref } from "@/content/navigation";
 import { blogImage } from "@/lib/blog-image";
 import { PageBanner } from "@/components/ui/PageBanner";
 import { SideToc } from "@/components/ui/SideToc";
@@ -27,11 +29,29 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const path = `/blog/${a.slug}`;
   return {
     title: a.title,
-    description: a.excerpt,
+    description: a.metaDescription ?? a.excerpt,
     alternates: { canonical: path },
-    openGraph: { images: ogImages, type: "article", siteName: `${site.name} — ${site.fullName}`, title: `${a.title} | ${site.name}`, description: a.excerpt, url: path },
-    twitter: { card: "summary_large_image", images: [ogImage.url], title: `${a.title} | ${site.name}`, description: a.excerpt },
+    openGraph: { images: ogImages, type: "article", siteName: `${site.name} — ${site.fullName}`, title: `${a.title} | ${site.name}`, description: a.metaDescription ?? a.excerpt, url: path },
+    twitter: { card: "summary_large_image", images: [ogImage.url], title: `${a.title} | ${site.name}`, description: a.metaDescription ?? a.excerpt },
   };
+}
+
+/** Article paragraphs, with [text](/path) turned into internal links. */
+function Paragraphs({ list }: { list: string[] }) {
+  return list.map((p, i) => (
+    <p key={i} className="mt-4 text-[1.0625rem] leading-relaxed text-navy">
+      {p.split(/(\[[^\]]+\]\(\/[^)]*\))/).map((part, k) => {
+        const m = part.match(/^\[([^\]]+)\]\((\/[^)]*)\)$/);
+        return m ? (
+          <Link key={k} href={m[2]} className="font-semibold text-blue-700 underline underline-offset-2 hover:text-navy">
+            {m[1]}
+          </Link>
+        ) : (
+          part
+        );
+      })}
+    </p>
+  ));
 }
 
 export default async function InsightPage({ params }: { params: Promise<Params> }) {
@@ -40,7 +60,7 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
 
   const category = insightCategories.find((c) => c.slug === a.category);
   const url = absoluteUrl(`/blog/${a.slug}`);
-  const toc = a.sections.map((s) => ({ id: headingId(s.heading), label: s.heading }));
+  const toc = [...a.sections.map((s) => ({ id: headingId(s.heading), label: s.heading })), ...(a.faqs ? [{ id: "faq", label: "Frequently asked questions" }] : [])];
   const related = relatedInsights(a);
   const relatedServices = a.services.map((s) => serviceBySlug(s)).filter((s) => !!s);
 
@@ -50,7 +70,7 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
       "@context": "https://schema.org",
       "@type": "Article",
       headline: a.title,
-      description: a.excerpt,
+      description: a.metaDescription ?? a.excerpt,
       mainEntityOfPage: url,
       author: { "@type": "Organization", name: insightAuthor },
       publisher: organizationRef,
@@ -65,6 +85,9 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
         { "@type": "ListItem", position: 3, name: a.title, item: url },
       ],
     },
+    ...(a.faqs
+      ? [{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: a.faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })) }]
+      : []),
   ];
 
   return (
@@ -100,13 +123,32 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
                     {s.heading}
                   </h2>
                   <span aria-hidden className="mt-2 block h-1 w-14 rounded bg-blue" />
-                  {s.body.map((p, i) => (
-                    <p key={i} className="mt-4 text-[1.0625rem] leading-relaxed text-navy">
-                      {p}
-                    </p>
+                  <Paragraphs list={s.body} />
+                  {s.sub?.map((x) => (
+                    <div key={x.heading}>
+                      <h3 className="mt-6 text-[1.3125rem] font-bold text-navy">{x.heading}</h3>
+                      <Paragraphs list={x.body} />
+                    </div>
                   ))}
                 </section>
               ))}
+              {a.faqs && (
+                <section id="faq" aria-labelledby="faq-h" className="scroll-mt-32">
+                  <h2 id="faq-h" className="mt-10 text-[1.625rem] font-extrabold text-navy sm:text-[2rem]">
+                    Frequently asked questions
+                  </h2>
+                  <span aria-hidden className="mt-2 block h-1 w-14 rounded bg-blue" />
+                  {a.faqs.map((f) => (
+                    <div key={f.question}>
+                      <h3 className="mt-6 text-[1.3125rem] font-bold text-navy">{f.question}</h3>
+                      <Paragraphs list={[f.answer]} />
+                    </div>
+                  ))}
+                </section>
+              )}
+              <div className="mt-10">
+                <CtaBar title="Planning this work for your building?" href={quoteHref({ service: a.services[0] })} />
+              </div>
             </div>
           </article>
         </div>
