@@ -208,7 +208,7 @@ export function ruleBasedReply(message: string): ChatReply {
   // The delivery process
   if (has(t, ["process", "how do you deliver", "how we deliver", "steps", "stages", "handover", "commissioning", "methodology", "workflow"])) {
     const steps = deliverySteps.map((s, i) => `${i + 1}. ${s.title}: ${s.text}`).join("\n");
-    return { text: `Our delivery follows five stages:\n${steps}`, links: [{ label: "Quality, safety & delivery", href: "/quality-safety-delivery" }] };
+    return { text: `Our delivery follows ${deliverySteps.length} stages:\n${steps}`, links: [{ label: "Quality, safety & delivery", href: "/quality-safety-delivery" }] };
   }
 
   // Industries

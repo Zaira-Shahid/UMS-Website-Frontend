@@ -39,7 +39,8 @@ export const integratedChips = ["HVAC", "Fire Fighting", "Plumbing", "Pools & Fo
 
 /** How We Deliver (mockup 03). */
 export const deliverySteps = [
-  { id: "planning", title: "Planning", text: "Define requirements and develop the system design.", image: "/images/delivery/01-planning.png", width: 310, height: 192 },
+  { id: "designing", title: "Designing", text: "Develop system designs, calculations and drawings for every MEP discipline.", image: "/images/delivery/00-designing.png", width: 260, height: 192 },
+  { id: "planning", title: "Planning", text: "Define requirements and plan the programme and resources.", image: "/images/delivery/01-planning.png", width: 310, height: 192 },
   { id: "coordination", title: "Coordination", text: "Align design, stakeholders, and site readiness.", image: "/images/delivery/02-coordination.png", width: 235, height: 192 },
   { id: "installation", title: "Installation", text: "Install mechanical systems safely and to specification.", image: "/images/delivery/03-installation.png", width: 270, height: 207 },
   { id: "testing", title: "Testing", text: "Test, verify, and commission for reliable performance.", image: "/images/delivery/04-testing.png", width: 210, height: 202 },
