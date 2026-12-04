@@ -82,6 +82,11 @@ export interface Industry {
   slug: IndustrySlug;
   name: string;
   summary: string;
+  /** Engineering challenges and requirements specific to this sector. */
+  challenges: { title: string; text: string }[];
+  /** The disciplines that matter most here, with the reason. */
+  disciplines: { slug: ServiceSlug; why: string }[];
+  /** The slugs of `disciplines`. */
   services: ServiceSlug[];
   image: ImageAsset;
 }

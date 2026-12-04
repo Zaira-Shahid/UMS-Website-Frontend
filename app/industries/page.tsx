@@ -8,7 +8,7 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 export const metadata = pageMetadata({
   title: "Industries",
   description:
-    "Healthcare, commercial and retail, residential and mixed-use, hospitality, education and institutional, industrial and warehousing: the MEP services each sector typically needs.",
+    "MEP challenges in healthcare, retail, residential, hospitality, institutional and industrial buildings, and the disciplines that matter most in each.",
   path: "/industries",
 });
 
@@ -18,7 +18,7 @@ export default function IndustriesPage() {
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name: "Industries", path: "/industries" }])} />
-      <PageBanner title="Industries" intro="Six sectors, each with its own demands, and the services each typically needs." crumbs={[{ label: "Home", href: "/" }, { label: "Industries" }]} titleId="industries-title" />
+      <PageBanner title="Industries" intro="Six sectors with very different engineering demands, and the disciplines that matter most in each." crumbs={[{ label: "Home", href: "/" }, { label: "Industries" }]} titleId="industries-title" />
       <SectorSwitcher sectors={sectors} />
       {industries.map((i, idx) => (
         <SectorSection key={i.slug} industry={i} index={idx} />
