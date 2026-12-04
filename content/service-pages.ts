@@ -34,6 +34,8 @@ export interface ServicePage {
   /** Short italic caption under the wide hero photo. */
   caption: string;
   included: IncludedItem[];
+  /** The documents and training passed over at the end, shown as their own section where given. */
+  handoverPack?: { title: string; text: string }[];
   applications: [ApplicationCard, ApplicationCard];
   /** Short name used in "Discuss Your ___ Project". */
   ctaName: string;
@@ -55,7 +57,15 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       { icon: "ruler", text: "Drawing coordination and clash reviews" },
       { icon: "package", text: "Equipment and material procurement" },
       { icon: "hardhat", text: "Coordinated installation across trades" },
-      { icon: "clipboard", text: "Testing, commissioning and handover documentation" },
+      { icon: "gauge", text: "Testing & commissioning" },
+      { icon: "clipboard", text: "Handover pack: drawings, manuals, certificates, warranties and training" },
+    ],
+    handoverPack: [
+      { title: "As-built drawings", text: "The systems as installed, with final routes, valve positions and equipment locations." },
+      { title: "O&M manuals", text: "How each item is operated and maintained, and how to recognise a fault." },
+      { title: "Test certificates", text: "Test and commissioning records showing each system met its acceptance criteria." },
+      { title: "Warranties", text: "What is covered, for how long, and whom to contact." },
+      { title: "Training", text: "Demonstrations for the operating team on starting, stopping, isolating and checking the systems." },
     ],
     applications: [
       {
@@ -78,7 +88,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
   hvac: {
     cardLine: "Ventilation, cooling and climate control.",
     intro:
-      "HVAC covers the systems that heat, cool, ventilate and filter the air inside a building. The scope depends on the building's size, use and occupancy, and is agreed with the design team.",
+      "HVAC (Heating, Ventilation and Air Conditioning) systems provide comfortable, healthy and controlled indoor environments through temperature regulation, ventilation, air distribution and humidity control. UMS delivers complete HVAC solutions, including system design, supply, installation, testing, commissioning and maintenance.",
     caption: "Plant and air distribution",
     included: [
       { icon: "snowflake", text: "Chillers and central plant" },
@@ -138,11 +148,12 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
   plumbing: {
     cardLine: "Water supply and drainage.",
     intro:
-      "Plumbing and public health covers the water supply, drainage and sanitary systems that keep a building safe and hygienic. Work is arranged around the building's fixtures, demand and drainage levels.",
+      "Plumbing and public health systems ensure the safe and efficient supply of potable water and the distribution of hot and cold water with the help of transfer and booster pumps. They also include the proper collection and disposal of wastewater, sewage and rainwater. UMS provides comprehensive solutions covering water supply, drainage, storm water management, sanitary fixtures and associated pumping systems.",
     caption: "Pumps, valves and water pipework",
     included: [
       { icon: "droplets", text: "Cold and hot water supply" },
       { icon: "waves", text: "Drainage, soil and waste pipework" },
+      { icon: "droplets", text: "Rainwater / storm water drainage" },
       { icon: "settings", text: "Pumps and storage tanks" },
       { icon: "wrench", text: "Sanitary fixtures and fittings" },
       { icon: "clipboard", text: "Pressure testing and flushing" },
@@ -197,11 +208,12 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
     includedPhoto: "breakerPanel",
   },
   "pools-fountains": {
-    cardLine: "Water circulation and fountain systems.",
+    cardLine: "Pools, dancing (musical) fountains and water circulation.",
     intro:
-      "Pools and fountains cover the pipework, pumps, filtration and controls that keep water features clean, safe and running. Work is arranged around the size of the feature and how it will be used.",
+      "Pools and fountains cover swimming pools, water features and dancing (musical) fountains, with the pipework, pumps, filtration and controls that keep them clean, safe and running. Work is arranged around the size of the feature and how it will be used.",
     caption: "Pool and fountain water features",
     included: [
+      { icon: "waves", text: "Dancing (musical) fountains" },
       { icon: "waves", text: "Pool and fountain pipework" },
       { icon: "settings", text: "Circulation pumps and balance tanks" },
       { icon: "filter", text: "Filtration and water treatment" },

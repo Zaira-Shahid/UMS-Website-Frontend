@@ -3,9 +3,12 @@ import { ArrowRight, Target } from "@/components/ui/lucide";
 import { Breadcrumbs } from "@/components/ui/Breadcrumbs";
 import { CtaBar } from "@/components/ui/CtaBar";
 import { FaqAccordion } from "@/components/ui/FaqAccordion";
+import { ProjectCard } from "@/components/projects/ProjectCard";
 import { quoteHref } from "@/content/navigation";
+import { projects } from "@/content/projects";
 import { servicePages } from "@/content/service-pages";
 import { optionalServiceImage, serviceImage } from "@/lib/service-images";
+import { placeOf } from "@/lib/projects";
 import { absoluteUrl, jsonLd, organizationRef } from "@/lib/seo";
 import type { Service } from "@/types";
 import { IncludedIcon } from "./IncludedIcon";
@@ -31,6 +34,9 @@ export function ServiceTemplate({ service }: { service: Service }) {
   const heroImage = serviceImage(service.slug, "hero", "card");
   const includedImage = optionalServiceImage(service.slug, "included", page.includedPhoto);
   const title = service.slug === "integrated-mep" ? "Integrated MEP" : service.name;
+  // Projects recorded as including this service (content/projects.ts).
+  const works = projects.filter((p) => p.services?.includes(service.slug));
+  const workNote = service.slug === "pools-fountains" ? "Fountain works" : undefined;
 
   const structuredData = [
     {
@@ -104,6 +110,34 @@ export function ServiceTemplate({ service }: { service: Service }) {
               </ul>
             </div>
           </section>
+
+          {page.handoverPack && (
+            <section aria-labelledby="handover-title" className="mt-10">
+              <Title id="handover-title" center>Handover Pack</Title>
+              <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+                {page.handoverPack.map((h) => (
+                  <li key={h.title} className="rounded-card border border-blue/50 bg-white p-4 shadow-card">
+                    <h3 className="text-lg font-bold leading-tight text-navy">{h.title}</h3>
+                    <p className="mt-2 text-[0.9375rem] leading-snug text-navy">{h.text}</p>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-3 text-center text-sm italic text-navy">The exact contents follow the contract and specification.</p>
+            </section>
+          )}
+
+          {works.length > 0 && (
+            <section aria-labelledby="works-title" className="mt-10">
+              <Title id="works-title" center>Projects</Title>
+              <ul className="mx-auto mt-6 grid max-w-3xl gap-5 sm:grid-cols-2">
+                {works.map((p) => (
+                  <li key={p.slug} className="relative">
+                    <ProjectCard p={{ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, note: workNote, image: p.image }} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
 
           {/* Scope Agreed Separately */}
           <div className="mt-8 rounded-xl bg-[#e3f1fb] px-5 py-5 sm:px-8">

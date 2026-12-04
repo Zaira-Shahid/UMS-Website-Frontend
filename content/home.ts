@@ -31,7 +31,7 @@ export const serviceBullets: Record<Exclude<ServiceSlug, "integrated-mep">, stri
   "fire-fighting": ["Sprinklers & hydrants", "Fire pump sets", "FM-200 / gas suppression", "Fire alarm & detection"],
   plumbing: ["Water supply & booster pumps", "Drainage & sewerage", "Hot water systems", "Water treatment"],
   "electrical-elv": ["LT panels & distribution", "Lighting & small power", "Earthing & lightning protection", "CCTV, data & BMS"],
-  "pools-fountains": ["Swimming pools", "Musical & jet fountains", "Filtration & pump rooms", "Underwater lighting"],
+  "pools-fountains": ["Swimming pools", "Dancing (musical) fountains", "Filtration & pump rooms", "Underwater lighting"],
 };
 
 /** The large "Our core offer" card: the disciplines it brings together. */

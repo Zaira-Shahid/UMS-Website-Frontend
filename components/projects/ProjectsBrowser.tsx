@@ -15,6 +15,8 @@ export interface BrowserProject {
   place?: string;
   client?: string;
   illustrative?: boolean;
+  /** A short line on what was done, where it is known. */
+  note?: string;
   /** The ?sector= value of the project's sector, only when its sector is set. */
   sectorParam?: string;
   image: { src: string; width: number; height: number };

@@ -30,6 +30,7 @@ export function ProjectCard({ p }: { p: BrowserProject }) {
             <span className="font-semibold text-navy">Client:</span> {p.client}
           </p>
         )}
+        {p.note && <p className="mt-1 text-[0.9375rem] font-semibold leading-snug text-navy">{p.note}</p>}
         <Link
           href={`/projects/${p.slug}`}
           className="mt-auto inline-flex items-center gap-1.5 pt-4 font-heading font-bold text-blue-700 after:absolute after:inset-0 hover:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue"
