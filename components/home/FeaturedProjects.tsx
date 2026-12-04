@@ -7,6 +7,7 @@ import { SectionTitle } from "@/components/ui/SectionTitle";
 import { SlantedButton, SlantedTab } from "@/components/ui/Slanted";
 import { featuredGallery, featuredSectors } from "@/content/home";
 import { projects } from "@/content/projects";
+import { serviceLabel } from "@/content/service-labels";
 import { useScrollRow } from "@/lib/use-scroll-row";
 import { cn } from "@/lib/utils";
 import type { Project } from "@/types";
@@ -35,8 +36,8 @@ function photoOf(p: Project) {
  * place, client and a case-study button), the others are narrow (number, name, city). Hovering, focusing or tapping a narrow panel
  * widens it where it stands and the open one narrows: the order never changes. The last one opened stays open. On phones the open
  * project is one full-width card with a row of small chips under it.
- * Only facts from content/projects.ts are shown: a field the data does not have (year, status, services, key figures,
- * description) is left out, never made up (see CONTENT_TO_VERIFY.md).
+ * Only facts from content/projects.ts are shown: service chips, status, year and up to three key figures appear when the
+ * data has them; a missing field is left out, never made up (see CONTENT_TO_VERIFY.md).
  */
 export function FeaturedProjects() {
   const router = useRouter();
@@ -53,6 +54,8 @@ export function FeaturedProjects() {
   const moreTabs = useScrollRow(tabList, sector);
 
   const current = sectors[sector];
+  // Service chips need more room than the usual panel has.
+  const tall = current.list.some((p) => p.services?.length);
   const bySlug = (slug: string) => current.list.find((p) => p.slug === slug)!;
 
   const cancelIntent = () => window.clearTimeout(intent.current);
@@ -144,7 +147,7 @@ export function FeaturedProjects() {
             aria-label={`${current.label} projects`}
             // --open-w is the final width of the open strip: its text is laid out at that width from the start, so it never re-wraps.
             style={{ "--open-w": `calc((100cqw + ${current.list.length - 1} * (var(--sl) - 0.5rem)) * ${OPEN_GROW / (OPEN_GROW + current.list.length - 1)})` } as CSSProperties}
-            className="hidden h-[380px] [container-type:inline-size] lg:flex lg:[--sl:3.75rem]"
+            className={cn("hidden [container-type:inline-size] lg:flex lg:[--sl:3.75rem]", tall ? "h-[440px]" : "h-[380px]")}
           >
             {current.list.map((p, i) => {
               const active = p.slug === openSlug;
@@ -211,12 +214,33 @@ export function FeaturedProjects() {
 /** What the open project shows: only data the project actually has. */
 function Details({ project: p, sectorLabel }: { project: Project; sectorLabel: string }) {
   const place = [p.city, p.client ? `Client: ${p.client}` : ""].filter(Boolean).join(" · ");
+  const team = [p.consultant ? `Consultant: ${p.consultant}` : "", p.status, p.year].filter(Boolean).join(" · ");
+  const stats = p.stats?.slice(0, 3) ?? [];
   return (
     <>
       <p className="w-fit bg-sky-300 px-3 py-1 text-xs font-semibold uppercase tracking-[0.1em] text-navy-950">{sectorLabel}</p>
       <h3 className="font-heading text-[clamp(1.75rem,1.1rem+1.6vw,2.75rem)] font-extrabold leading-[1.05] text-white">{p.name}</h3>
       {place && <p className="text-[1.0625rem] text-white/90">{place}</p>}
-      {p.consultant && <p className="text-[0.9375rem] text-white/80">Consultant: {p.consultant}</p>}
+      {team && <p className="text-[0.9375rem] text-white/80">{team}</p>}
+      {!!p.services?.length && (
+        <ul aria-label="Services" className="flex flex-wrap gap-1.5">
+          {p.services.map((slug) => (
+            <li key={slug} className="border border-white/40 px-2 py-0.5 text-xs font-semibold text-white">
+              {serviceLabel[slug]}
+            </li>
+          ))}
+        </ul>
+      )}
+      {stats.length > 0 && (
+        <dl className="flex flex-wrap gap-x-6 gap-y-2">
+          {stats.map((s) => (
+            <div key={s.label} className="flex flex-col-reverse">
+              <dt className="text-xs uppercase tracking-[0.1em] text-white/80">{s.label}</dt>
+              <dd className="font-heading text-2xl font-extrabold leading-none text-sky-300">{s.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
       <div className="mt-2">
         <SlantedButton href={`/projects/${p.slug}`} className="py-2.5">
           View Case Study →
@@ -281,7 +305,7 @@ function Panel({
         className="absolute inset-0 z-10 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-sky-300"
       />
       {active ? (
-        <div className="fp-in pointer-events-none relative z-20 flex h-full w-[var(--open-w)] shrink-0 flex-col justify-end gap-3 py-8 pl-[calc(var(--sl)+1rem)] pr-[calc(var(--sl)+0.5rem)] [&_a]:pointer-events-auto">
+        <div className="fp-in pointer-events-none relative z-20 flex h-full w-[var(--open-w)] shrink-0 flex-col justify-end gap-2.5 py-6 pl-[calc(var(--sl)+1rem)] pr-[calc(var(--sl)+0.5rem)] [&_a]:pointer-events-auto">
           <Details project={p} sectorLabel={sectorLabel} />
           {illustrative && <p className="absolute right-[calc(var(--sl)+0.5rem)] top-3 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
         </div>

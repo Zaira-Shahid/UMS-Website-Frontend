@@ -207,8 +207,8 @@ discipline cards below it. Titles, lines, bullet points and chips: `sliderTitle`
 
 `components/home/FeaturedProjects.tsx` is a row of slanted photo panels (up to five per sector tab). One panel is wide and shows
 the sector, name, city, client, consultant and a case-study button; the others are narrow. Hovering, focusing or tapping a narrow
-one widens it where it stands (the order never changes). It shows only what `content/projects.ts` holds: a year, status, services list, key figures or
-description appear once those exist in the data (see `CONTENT_TO_VERIFY.md`); nothing is made up. On phones it is one card with
+one widens it where it stands (the order never changes). It shows only what `content/projects.ts` holds: service chips, status, year and up to three key
+figures appear once those exist in the data (see `CONTENT_TO_VERIFY.md`); nothing is made up. On phones it is one card with
 a row of chips.
 
 ## How the Home page stays fast

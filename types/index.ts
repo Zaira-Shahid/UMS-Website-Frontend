@@ -87,8 +87,8 @@ export interface Industry {
 }
 
 /**
- * A project the owner has confirmed by name. Nothing else about a project (city, year, size, client, package,
- * outcome) is stored until the owner supplies verified details.
+ * A project the owner has confirmed by name. A detail about a project is stored only when a written source (the company
+ * profile or the owner) states it.
  */
 export interface Project {
   slug: string;
@@ -106,6 +106,11 @@ export interface Project {
   mepContractor?: string;
   /** A contractor the profile names without saying which kind. */
   contractor?: string;
+  /** Completion year, status, services delivered and size figures: set only when a written source states them. */
+  year?: number;
+  status?: "Completed" | "Ongoing";
+  services?: ServiceSlug[];
+  stats?: { value: string; label: string }[];
   /** The project's picture from the company profile, at its real pixel size. */
   image: { src: string; width: number; height: number };
 }

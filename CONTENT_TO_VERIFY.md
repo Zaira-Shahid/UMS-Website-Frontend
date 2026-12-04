@@ -40,6 +40,10 @@ The 37 projects, their pictures, places, clients, consultants and contractors co
 court); six projects whose names do not say (SEE 3, BEE 3 and SEE 2 Development, Trust One Diplomatic Enclave, Grand Hyat Towers,
 Jazz Destiny) are listed under "More Projects".
 
+- [ ] **Not written anywhere in the profile (all 37 projects):** completion year, status (completed / ongoing), the services
+      or scope UMS delivered, and any size figure (beds, TR, floors, area, kVA). The one exception is "500 Bed" for the Mukhtar
+      A. Sheikh Memorial Welfare Hospital (profile PDF p.13), now shown on its panel. All of these stay hidden until you send
+      them. Without years the Projects page cannot be ordered from recent to past
 - [ ] **Please check the sectors** and tell the developer which to change (for example Grand Hyat Towers, Jazz Destiny, Trust One)
 - [ ] **UMS's role and scope on each project** (the profile does not say which services UMS delivered): send them and each
       project page can show its scope, dates and values
@@ -97,7 +101,7 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
 - [ ] **Home page Featured Projects panels** show only what `content/projects.ts` holds (sector, name, city, client, consultant);
       a field the data does not have is hidden, never invented. For **every** featured project below these are still missing:
       **completion year, status (completed / ongoing), services provided (tags), up to three key figures (for example beds,
-      floors, kVA, months) and a one-line description.** Extra missing fields per project are listed after its name:
+      floors, kVA, months; Mukhtar A. Sheikh already has its 500 beds) and a one-line description.** Extra missing fields per project are listed after its name:
   - Healthcare:
     - Buch International Hospital
     - Lady Reading Hospital
