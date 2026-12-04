@@ -114,11 +114,13 @@ Sample exact values from the mockups with an eyedropper-style check (read the im
 - Services and About keep the light dropdown panels already built (vertical rows with thumbnails/icons, "Services overview ↗"), restyled to these colours and fonts.
 - Mobile: logo, "Get a Quote" navy pill, WhatsApp (only if configured), hamburger opening the existing full-screen menu restyled.
 
-### 4.2 Footer (mockup 09)
-- Dark navy. Left column: white rounded logo badge, "Ultimate Mechanical Solutions" with blue underline, social icons in outlined rounded squares (LinkedIn, Facebook, Instagram, YouTube, X, TikTok, WhatsApp), and `footer-building.png` underneath.
-- **Each social icon renders only when its URL is set in `content/site.ts`.**
-- Columns separated by thin cyan vertical lines, headings with cyan underline bars: **Explore** (About UMS, Projects, Industries, Insights, Careers), **Services** (6 services), **Offices** (Islamabad, Lahore, View Office Locations → /contact), **Contact Us** (Head Office Location and Get Directions only when an address/map URL is configured; otherwise link to /contact; plus a cyan outlined "Request a Quote" button).
-- Bottom bar with a cyan line: "Ultimate Mechanical Solutions" left, "Privacy Policy" right.
+### 4.2 Footer
+- Near-black navy with a cyan top line, compact.
+- Top row: the logo on a white badge, a one-line intro, "Have a project in mind?" and a cyan outlined "Request a Quote" button.
+- Columns: **Company** (About, Capabilities, Industries, Projects, Blog, Careers), **Services** (6 services), **Offices**, **Contact**. Contact fields come only from `content/site.ts`.
+- **Each social icon, WhatsApp and Get Directions render only when set in `content/site.ts`.**
+- Bottom bar: © current year, Privacy Policy, Sitemap. The chat button never covers it.
+- Below 1024px the columns are accordions.
 
 ---
 
