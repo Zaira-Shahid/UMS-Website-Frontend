@@ -85,7 +85,7 @@ v1.4.0 design.
 | About | `/about`, `/about/mission-values`, `/about/capabilities`, `/quality-safety-delivery` |
 | Services | `/services` and one page per service, `/services/[slug]` (Integrated MEP and the five disciplines) |
 | Industries | `/industries` |
-| Projects | `/projects` (filter by sector, "More Projects" list) and `/projects/[slug]` for the 37 projects from the company profile |
+| Projects | `/projects` (filter by sector, "More Projects" list) and `/projects/[slug]` for each project (37 from the company profile and two named by the client) |
 | Blog | `/blog` and `/blog/[slug]` (`/insights` redirects here) |
 | Get in touch | `/contact`, `/request-a-quote`, `/careers`, floating AI assistant on every page |
 | Utility | `/search` (also Ctrl+K), `/privacy-policy`, sitemap, robots, share image, structured data (JSON-LD) |
@@ -159,7 +159,8 @@ Everything the company says about itself lives in `content/`. Edit the data, not
   profile URLs. The footer, Contact page, About office cards and the assistant all read from this file. The green header button
   always shows and links to `/contact` until a WhatsApp number is set; the footer icon appears once it is.
 - **Projects — `content/projects.ts`.** The 37 projects from the company profile (name, place, client, consultant, contractors,
-  and the picture in `public/images/projects/real/`). A project has a sector only when its name says what kind of building it
+  and the picture in `public/images/projects/real/`) and two fountain projects named by the client. Fill in `year` (and
+  `completionOrder` within a year) and every view orders itself from most recent to oldest (`lib/recency.ts`). A project has a sector only when its name says what kind of building it
   is; the others appear under "More Projects". Nothing else is stated about a project (no scope, dates or values). The sitemap,
   search, assistant and structured data all read this one list. The home page Featured Projects panels use the project's profile
   picture, except Buch International Hospital and Lady Reading Hospital, which use stock photos (`featuredGallery` in
@@ -170,7 +171,8 @@ Everything the company says about itself lives in `content/`. Edit the data, not
   Photos: save `public/images/services/<slug>/<role>.jpg` with roles `card`, `hero`, `included`, `app-1`, `app-2`. A file named
   like that replaces the stand-in automatically (`lib/service-images.ts`).
 - **Homepage text — `content/home.ts`** (service card text, delivery steps, FAQ).
-- **Blog — `content/insights.ts`, `content/articles.ts`, `content/articles-company.ts`.** Each post gets a photo chosen from its
+- **Blog — `content/insights.ts`, `content/articles.ts`, `content/articles-company.ts`, `content/articles-seo.ts` (keyword
+  articles with H3 sub-sections, inline links and an FAQ).** Each post gets a photo chosen from its
   service (`lib/blog-image.ts`).
 - **Team page — `content/team.ts`.** Set `showTeamPage = true` and add people (name, role, photo). Until then the page returns
   404, is not in the sitemap and has no links.
@@ -182,7 +184,7 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 
 ### The hero building
 
-- **Highlight chips** (`components/home/HeroStage.tsx`): the six chips under the hero highlight a system inside the building. The
+- **Highlight chips** (`components/home/HeroStage.tsx`): the six service chips under the hero highlight a system inside the building. The
   overlays are pre-cut transparent PNGs in `public/images/hero/masks/` (`<service>.png` for the desktop artwork,
   `<service>-mobile.png` for the mobile artwork), cut by colour from the two hero images.
 - **Living effects** (`components/home/HeroFx.tsx`): light flowing through each system (HVAC 8s, plumbing 6s, fire 6s, electrical
