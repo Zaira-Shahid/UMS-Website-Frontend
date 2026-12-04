@@ -13,7 +13,7 @@ import { serviceImage } from "@/lib/service-images";
 import { absoluteUrl, jsonLd, ogImage, ogImages } from "@/lib/seo";
 
 const description =
-  "Six MEP disciplines — integrated MEP, HVAC, fire fighting, plumbing, electrical and ELV, and pools and fountains — delivered separately or as one coordinated package.";
+  "5 MEP disciplines — HVAC, fire protection, plumbing, pools and fountains, electrical and ELV — delivered separately or as one Integrated MEP package.";
 
 export const metadata: Metadata = {
   title: "Services",

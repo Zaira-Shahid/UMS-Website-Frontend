@@ -3,7 +3,7 @@ import type { IndustrySlug, ServiceSlug } from "@/types";
 /* Homepage content (PROJECT_SPEC.md section 5). Copy is general and makes no factual claims about UMS. */
 
 /** Our Services section: the five discipline cards, in the order shown (Integrated MEP has its own large card above them). */
-export const serviceCardOrder: Exclude<ServiceSlug, "integrated-mep">[] = ["hvac", "fire-fighting", "plumbing", "electrical-elv", "pools-fountains"];
+export const serviceCardOrder: Exclude<ServiceSlug, "integrated-mep">[] = ["hvac", "fire-fighting", "plumbing", "pools-fountains", "electrical-elv"];
 
 /** Titles on the Our Services cards. */
 export const sliderTitle: Record<ServiceSlug, string> = {
@@ -22,7 +22,7 @@ export const sliderLine: Record<ServiceSlug, string> = {
   plumbing: "Water supply, drainage and treatment for the whole building.",
   "electrical-elv": "Power distribution and low-voltage systems, coordinated.",
   "pools-fountains": "Water features engineered to run reliably for years.",
-  "integrated-mep": "One contractor for every building service — one programme, one coordinated set of drawings, one team responsible from design to handover.",
+  "integrated-mep": "One contractor for all MEP services of the building.",
 };
 
 /** The four short points listed on each Our Services card. */
@@ -35,7 +35,7 @@ export const serviceBullets: Record<Exclude<ServiceSlug, "integrated-mep">, stri
 };
 
 /** The large "Our core offer" card: the disciplines it brings together. */
-export const integratedChips = ["HVAC", "Fire Fighting", "Plumbing", "Electrical & ELV", "BIM coordination", "Testing & commissioning"];
+export const integratedChips = ["HVAC", "Fire Fighting", "Plumbing", "Pools & Fountains", "Electrical & ELV", "BIM coordination", "Testing & commissioning"];
 
 /** How We Deliver (mockup 03). */
 export const deliverySteps = [
@@ -72,7 +72,7 @@ export const featuredGallery: Record<string, { src: string; width: number; heigh
 
 /** Homepage FAQ (mockup 07). The answers describe how the site works and make no claims about UMS. */
 export const homeFaqs = [
-  { question: "What services does UMS provide?", answer: "UMS provides integrated MEP, HVAC, fire protection, plumbing, electrical & ELV, and pools & fountains services." },
+  { question: "What services does UMS provide?", answer: "UMS covers five MEP disciplines: HVAC, fire protection, plumbing and public health, pools and fountains, and electrical (ELV, HT/LT and BMS). Each can be taken on its own or combined as one Integrated MEP package." },
   { question: "How do I request a project quote?", answer: "Use the Request a Quote page. Choose the service, describe the building and your timeline, and attach drawings if you have them." },
   { question: "Can I review projects by sector?", answer: "Yes. The Featured Projects section and the Projects page group work by sector, and the Industries page explains the sectors we serve." },
   { question: "What should I include in my project brief?", answer: "The building type and location, the services you need, your target timeline, and any drawings or specifications you already have." },

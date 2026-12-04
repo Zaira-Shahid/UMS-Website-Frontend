@@ -1,7 +1,7 @@
 # UMS — Ultimate Mechanical Solutions
 
 Corporate website for **UMS**, an MEP contractor for complex buildings, with offices in **Islamabad** and **Lahore**.
-Six disciplines, one coordinated delivery: Integrated MEP, HVAC, Fire Fighting, Plumbing, Electrical & ELV, and Pools & Fountains.
+Five MEP disciplines, one coordinated delivery: HVAC, Fire Protection, Plumbing & Public Health, Pools & Fountains, and Electrical (ELV, HT/LT & BMS). Integrated MEP is the combined offering of the five.
 
 **Live site:** https://ums-website-frontend.vercel.app/ · deployed on Vercel from `main` · latest release `v1.4.0`
 
@@ -83,7 +83,7 @@ v1.4.0 design.
 | --- | --- |
 | Home | `/` — hero with a living building and service chips, services (core offer + five cards), How We Deliver, Featured Projects, Clients, Credentials, FAQ, quote band |
 | About | `/about`, `/about/mission-values`, `/about/capabilities`, `/quality-safety-delivery` |
-| Services | `/services` and one page per discipline, `/services/[slug]` (six) |
+| Services | `/services` and one page per service, `/services/[slug]` (Integrated MEP and the five disciplines) |
 | Industries | `/industries` |
 | Projects | `/projects` (filter by sector, "More Projects" list) and `/projects/[slug]` for the 37 projects from the company profile |
 | Blog | `/blog` and `/blog/[slug]` (`/insights` redirects here) |

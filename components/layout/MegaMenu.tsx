@@ -39,7 +39,7 @@ export function ServiceRow({ slug, onNavigate, className }: { slug: string; onNa
   );
 }
 
-/** The first row of the Services menu: one link to the page that shows all six disciplines. Used by the desktop panel and the mobile menu. */
+/** The first row of the Services menu: one link to the page that shows all the services. Used by the desktop panel and the mobile menu. */
 export function AllServicesRow({ onNavigate, className }: { onNavigate?: () => void; className?: string }) {
   return (
     <Link href="/services" onClick={onNavigate} className={cn(rowClass, className)}>
@@ -48,7 +48,7 @@ export function AllServicesRow({ onNavigate, className }: { onNavigate?: () => v
       </span>
       <span className="min-w-0">
         <span className="block truncate font-semibold text-navy">All Services</span>
-        <span className="mt-0.5 block truncate text-sm text-muted">View all six disciplines</span>
+        <span className="mt-0.5 block truncate text-sm text-muted">Integrated MEP and 5 disciplines</span>
       </span>
     </Link>
   );
@@ -81,7 +81,7 @@ function PanelHead({ eyebrow, title, href, linkLabel, onNavigate }: { eyebrow: s
   );
 }
 
-/** Services dropdown: eyebrow, heading, then "All Services" and the six services as a vertical list. */
+/** Services dropdown: eyebrow, heading, then "All Services" and the services as a vertical list. */
 export function ServicesPanel({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <div className={cn(card, "w-[600px]")}>

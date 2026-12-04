@@ -16,7 +16,7 @@ export function ServicesSection() {
         <div className="flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
           <div>
             <SectionTitle id="services-title" lead="Our" accent="Services" />
-            <p className="mt-2 text-[1.0625rem] text-muted">Six MEP disciplines, delivered as one coordinated scope.</p>
+            <p className="mt-2 text-[1.0625rem] text-muted">5 MEP disciplines, delivered as one coordinated scope.</p>
           </div>
           <Link
             href="/services"

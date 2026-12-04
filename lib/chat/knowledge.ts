@@ -217,8 +217,8 @@ export function ruleBasedReply(message: string): ChatReply {
 
   // Overview of services
   if (has(t, ["service", "services", "what do you do", "what does ums do", "what you do", "offer", "provide", "capabilities"])) {
-    const list = services.map((s) => `• ${serviceTitle(s.slug)}: ${s.tagline}`).join("\n");
-    return { text: `UMS provides six disciplines:\n${list}`, links: [{ label: "Our services", href: "/services" }, quoteLink(null)] };
+    const list = services.filter((s) => s.slug !== "integrated-mep").map((s) => `• ${serviceTitle(s.slug)}: ${s.tagline}`).join("\n");
+    return { text: `UMS covers 5 MEP disciplines:\n${list}\n\nIntegrated MEP combines all five as one package.`, links: [{ label: "Our services", href: "/services" }, quoteLink(null)] };
   }
 
   // Careers, about, quality
@@ -265,5 +265,5 @@ export function knowledgeText(): string {
     .join("\n");
   const offices = `Offices: ${officeCities.join(" and ")}. No addresses, phone numbers or emails are available.`;
   const pages = routes.map((r) => `${r.label}: ${r.href}`).join("\n");
-  return `# Services\n${svc}\n\n# Industries\n${ind}\n\n# Delivery process\n${del}\n\n# General FAQs\n${faq}\n\n# Projects (names only; no other details are known)\n${proj}\n\n# Offices\n${offices}\n\n# Site pages\n${pages}\nQuote form with a service preselected: /request-a-quote?service=<slug> (slugs: ${services.map((s) => s.slug).join(", ")})`;
+  return `UMS has 5 MEP disciplines (HVAC; Fire Protection; Plumbing & Public Health; Pools & Fountains; Electrical: ELV, HT/LT & BMS). Integrated MEP is the combined offering of these five, not a sixth discipline.\n\n# Services\n${svc}\n\n# Industries\n${ind}\n\n# Delivery process\n${del}\n\n# General FAQs\n${faq}\n\n# Projects (names only; no other details are known)\n${proj}\n\n# Offices\n${offices}\n\n# Site pages\n${pages}\nQuote form with a service preselected: /request-a-quote?service=<slug> (slugs: ${services.map((s) => s.slug).join(", ")})`;
 }

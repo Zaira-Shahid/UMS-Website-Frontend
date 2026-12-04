@@ -55,7 +55,7 @@ export default function AboutPage() {
       <section aria-labelledby="do-title" className="bg-[#f2f7fb] py-12 md:py-16">
         <div className="wrap">
           <CenterTitle id="do-title" lead="What We" accent="Do" />
-          <p className="mx-auto mt-5 max-w-2xl text-center text-lg text-navy">Six disciplines, delivered separately or together.</p>
+          <p className="mx-auto mt-5 max-w-2xl text-center text-lg text-navy">5 disciplines, delivered separately or together.</p>
           <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {services.map((s) => (
               <li key={s.slug}>

@@ -429,6 +429,83 @@ export const services: Service[] = [
     ],
   },
 
+  /* ------------------------------------------------------- Pools & fountains */
+  {
+    slug: "pools-fountains",
+    name: "Pools & Fountains",
+    shortName: "Pools & Fountains",
+    tagline: "Water features built to run reliably.",
+    summary:
+      "Supply and installation of swimming pools, fountains and water features, including the mechanical systems that keep them clean, circulating and safe to use.",
+    metaDescription:
+      "Pools, fountains and water features: supply and installation of circulation, filtration and water-treatment systems for swimming pools and decorative water.",
+    accent: "cyan",
+    systems: [
+      {
+        name: "Pools",
+        description:
+          "Swimming pools with circulation pumps, filters, dosing and balance tanks that keep water clear and safe.",
+        icon: "waves",
+      },
+      {
+        name: "Fountains",
+        description:
+          "Nozzles, pumps, lighting and controls that give decorative fountains their pattern, height and reliability.",
+        icon: "droplets",
+      },
+      {
+        name: "Water features",
+        description:
+          "Cascades, rills and reflecting pools with the recirculation and treatment that stop them clouding or scaling.",
+        icon: "shower",
+      },
+    ],
+    applications: [
+      { industry: "commercial-retail", note: "Atrium and plaza water features that set the character of a development." },
+      { industry: "residential-mixed-use", note: "Shared pools and amenity water features for residents." },
+      { industry: "hospitality", note: "Guest pools and landscape features that run daily and must stay clear." },
+    ],
+    scope: [
+      { label: "Design support", detail: "Equipment sizing and system layout input." },
+      { label: "Supply", detail: "Pumps, filters, nozzles, dosing and controls." },
+      { label: "Installation", detail: "Circulation pipework, equipment and control installation." },
+      { label: "Testing & commissioning", detail: "Leak testing, flow checks and water-quality start-up." },
+      { label: "Maintenance", detail: "Routine servicing after handover." },
+    ],
+    faqs: [
+      {
+        question: "What equipment keeps a swimming pool clean?",
+        answer:
+          "A circulation pump draws water through a filter, a dosing system adds disinfectant and balances pH, and returns the treated water to the pool. Skimmers or overflow channels take surface water, where debris collects, to the filter.",
+      },
+      {
+        question: "What is turnover rate?",
+        answer:
+          "It is the time taken to circulate the whole pool volume through the filter. The specification sets it by pool type and bather load — busier or shallower pools need faster turnover — and it drives pump and filter sizing.",
+      },
+      {
+        question: "What is outside the scope of pools and fountains installation?",
+        answer:
+          "Civil and architectural work — the pool shell, structure, tiling and landscaping — is normally outside this scope. The interface between those works and the mechanical systems is agreed during coordination.",
+      },
+      {
+        question: "Why do fountains and water features need water treatment?",
+        answer:
+          "Standing and recirculating water collects dust, algae and scale. Strainers, filtration and sometimes dosing keep nozzles clear and water looking clean with far less maintenance.",
+      },
+      {
+        question: "What extra care do indoor pools need?",
+        answer:
+          "Evaporation raises humidity, so indoor pool halls need dedicated ventilation or dehumidification to protect people and the building fabric. That is why pool and HVAC works are coordinated.",
+      },
+      {
+        question: "What information do you need to quote a pool or fountain?",
+        answer:
+          "Drawings showing size and depth, the specification or intended use, plant-room location, power and water availability, programme and tender deadline.",
+      },
+    ],
+  },
+
   /* ---------------------------------------------------------- Electrical & ELV */
   {
     slug: "electrical-elv",
@@ -436,9 +513,9 @@ export const services: Service[] = [
     shortName: "Electrical & ELV",
     tagline: "Power distribution and low-voltage systems, coordinated.",
     summary:
-      "Low-tension distribution and extra-low-voltage systems — fire alarm and detection, public address and related communications — installed as part of a coordinated services package and tested before handover.",
+      "HT and LT distribution, extra-low-voltage systems and building management (BMS) — including fire alarm and detection, public address and related communications — installed as part of a coordinated services package and tested before handover.",
     metaDescription:
-      "Electrical and ELV contracting: LT panels, ELV systems, fire alarm and detection and public address, installed, tested and coordinated with other building services.",
+      "Electrical and ELV contracting: HT/LT distribution, ELV, BMS, fire alarm and public address, installed, tested and coordinated with other services.",
     accent: "cyan",
     systems: [
       {
@@ -514,83 +591,6 @@ export const services: Service[] = [
         question: "What is the difference between public address and voice evacuation?",
         answer:
           "Public address carries general announcements. Where the same system is used for emergency messages it must meet fire-alarm requirements for supervision and resilience, which affects equipment and cabling choices.",
-      },
-    ],
-  },
-
-  /* ------------------------------------------------------- Pools & fountains */
-  {
-    slug: "pools-fountains",
-    name: "Pools & Fountains",
-    shortName: "Pools & Fountains",
-    tagline: "Water features built to run reliably.",
-    summary:
-      "Supply and installation of swimming pools, fountains and water features, including the mechanical systems that keep them clean, circulating and safe to use.",
-    metaDescription:
-      "Pools, fountains and water features: supply and installation of circulation, filtration and water-treatment systems for swimming pools and decorative water.",
-    accent: "cyan",
-    systems: [
-      {
-        name: "Pools",
-        description:
-          "Swimming pools with circulation pumps, filters, dosing and balance tanks that keep water clear and safe.",
-        icon: "waves",
-      },
-      {
-        name: "Fountains",
-        description:
-          "Nozzles, pumps, lighting and controls that give decorative fountains their pattern, height and reliability.",
-        icon: "droplets",
-      },
-      {
-        name: "Water features",
-        description:
-          "Cascades, rills and reflecting pools with the recirculation and treatment that stop them clouding or scaling.",
-        icon: "shower",
-      },
-    ],
-    applications: [
-      { industry: "commercial-retail", note: "Atrium and plaza water features that set the character of a development." },
-      { industry: "residential-mixed-use", note: "Shared pools and amenity water features for residents." },
-      { industry: "hospitality", note: "Guest pools and landscape features that run daily and must stay clear." },
-    ],
-    scope: [
-      { label: "Design support", detail: "Equipment sizing and system layout input." },
-      { label: "Supply", detail: "Pumps, filters, nozzles, dosing and controls." },
-      { label: "Installation", detail: "Circulation pipework, equipment and control installation." },
-      { label: "Testing & commissioning", detail: "Leak testing, flow checks and water-quality start-up." },
-      { label: "Maintenance", detail: "Routine servicing after handover." },
-    ],
-    faqs: [
-      {
-        question: "What equipment keeps a swimming pool clean?",
-        answer:
-          "A circulation pump draws water through a filter, a dosing system adds disinfectant and balances pH, and returns the treated water to the pool. Skimmers or overflow channels take surface water, where debris collects, to the filter.",
-      },
-      {
-        question: "What is turnover rate?",
-        answer:
-          "It is the time taken to circulate the whole pool volume through the filter. The specification sets it by pool type and bather load — busier or shallower pools need faster turnover — and it drives pump and filter sizing.",
-      },
-      {
-        question: "What is outside the scope of pools and fountains installation?",
-        answer:
-          "Civil and architectural work — the pool shell, structure, tiling and landscaping — is normally outside this scope. The interface between those works and the mechanical systems is agreed during coordination.",
-      },
-      {
-        question: "Why do fountains and water features need water treatment?",
-        answer:
-          "Standing and recirculating water collects dust, algae and scale. Strainers, filtration and sometimes dosing keep nozzles clear and water looking clean with far less maintenance.",
-      },
-      {
-        question: "What extra care do indoor pools need?",
-        answer:
-          "Evaporation raises humidity, so indoor pool halls need dedicated ventilation or dehumidification to protect people and the building fabric. That is why pool and HVAC works are coordinated.",
-      },
-      {
-        question: "What information do you need to quote a pool or fountain?",
-        answer:
-          "Drawings showing size and depth, the specification or intended use, plant-room location, power and water availability, programme and tender deadline.",
       },
     ],
   },

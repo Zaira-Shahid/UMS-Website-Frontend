@@ -24,7 +24,7 @@ export const articles: Article[] = [
     category: "safety-compliance",
     excerpt:
       "MEP installation overlaps with many trades. A written safety plan, agreed before mobilisation, keeps that overlap under control.",
-    services: ["integrated-mep", "hvac", "fire-fighting", "plumbing", "electrical-elv", "pools-fountains"],
+    services: ["integrated-mep", "hvac", "fire-fighting", "plumbing", "pools-fountains", "electrical-elv"],
     intro:
       "On a busy building site, the mechanical, electrical and plumbing crews are rarely alone. They share ceilings, shafts and plant rooms with structure, blockwork, finishes and fit-out teams, and the work changes shape every week. A safety plan that was written once and filed away does not survive that pace. A plan that was written for the actual activities, and is reviewed as often as the programme changes, does.",
     sections: [
@@ -271,7 +271,7 @@ export const articles: Article[] = [
     category: "maintenance-operations",
     excerpt:
       "What a complete handover pack contains, and why assembling it from the first week is easier than assembling it in the last.",
-    services: ["integrated-mep", "hvac", "fire-fighting", "plumbing", "electrical-elv", "pools-fountains"],
+    services: ["integrated-mep", "hvac", "fire-fighting", "plumbing", "pools-fountains", "electrical-elv"],
     intro:
       "When the last system is commissioned, the building does not belong to the contractor any more. It belongs to the people who will run it for decades. Whether those people can operate, maintain and modify the services depends almost entirely on what is in the handover pack. A good pack saves the owner money every year. A weak one costs them every time something breaks.",
     sections: [
