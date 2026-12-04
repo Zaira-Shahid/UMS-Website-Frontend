@@ -178,6 +178,12 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
 
 ## 8. Wording to approve
 
+- [ ] **About page, "More About UMS":** four new paragraphs (`content/about.ts`, `moreAbout`). "Mission & Values" quotes the
+      company profile, while the Mission & Values page itself still shows general placeholder wording and values (Precision,
+      Safety, Integrity, Collaboration, Reliability, Craft); say whether that page should show the profile's mission, vision and
+      values (Trust, Integrity, Excellence, Honesty, Hard Work, Transparency) instead
+- [ ] Home hero line under the headline and the "Planning" line in How We Deliver were lightly reworded
+
 - [ ] Homepage: services slider lines (`content/home.ts`), FAQ answers, "How We Deliver" lines, the Credentials &
   Milestones lines (`components/home/Credentials.tsx`, general wording; replace with real credentials when available)
 - [ ] CTA band sentence (`components/layout/CTABand.tsx`)

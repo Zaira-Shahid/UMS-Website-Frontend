@@ -7,7 +7,7 @@ import { CenterTitle } from "@/components/ui/CenterTitle";
 import { PageBanner } from "@/components/ui/PageBanner";
 import { ProjectBand } from "@/components/ui/ProjectBand";
 import { ServiceCard } from "@/components/ui/Card";
-import { serviceLabel } from "@/content/service-labels";
+import { moreAbout, whatWeDo, whoWeAre } from "@/content/about";
 import { services } from "@/content/services";
 import { contact } from "@/content/site";
 import { breadcrumbLd, pageMetadata } from "@/lib/seo";
@@ -18,12 +18,8 @@ export const metadata = pageMetadata({
   path: "/about",
 });
 
-const explore = [
-  { href: "/about/mission-values", title: "Mission & Values", text: "What guides our work." },
-  { href: "/about/capabilities", title: "Capabilities", text: "How the work is planned and delivered." },
-  { href: "/quality-safety-delivery", title: "Quality, Safety & Delivery", text: "How MEP work is checked, made safe and handed over." },
-  { href: "/industries", title: "Industries", text: "The sectors our disciplines serve." },
-];
+/** The five disciplines; Integrated MEP is the combined offering of these, not a sixth. */
+const disciplines = services.filter((s) => s.slug !== "integrated-mep");
 
 export default function AboutPage() {
   return (
@@ -39,8 +35,7 @@ export default function AboutPage() {
         <div className="wrap">
           <CenterTitle id="who-title" lead="Who We Are" />
           <p className="mx-auto mt-6 max-w-4xl text-center text-lg leading-relaxed text-navy md:text-xl">
-            Ultimate Mechanical Solutions (UMS) is a mechanical, electrical and plumbing contractor. We coordinate HVAC, fire protection, plumbing, electrical and ELV, and pools and fountains work, delivered
-            separately or as one integrated scope.
+            {whoWeAre}
           </p>
           <ul className="mt-10 grid gap-5 md:grid-cols-2">
             {contact.offices.map((o) => (
@@ -55,14 +50,20 @@ export default function AboutPage() {
       <section aria-labelledby="do-title" className="bg-[#f2f7fb] py-12 md:py-16">
         <div className="wrap">
           <CenterTitle id="do-title" lead="What We" accent="Do" />
-          <p className="mx-auto mt-5 max-w-2xl text-center text-lg text-navy">5 disciplines, delivered separately or together.</p>
-          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((s) => (
+          <p className="mx-auto mt-5 max-w-2xl text-center text-lg text-navy">{whatWeDo}</p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+            {disciplines.map((s) => (
               <li key={s.slug}>
-                <ServiceCard slug={s.slug} label={serviceLabel[s.slug]} className="h-full" />
+                <ServiceCard slug={s.slug} label={s.name} className="h-full lg:flex-col lg:justify-center lg:text-center" />
               </li>
             ))}
           </ul>
+          <p className="mt-6 text-center">
+            <Link href="/services/integrated-mep" className="inline-flex items-center gap-2 font-heading text-lg font-bold text-blue-700 hover:text-navy">
+              See the Integrated MEP package
+              <ArrowRight aria-hidden className="size-5" />
+            </Link>
+          </p>
         </div>
       </section>
 
@@ -70,15 +71,15 @@ export default function AboutPage() {
         <div className="wrap">
           <CenterTitle id="explore-title" lead="More About" accent="UMS" />
           <ul className="mt-8 grid gap-4 sm:grid-cols-2">
-            {explore.map((e) => (
+            {moreAbout.map((e) => (
               <li key={e.href}>
                 <Link
                   href={e.href}
-                  className="group flex h-full items-center justify-between gap-4 rounded-card border border-blue/70 bg-white p-5 shadow-card transition duration-200 hover:-translate-y-1 hover:border-blue motion-reduce:transition-none motion-reduce:hover:translate-y-0"
+                  className="group flex h-full items-start justify-between gap-4 rounded-card border border-blue/70 bg-white p-5 shadow-card transition duration-200 hover:-translate-y-1 hover:border-blue motion-reduce:transition-none motion-reduce:hover:translate-y-0"
                 >
                   <span>
                     <span className="block font-heading text-xl font-bold text-navy">{e.title}</span>
-                    <span className="mt-1 block text-base text-navy">{e.text}</span>
+                    <span className="mt-2 block text-base leading-relaxed text-navy">{e.text}</span>
                   </span>
                   <ArrowRight aria-hidden className="size-6 shrink-0 text-blue-700 transition-transform group-hover:translate-x-1" />
                 </Link>
