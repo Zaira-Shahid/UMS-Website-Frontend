@@ -13,11 +13,11 @@ import { site } from "@/content/site";
 import { ogImage, ogImages } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: `${site.name} — MEP Contracting for Complex Buildings` },
+  title: { absolute: `${site.name} — MEP Specialist for Complex Buildings` },
   description: site.description,
   alternates: { canonical: "/" },
-  openGraph: { images: ogImages, type: "website", siteName: `${site.name} — ${site.fullName}`, title: `${site.name} — MEP Contracting for Complex Buildings`, description: site.description, url: "/" },
-  twitter: { card: "summary_large_image", images: [ogImage.url], title: `${site.name} — MEP Contracting for Complex Buildings`, description: site.description },
+  openGraph: { images: ogImages, type: "website", siteName: `${site.name} — ${site.fullName}`, title: `${site.name} — MEP Specialist for Complex Buildings`, description: site.description, url: "/" },
+  twitter: { card: "summary_large_image", images: [ogImage.url], title: `${site.name} — MEP Specialist for Complex Buildings`, description: site.description },
 };
 
 const organizationLd = {

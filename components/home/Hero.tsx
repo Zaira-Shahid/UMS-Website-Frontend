@@ -21,8 +21,8 @@ export function Hero() {
   const { srcSet: mobileSet, ...img } = mobile;
 
   const points = [
-    { text: "6 MEP disciplines", href: "/services" },
-    { text: "Design-to-handover delivery" },
+    { text: "5 MEP disciplines", href: "/services" },
+    { text: "Design to delivery" },
     { text: "Islamabad & Lahore offices" },
   ];
 
@@ -60,9 +60,9 @@ export function Hero() {
               className="hero-in hero-in--head mt-5 text-balance text-[2.25rem] font-extrabold leading-[1.05] text-white lg:text-[clamp(46px,5vw,76px)]"
               style={{ ["--d" as string]: "0.1s" }}
             >
-              <span className="sr-only">MEP Contracting for Complex Buildings</span>
+              <span className="sr-only">MEP Specialist for Complex Buildings</span>
               <span aria-hidden className="lg:block lg:whitespace-nowrap">
-                MEP Contracting for
+                MEP Specialist for
               </span>{" "}
               <span aria-hidden className="text-blue lg:block lg:whitespace-nowrap">
                 Complex <RotatingWord />
@@ -73,7 +73,7 @@ export function Hero() {
               className="hero-in mt-6 max-w-[540px] border-l-[3px] border-blue pl-4 text-base leading-relaxed text-white/80 xl:text-lg"
               style={{ ["--d" as string]: "0.2s" }}
             >
-              Integrated MEP, HVAC, fire fighting, plumbing and electrical services — planned, installed and commissioned as one coordinated scope.
+              HVAC, fire protection, plumbing, pools and fountains, and electrical work — on their own or as one integrated MEP scope, from design to delivery.
             </p>
 
             <div className="hero-in mt-8 flex flex-col gap-4 sm:flex-row" style={{ ["--d" as string]: "0.3s" }}>

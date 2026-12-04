@@ -128,7 +128,7 @@ Sample exact values from the mockups with an eyedropper-style check (read the im
 
 ### H1. Hero (mockups 01, 02)
 - Navy background (`--navy-900`) with a subtle radial glow behind the building.
-- Left: H1 **"MEP Contracting for Complex Buildings"** (white, Montserrat 800), subline **"Five disciplines. One coordinated delivery."**, buttons **Explore Projects** (solid blue → /projects) and **Request a Quote** (outline → /request-a-quote), then text link **"Explore Building Systems →"** with a blue underline (→ /services).
+- Left: H1 **"MEP Specialist for Complex Buildings"** (white, Montserrat 800), subline **"Five disciplines. One coordinated delivery."**, buttons **Explore Projects** (solid blue → /projects) and **Request a Quote** (outline → /request-a-quote), then text link **"Explore Building Systems →"** with a blue underline (→ /services).
 - Right: `hero-building-desktop.png`, large (about 60% of the width), with the edges blended into the navy. Optional: gentle float animation (2–4px), disabled for reduced motion.
 - Bottom: a row of 6 **service chips** (Integrated MEP, HVAC, Fire Fighting, Plumbing, Electrical & ELV, Pools & Fountains), each linking to its service page.
 - Mobile (mockup 02): headline, subline, the two buttons side by side, the text link, then `hero-building-mobile.png` full-width. Chips are replaced by the "Our Services" grid below.

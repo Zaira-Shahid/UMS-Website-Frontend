@@ -14,7 +14,7 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "About UMS",
-  description: "About UMS — Ultimate Mechanical Solutions: MEP contracting for complex buildings, with offices in Islamabad and Lahore.",
+  description: "About UMS — Ultimate Mechanical Solutions: a comprehensive MEP service provider with offices in Islamabad and Lahore.",
   path: "/about",
 });
 
@@ -29,7 +29,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={breadcrumbLd([{ name: "Home", path: "/" }, { name: "About UMS", path: "/about" }])} />
-      <PageBanner title="About UMS" intro="MEP contracting for complex buildings." crumbs={[{ label: "Home", href: "/" }, { label: "About UMS" }]} titleId="about-title" image={{ src: "/images/services/integrated-mep/hero.jpg", width: 948, height: 233 }}>
+      <PageBanner title="About UMS" intro="MEP specialist for complex buildings." crumbs={[{ label: "Home", href: "/" }, { label: "About UMS" }]} titleId="about-title" image={{ src: "/images/services/integrated-mep/hero.jpg", width: 948, height: 233 }}>
         <Button href="/projects" size="lg">
           Explore Projects
         </Button>

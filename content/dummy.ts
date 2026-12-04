@@ -13,7 +13,7 @@
 export const company = {
   name: "Ultimate Mechanical Solutions",
   shortName: "UMS",
-  tagline: "MEP Contracting for Complex Buildings",
+  tagline: "MEP Specialist for Complex Buildings",
 } as const;
 
 /* Mission and values: deliberately general wording. The owner still has to approve or replace it (CONTENT_TO_VERIFY.md). */

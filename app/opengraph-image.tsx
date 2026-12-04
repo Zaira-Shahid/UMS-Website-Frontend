@@ -3,7 +3,7 @@ import path from "node:path";
 import { ImageResponse } from "next/og";
 import { site } from "@/content/site";
 
-export const alt = `${site.name} — ${site.fullName}: MEP contracting for complex buildings`;
+export const alt = `${site.name} — ${site.fullName}: MEP specialist for complex buildings`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -19,7 +19,7 @@ export default async function OpenGraphImage() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={logoSrc} width={430} height={131} alt="" />
         </div>
-        <div style={{ fontSize: 64, fontWeight: 800, marginTop: 44, lineHeight: 1.1 }}>MEP Contracting for Complex Buildings</div>
+        <div style={{ fontSize: 64, fontWeight: 800, marginTop: 44, lineHeight: 1.1 }}>MEP Specialist for Complex Buildings</div>
         <div style={{ fontSize: 32, marginTop: 24, opacity: 0.9 }}>Islamabad &amp; Lahore</div>
       </div>
     ),
