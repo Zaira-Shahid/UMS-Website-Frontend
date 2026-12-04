@@ -14,6 +14,7 @@ export interface BrowserProject {
   /** "Gulberg, Islamabad" or "Multan", where the company profile gives a place. */
   place?: string;
   client?: string;
+  illustrative?: boolean;
   /** The ?sector= value of the project's sector, only when its sector is set. */
   sectorParam?: string;
   image: { src: string; width: number; height: number };
@@ -36,7 +37,7 @@ export function ProjectsView({ projects, sector }: { projects: BrowserProject[];
 
       {shownSectors.map((s) => {
         const inSector = projects.filter((p) => p.sectorParam === s.param);
-        // The All view shows three cards per category (in the order of the company profile); a sector's own view shows them all.
+        // The All view shows three cards per category (the most recent first); a sector's own view shows them all.
         const cards = active === "all" ? inSector.slice(0, 3) : inSector;
         return (
           <section key={s.param} aria-labelledby={`sector-${s.param}`} className="mt-8 first:mt-6 md:mt-10">

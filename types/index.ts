@@ -108,6 +108,12 @@ export interface Project {
   contractor?: string;
   /** Completion year, status, services delivered and size figures: set only when a written source states them. */
   year?: number;
+  /** Order of completion within one year (a higher number was completed later). Used after `year` when sorting. */
+  completionOrder?: number;
+  /** True when the picture is not of this project; it is then always labelled "Illustrative imagery". */
+  illustrative?: boolean;
+  /** Set when the project is not in the company profile but was named by the client. */
+  source?: "client";
   status?: "Completed" | "Ongoing";
   services?: ServiceSlug[];
   stats?: { value: string; label: string }[];

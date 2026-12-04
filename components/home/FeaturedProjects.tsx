@@ -28,7 +28,7 @@ const sectors = featuredSectors
 /** The sharpest picture there is for a project: its stock photo where the home page has one (labelled), otherwise its profile picture. */
 function photoOf(p: Project) {
   const stock = featuredGallery[p.slug]?.[0];
-  return { ...(stock ?? p.image), illustrative: !!stock };
+  return { ...(stock ?? p.image), illustrative: !!stock || !!p.illustrative };
 }
 
 /**

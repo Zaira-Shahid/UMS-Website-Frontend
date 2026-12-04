@@ -186,6 +186,8 @@ export function ruleBasedReply(message: string): ChatReply {
       named.civilContractor && `Civil contractor: ${named.civilContractor}`,
       named.mepContractor && `MEP contractor: ${named.mepContractor}`,
       named.contractor && `Contractor: ${named.contractor}`,
+      named.services?.length && `Services: ${named.services.map(serviceTitle).join(", ")}`,
+      named.year && `Year: ${named.year}`,
     ].filter(Boolean);
     return {
       text: `${named.name} is in the UMS project list.\n${facts.map((f) => `• ${f}`).join("\n")}\n\nI don't have more project details to share, such as scope, dates or values.`,

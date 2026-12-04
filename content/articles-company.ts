@@ -8,7 +8,9 @@ import { projects } from "./projects";
  * `insightAuthor` in content/insights.ts.
  */
 
-const inSector = (sector: string) => projects.filter((p) => p.sector === sector);
+/** The profile's own projects (not the ones the client named later). */
+const profile = projects.filter((p) => p.source !== "client");
+const inSector = (sector: string) => profile.filter((p) => p.sector === sector);
 const names = (list: { name: string }[], n: number) => list.slice(0, n).map((p) => p.name).join(", ");
 
 const portfolio = {
@@ -17,7 +19,7 @@ const portfolio = {
   residential: inSector("residential-mixed-use"),
   institutional: inSector("education-institutional"),
 };
-const unsorted = projects.filter((p) => !p.sector);
+const unsorted = profile.filter((p) => !p.sector);
 
 export const companyArticles: Article[] = [
   {
@@ -225,9 +227,9 @@ export const companyArticles: Article[] = [
     slug: "our-project-portfolio-at-a-glance",
     title: "Our Project Portfolio at a Glance",
     category: "our-work",
-    excerpt: `The ${projects.length} projects named in the UMS company profile: hospitals, malls and offices, apartments, and institutional buildings.`,
+    excerpt: `The ${profile.length} projects named in the UMS company profile: hospitals, malls and offices, apartments, and institutional buildings.`,
     services: ["integrated-mep"],
-    intro: `The UMS company profile names ${projects.length} projects. Each has its own page, with its client, consultant and contractors as the profile gives them. The projects are grouped here by the kind of building their names describe.`,
+    intro: `The UMS company profile names ${profile.length} projects. Each has its own page, with its client, consultant and contractors as the profile gives them. The projects are grouped here by the kind of building their names describe.`,
     sections: [
       {
         heading: `Healthcare (${portfolio.healthcare.length})`,

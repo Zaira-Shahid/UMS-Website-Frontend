@@ -7,6 +7,7 @@ import { ProjectCard } from "@/components/projects/ProjectCard";
 import { SectorPills } from "@/components/projects/SectorPills";
 import { Button } from "@/components/ui/Button";
 import { projects, projectSectors } from "@/content/projects";
+import { serviceLabel } from "@/content/service-labels";
 import { quoteHref } from "@/content/navigation";
 import { site } from "@/content/site";
 import { placeOf, projectBySlug, sectorOf } from "@/lib/projects";
@@ -24,7 +25,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!p) return {};
   const path = `/projects/${p.slug}`;
   const place = placeOf(p);
-  const description = `${p.name}${place ? `, ${place}` : ""}${p.client ? `. Client: ${p.client}` : ""}. A project from the UMS company profile.`;
+  const works = p.services?.map((s) => serviceLabel[s]).join(", ");
+  const description = `${p.name}${place ? `, ${place}` : ""}${p.client ? `. Client: ${p.client}` : ""}${p.source === "client" ? `. ${works} works.` : ". A project from the UMS company profile."}`;
   return {
     title: p.name,
     description,
@@ -57,10 +59,12 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
     ],
   };
 
-  // Only what the company profile states about this project.
+  // Only what is stated about this project in the company profile (or by the client).
   const rows = [
     sector && { label: "Sector", value: sector.label },
     place && { label: "Location", value: place },
+    !!p.services?.length && { label: "Services", value: p.services.map((s) => serviceLabel[s]).join(", ") },
+    !!p.year && { label: "Year", value: String(p.year) },
     p.client && { label: "Client", value: p.client },
     p.consultant && { label: "Consultant", value: p.consultant },
     p.civilContractor && { label: "Civil contractor", value: p.civilContractor },
@@ -112,6 +116,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
               <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#e4eef7]">
                 <Image src={p.image.src} alt={`${p.name}`} fill sizes="(min-width: 1024px) 26rem, 94vw" priority className="object-cover object-[center_35%]" />
               </div>
+              {p.illustrative && <figcaption className="mt-2 text-sm italic text-muted">Illustrative imagery</figcaption>}
             </figure>
             <section aria-labelledby="snapshot-title">
               <h2 id="snapshot-title" className="text-[1.625rem] font-extrabold text-navy md:text-3xl">
@@ -141,7 +146,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
             <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <li key={r.slug} className="relative">
-                  <ProjectCard p={{ slug: r.slug, name: r.name, place: placeOf(r) || undefined, client: r.client, image: r.image }} />
+                  <ProjectCard p={{ slug: r.slug, name: r.name, place: placeOf(r) || undefined, client: r.client, illustrative: r.illustrative, image: r.image }} />
                 </li>
               ))}
             </ul>

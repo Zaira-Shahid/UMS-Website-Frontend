@@ -43,7 +43,51 @@ Jazz Destiny) are listed under "More Projects".
 - [ ] **Not written anywhere in the profile (all 37 projects):** completion year, status (completed / ongoing), the services
       or scope UMS delivered, and any size figure (beds, TR, floors, area, kVA). The one exception is "500 Bed" for the Mukhtar
       A. Sheikh Memorial Welfare Hospital (profile PDF p.13), now shown on its panel. All of these stay hidden until you send
-      them. Without years the Projects page cannot be ordered from recent to past
+      them. 
+- [ ] **Project years (needed to order projects from most recent to oldest).** Add `year` to each project in
+      `content/projects.ts`, and `completionOrder` where two share a year (higher = completed later). Until then the
+      current order is kept. The 2019 website data is not used.
+      - Buch International Hospital (`buch-international-hospital`): year needed
+      - Lady Reading Hospital (`lady-reading-hospital`): year needed
+      - Peshawar General Hospital (`peshawar-general-hospital`): year needed
+      - 500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital (`mukhtar-a-sheikh-memorial-welfare-hospital`): year needed
+      - Sahiwal International Hospital (`sahiwal-international-hospital`): year needed
+      - Ajwa City Hospital (`ajwa-city-hospital-sahiwal`): year needed
+      - Pakistan Children's Heart Hospital & Research Institute (`pakistan-childrens-heart-hospital`): year needed
+      - Fauji Foundation Nursing Hospital (`fauji-foundation-nursing-hospital`): year needed
+      - Fauji Foundation Private Hospital (`fauji-foundation-private-hospital`): year needed
+      - Fauji Foundation Artificial Limb Centre (`fauji-foundation-artificial-limb-centre`): year needed
+      - Elanza Mall (`elanza-mall`): year needed
+      - Mall of Sargodha (`mall-of-sargodha`): year needed
+      - D8 Mall Gulberg (`d8-mall-gulberg`): year needed
+      - Gulberg Mall and Signature Living (`gulberg-mall-and-signature-living`): year needed
+      - Centro Commercial Eighteen (`centro-commercial-eighteen`): year needed
+      - CGGC Head Office at Eighteen (`cggc-head-office-eighteen`): year needed
+      - UBL Tower (`ubl-tower-karachi`): year needed
+      - EOBI House (`eobi-house-g-10-4`): year needed
+      - PTET Tele House (`ptet-tele-house-g-10-4`): year needed
+      - The Garden Residencia (`the-garden-residencia`): year needed
+      - CGGC Apartment Building at Eighteen (`cggc-apartment-building-eighteen`): year needed
+      - Mint Properties Apartments (`mint-properties-apartments-lahore`): year needed
+      - Rhodium Apartment Building (`rhodium-apartment-building`): year needed
+      - Islamabad High Court (`islamabad-high-court`): year needed
+      - Pakistan Cricket Board House (`pakistan-cricket-board-house`): year needed
+      - Conference Hall and Office Block at Prime Minister House (`prime-minister-house-conference-hall-and-office-block`): year needed
+      - Philippine Embassy (`philippine-embassy`): year needed
+      - Turkish Embassy Staff Lodges (`turkish-embassy-staff-lodges`): year needed
+      - Jordan Ambassador Residence (`jordan-ambassador-residence`): year needed
+      - Lecole School (`lecole-school-lahore`): year needed
+      - Fauji Foundation Nursing College (`fauji-foundation-nursing-college`): year needed
+      - Lahore Railway Station (`lahore-railway-station`): year needed
+      - Neela Gumbad (`neela-gumbad-lahore`): year needed
+      - SEE 3 Development (`see-3-development`): year needed
+      - BEE 3 Development (`bee-3-development`): year needed
+      - SEE 2 Development (`see-2-development`): year needed
+      - Trust One Diplomatic Enclave (`trust-one-diplomatic-enclave`): year needed
+      - Grand Hyatt Towers (`grand-hyatt-towers`): year needed
+      - Jazz Destiny (`jazz-destiny`): year needed
+- [ ] **Lahore Railway Station and Neela Gumbad, Lahore** (fountain works, named in your feedback notes; not in the profile):
+      send photos, year and scope. They show a neutral fountain picture labelled "Illustrative imagery"
 - [ ] **Please check the sectors** and tell the developer which to change (for example Grand Hyat Towers, Jazz Destiny, Trust One)
 - [ ] **UMS's role and scope on each project** (the profile does not say which services UMS delivered): send them and each
       project page can show its scope, dates and values

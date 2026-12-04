@@ -15,6 +15,7 @@ export function ProjectCard({ p }: { p: BrowserProject }) {
           sizes="(min-width: 1024px) 31vw, (min-width: 640px) 48vw, 94vw"
           className="object-cover object-[center_35%] transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transition-none motion-reduce:group-hover:scale-100"
         />
+        {p.illustrative && <p className="absolute bottom-0 right-0 bg-navy-950/80 px-2 py-0.5 text-xs italic text-white">Illustrative imagery</p>}
       </div>
       <div className="flex flex-1 flex-col p-4 md:p-5">
         <h3 className="text-xl font-bold leading-tight text-navy">{p.name}</h3>

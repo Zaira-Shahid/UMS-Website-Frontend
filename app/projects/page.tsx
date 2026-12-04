@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 import { placeOf, sectorOf } from "@/lib/projects";
 import { absoluteUrl, jsonLd, ogImage, ogImages } from "@/lib/seo";
 
-const description = "Projects from the UMS company profile, by sector: hospitals, malls and offices, apartments, and institutional buildings such as courts and embassies.";
+const description = "UMS projects by sector: hospitals, malls and offices, apartments, and institutional and public places such as courts and embassies.";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 const banner = { src: "/images/projects/projects-banner.jpg", position: "center" };
 
 export default function ProjectsPage() {
-  const items: BrowserProject[] = projects.map((p) => ({ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, sectorParam: sectorOf(p)?.param, image: p.image }));
+  const items: BrowserProject[] = projects.map((p) => ({ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, sectorParam: sectorOf(p)?.param, image: p.image }));
   const structuredData = [
     {
       "@context": "https://schema.org",
