@@ -549,7 +549,7 @@ label[for],
   }
 }
 
-/* Featured Projects: the text of a panel that has just opened fades in once the panel is mostly open. */
+/* Featured Projects: the text of a strip that has just opened fades in shortly after it starts to widen. */
 @keyframes fp-in {
   from {
     opacity: 0;
@@ -557,7 +557,7 @@ label[for],
   }
 }
 .fp-in {
-  animation: fp-in 0.35s ease-out 0.2s both;
+  animation: fp-in 0.35s ease-out 0.15s both;
 }
 @media (prefers-reduced-motion: reduce) {
   .fp-in {
