@@ -58,7 +58,7 @@ export function Footer() {
               <Link href="/" aria-label={`${site.name} — ${site.fullName}, home`} className="inline-block shrink-0 self-start rounded-lg bg-white px-2 py-1.5">
                 <LogoMark className="h-9" />
               </Link>
-              <p className="max-w-xl text-[0.9375rem] leading-snug text-white/80">MEP contracting for complex buildings, from offices in Islamabad and Lahore.</p>
+              <p className="max-w-xl text-[0.9375rem] leading-snug text-white/80">MEP specialist for complex buildings: 5 MEP disciplines, from our offices in Islamabad and Lahore.</p>
             </div>
             <div className="flex flex-wrap items-center gap-x-5 gap-y-3">
               <p className="font-heading text-lg font-bold text-white">Have a project in mind?</p>

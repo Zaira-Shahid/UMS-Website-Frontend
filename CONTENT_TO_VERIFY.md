@@ -1,7 +1,25 @@
 # Client checklist — what UMS still has to supply or approve
 
 The site is built and live. Nothing below is shown as fact until you confirm it. Tick each item as it is done and send the
-details to the developer, or edit the named file yourself. (Last updated: final QA, v1.0.0.)
+details to the developer, or edit the named file yourself. (Last updated: v1.5.1.)
+
+## Please approve or supply first (five items)
+
+- [ ] **(a) Project years and order.** The Projects page and Featured Projects list the most recent project first, but no
+      project has a year yet, so they keep their old order. Send the completion year of each of the 39 projects (and, for two
+      in the same year, which finished later). The list is in section 4.
+- [ ] **(b) The four "More About UMS" texts** on the About page (Mission & Values, Capabilities, Quality, Safety & Delivery,
+      Industries), in `content/about.ts`.
+- [ ] **(c) The Mission & Values page.** It now shows our mission, vision and six core values (Trust, Integrity, Excellence,
+      Honesty, Hard Work, Transparency) in our own voice, with the same facts as the company profile. Please confirm the wording.
+- [ ] **(d) The three keyword blog articles** (`content/articles-seo.ts`): fire sprinkler systems, fire hose reels vs
+      hydrants, concealed plumbing fixtures. An engineer should check the references to NFPA 13, NFPA 25, EN 671 and the fire
+      safety provisions of the Building Code of Pakistan.
+- [ ] **(e) Choose the next blog articles** from these seven keywords: VRF vs chiller system; fire alarm system cost factors
+      (no prices); water booster pump; storm water drainage design; dancing fountain design; swimming pool filtration system;
+      HVAC maintenance checklist for commercial buildings.
+
+Everything else below is the longer list of what is still open.
 
 > **Top item: WhatsApp number.** The header WhatsApp button is shown, but with no number set it links to the Contact page.
 > Add `contact.whatsapp` in `content/site.ts` (international format, e.g. +92…) and it opens WhatsApp chat instead.
@@ -178,21 +196,14 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
 
 ## 8. Wording to approve
 
-- [ ] **Three new blog articles** (`content/articles-seo.ts`): fire sprinklers, fire hose reels vs hydrants, concealed
-      plumbing fixtures. General technical guidance that cites NFPA 13, NFPA 25, EN 671 and the fire safety provisions of the
-      Building Code of Pakistan: please have an engineer check them
 - [ ] **Industries page** (`content/industries.ts`): new challenges and disciplines for each of the six sectors
 
-- [ ] **About page, "More About UMS":** four new paragraphs (`content/about.ts`, `moreAbout`). "Mission & Values" quotes the
-      company profile, while the Mission & Values page itself still shows general placeholder wording and values (Precision,
-      Safety, Integrity, Collaboration, Reliability, Craft); say whether that page should show the profile's mission, vision and
-      values (Trust, Integrity, Excellence, Honesty, Hard Work, Transparency) instead
 - [ ] Home hero line under the headline and the "Planning" line in How We Deliver were lightly reworded
 
 - [ ] Homepage: services slider lines (`content/home.ts`), FAQ answers, "How We Deliver" lines, the Credentials &
   Milestones lines (`components/home/Credentials.tsx`, general wording; replace with real credentials when available)
 - [ ] CTA band sentence (`components/layout/CTABand.tsx`)
-- [ ] About, Mission & Vision, Values, Capabilities (`content/about.ts`, `content/dummy.ts`)
+- [ ] About, Capabilities (`content/about.ts`)
 - [ ] Quality, Safety & Delivery (`content/quality.ts`)
 - [ ] Services and industries copy (`content/services.ts`, `content/service-pages.ts`, `content/industries.ts`): confirm all six
   disciplines are real UMS offerings
@@ -209,8 +220,8 @@ These appear in the design mockups but are unverified, so they are not used unti
 - Phone, emails and WhatsApp on the Contact mockup, and the map picture
 - The Credentials sentences ("We maintain the essential professional qualifications...")
 - The people shown as UMS staff on the Capabilities mockup
-- The mockup's own mission, vision and six values (Trust, Honesty, Integrity, Hard Work, Excellence, Transparency): the
-  site uses the general wording in `content/dummy.ts` instead
+- The mockup's own mission, vision and values: the site now uses the company profile's mission, vision and six core values
+  (`content/about.ts`)
 - "across commercial, residential and industrial sectors" on the projects band (the site says "by sector")
 
 ## Clients & Project Partners (home page)

@@ -10,12 +10,12 @@ export const insightCategories: { slug: InsightCategory; name: string; summary: 
   {
     slug: "company",
     name: "About UMS",
-    summary: "Who UMS is, what it stands for and how it is organised, in the company's own words.",
+    summary: "Who we are, what we stand for and how we are organised.",
   },
   {
     slug: "our-work",
     name: "Our Work",
-    summary: "The services UMS provides and the projects named in its company profile.",
+    summary: "Our services and the projects we have worked on.",
   },
   {
     slug: "safety-compliance",

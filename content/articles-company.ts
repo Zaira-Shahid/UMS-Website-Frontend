@@ -2,10 +2,9 @@ import type { Article } from "./articles";
 import { projects } from "./projects";
 
 /**
- * Blog posts about UMS itself. Every statement comes from the company's own profile (UMS Profile.pdf) and is reported as what
- * UMS says ("the profile says", "UMS describes"), so nothing here is a claim the company has not made. There are no figures,
- * dates, prices or certificate numbers, and no promises beyond the profile's own words. Attribution is the constant
- * `insightAuthor` in content/insights.ts.
+ * Blog posts about UMS itself, written in the company's own voice ("we"). Every statement is a fact from the company profile
+ * (UMS Profile.pdf); nothing is added to it. There are no figures, dates, prices or certificate numbers, and no promises
+ * beyond the profile's own words. Attribution is the constant `insightAuthor` in content/insights.ts.
  */
 
 /** The profile's own projects (not the ones the client named later). */
@@ -29,24 +28,24 @@ export const companyArticles: Article[] = [
     excerpt: "UMS is an MEP contractor working in fire fighting and suppression, electrical, plumbing and HVAC, with offices in Islamabad and Lahore.",
     services: ["integrated-mep"],
     intro:
-      "Ultimate Mechanical Solutions (UMS) is an MEP contractor. Its company profile describes expertise in MEP works, including fire fighting and fire suppression systems, electrical works, plumbing works and HVAC services.",
+      "Ultimate Mechanical Solutions (UMS) is an MEP contractor with expertise in MEP works, including fire fighting and fire suppression systems, electrical works, plumbing works and HVAC services.",
     sections: [
       {
-        heading: "How UMS works with clients",
+        heading: "How we work with clients",
         body: [
-          "The profile says UMS takes a distinct approach to each client, catering to their specific needs and meeting their expectations exactly. It describes its crew as skilled, experienced and professional, and dedicated to providing the best possible MEP services.",
+          "We take a distinct approach to each client, catering to their specific needs and meeting their expectations exactly. Our crew is skilled, experienced and professional, and dedicated to providing the best possible MEP services.",
         ],
       },
       {
-        heading: "The team",
+        heading: "Our team",
         body: [
-          "The profile describes the company's engineers and technicians as highly qualified and technically proficient, and says this team allows UMS to capture a large share of the market. In its own words, UMS strives to supply the very best of M&P installation, working with clients to develop the right scope of work.",
+          "Our engineers and technicians are highly qualified and technically proficient, which allows us to capture a large share of the market. We strive to supply the very best of MEP installation, working with clients to develop the right scope of work.",
         ],
       },
       {
-        heading: "Where UMS works",
+        heading: "Where we work",
         body: [
-          "UMS reports that it is executing a number of projects in commercial, residential and industrial premises. The company has offices in Islamabad and Lahore; their addresses and contact details are on the Contact page, and the projects named in the company profile are on the Projects page.",
+          "We are executing a number of projects in commercial, residential and industrial premises. We have offices in Islamabad and Lahore; their addresses and contact details are on the Contact page, and our projects are on the Projects page.",
         ],
       },
     ],
@@ -55,23 +54,23 @@ export const companyArticles: Article[] = [
     slug: "our-mission-vision-and-commitment",
     title: "Our Mission, Vision and Commitment",
     category: "company",
-    excerpt: "Three short statements in the UMS company profile set out what the company is for.",
+    excerpt: "Our mission, our vision and our commitment to our clients: three short statements on what we are here for.",
     services: ["integrated-mep"],
-    intro: "The UMS company profile sets out three short statements about what the company is for: its mission, its vision and its commitment to clients.",
+    intro: "Three short statements set out what we are here for: our mission, our vision and our commitment to our clients.",
     sections: [
       {
         heading: "Mission",
-        body: ["The mission is to provide superior specialty contracting services by creating mutually rewarding relationships in a safe, honest and open environment."],
+        body: ["Our mission is to provide superior specialty contracting services by building mutually rewarding relationships in a safe, honest and open environment."],
       },
       {
         heading: "Vision",
-        body: ["The vision is to develop a platform that provides ultimate and precise solutions for M&P related projects."],
+        body: ["Our vision is to be a platform that delivers ultimate and precise solutions for MEP projects."],
       },
       {
         heading: "Commitment",
         body: [
-          "The profile says the company's dedication and commitment to its clients and companions has played an important role in its success. In a short time, it reports, UMS has completed a wide variety of projects, and it says it will not rest until it has produced more ground-breaking projects that offer great value to its clients and customers.",
-          "Client satisfaction and employee commitment to excellence are named as the company's top priorities.",
+          "Our dedication and commitment to our clients and companions has played an important role in our success. In a short time we have completed a wide variety of projects, and we will not rest until we have produced even more ground-breaking projects that offer great value to our clients and customers.",
+          "Client satisfaction and our team's commitment to excellence are our top priorities.",
         ],
       },
     ],
@@ -80,25 +79,25 @@ export const companyArticles: Article[] = [
     slug: "our-core-values",
     title: "Our Core Values",
     category: "company",
-    excerpt: "Trust, integrity, excellence, honesty, hard work and transparency: the six core values in the UMS company profile.",
+    excerpt: "Trust, integrity, excellence, honesty, hard work and transparency: our six core values.",
     services: ["integrated-mep"],
-    intro: "The UMS company profile lists six core values. This is what the profile says about each one.",
+    intro: "We hold six core values. This is what each one means to us.",
     sections: [
-      { heading: "Trust", body: ["UMS values the trust its clients place in it and says it works diligently to maintain that trust."] },
-      { heading: "Integrity", body: ["UMS says it stands by its word and always keeps its commitments."] },
-      { heading: "Excellence", body: ["UMS says it passionately pursues the highest standards and always strives to excel."] },
+      { heading: "Trust", body: ["We value the trust our clients place in us, and we work diligently to maintain it."] },
+      { heading: "Integrity", body: ["We stand by our word and always keep our commitments."] },
+      { heading: "Excellence", body: ["We passionately pursue the highest standards and always strive to excel."] },
       {
         heading: "Honesty",
-        body: ["UMS recognises the importance of its clients' trust and respect, and says it works to maintain a positive atmosphere for everyone."],
+        body: ["We recognise the importance of our clients' trust and respect, and we work to maintain a positive atmosphere for everyone."],
       },
       {
         heading: "Hard work",
-        body: ["UMS promises to put 100% into everything it does for its clients, to help make them leaders in their markets."],
+        body: ["We promise to put 100% into everything we do for our clients, to help make them leaders in their market."],
       },
       {
         heading: "Transparency",
         body: [
-          "UMS says it will always be open and upfront with its clients, with no hidden agendas. It says it values honesty and its clients' opinions, so that clients will find the company transparent.",
+          "We are always open and upfront with our clients, with no hidden agendas. We value honesty and our clients' opinions, so that our clients find us completely transparent.",
         ],
       },
     ],
@@ -107,23 +106,23 @@ export const companyArticles: Article[] = [
     slug: "how-our-team-is-organised",
     title: "How Our Team Is Organised",
     category: "company",
-    excerpt: "The organisation chart in the UMS company profile, from management to the people on site.",
+    excerpt: "Our organisation, from management to the people on site.",
     services: ["integrated-mep"],
-    intro: "The UMS company profile includes an organisation chart. This is what it shows.",
+    intro: "This is how our organisation is structured.",
     sections: [
       {
         heading: "Management and support",
         body: [
-          "The chart shows a CEO and a General Manager. Alongside them it lists Accounts and Administration, QA and QC, a Projects Manager and an HSE Department.",
+          "We are led by a CEO and a General Manager. Alongside them are Accounts and Administration, QA and QC, a Projects Manager and an HSE Department.",
         ],
       },
       {
         heading: "On site",
-        body: ["The chart lists site engineers, a site supervisor, technicians and a draftsman."],
+        body: ["On site we have site engineers, a site supervisor, technicians and a draftsman."],
       },
       {
         heading: "Quality and safety as their own functions",
-        body: ["QA and QC, and HSE (health, safety and environment), each appear as a department of their own in the chart rather than as part of another team."],
+        body: ["QA and QC, and HSE (health, safety and environment), are each a department of their own rather than part of another team."],
       },
     ],
   },
@@ -131,19 +130,19 @@ export const companyArticles: Article[] = [
     slug: "plumbing-solutions-we-provide",
     title: "Plumbing Solutions We Provide",
     category: "our-work",
-    excerpt: "From hot and cold water supply to drainage and sewage treatment: the plumbing work listed in the UMS company profile.",
+    excerpt: "From hot and cold water supply to drainage and sewage treatment: the plumbing work we do.",
     services: ["plumbing"],
-    intro: "The services page of the UMS company profile groups its plumbing work under the heading Plumbing Solutions.",
+    intro: "Our plumbing work is grouped under the heading Plumbing Solutions.",
     sections: [
       {
         heading: "What it covers",
         body: [
-          "The profile lists: hot and cold water supply systems, water filtration systems, irrigation systems, drainage systems, rain water systems, sewage treatment systems and LPG and natural gas systems.",
+          "We provide: hot and cold water supply systems, water filtration systems, irrigation systems, drainage systems, rain water systems, sewage treatment systems and LPG and natural gas systems.",
         ],
       },
       {
         heading: "More on this service",
-        body: ["The Plumbing & Public Health page of this site describes how UMS approaches this discipline."],
+        body: ["Our Plumbing & Public Health page describes this discipline in more detail."],
       },
     ],
   },
@@ -151,17 +150,17 @@ export const companyArticles: Article[] = [
     slug: "hvac-solutions-we-provide",
     title: "HVAC Solutions We Provide",
     category: "our-work",
-    excerpt: "Central plant, VRF systems, ductwork, chilled water piping and boilers: the HVAC work listed in the UMS company profile.",
+    excerpt: "Central plant, VRF systems, ductwork, chilled water piping and boilers: the HVAC work we do.",
     services: ["hvac"],
-    intro: "The services page of the UMS company profile groups its heating, ventilation and air-conditioning work under the heading HVAC Solutions.",
+    intro: "Our heating, ventilation and air-conditioning work is grouped under the heading HVAC Solutions.",
     sections: [
       {
         heading: "What it covers",
-        body: ["The profile lists: central plant heating and cooling systems, VRF systems, duct work, chilled water piping and boiler installation."],
+        body: ["We provide: central plant heating and cooling systems, VRF systems, duct work, chilled water piping and boiler installation."],
       },
       {
         heading: "More on this service",
-        body: ["The HVAC Systems page of this site describes how UMS approaches this discipline."],
+        body: ["Our HVAC Systems page describes this discipline in more detail."],
       },
     ],
   },
@@ -169,19 +168,19 @@ export const companyArticles: Article[] = [
     slug: "fire-fighting-works-we-provide",
     title: "Fire Fighting Works We Provide",
     category: "our-work",
-    excerpt: "Sprinklers, hydrants, hose reels and cabinets, pump rooms and suppression: the fire fighting work listed in the UMS company profile.",
+    excerpt: "Sprinklers, hydrants, hose reels and cabinets, pump rooms and suppression: the fire fighting work we do.",
     services: ["fire-fighting"],
-    intro: "The services page of the UMS company profile groups its fire protection work under the heading Fire Fighting Works.",
+    intro: "Our fire protection work is grouped under the heading Fire Fighting Works.",
     sections: [
       {
         heading: "What it covers",
         body: [
-          "The profile lists: fire sprinkler systems, fire hydrant systems, fire hose reels, fire hose cabinets, fire fighting pump rooms and fire suppression systems.",
+          "We provide: fire sprinkler systems, fire hydrant systems, fire hose reels, fire hose cabinets, fire fighting pump rooms and fire suppression systems.",
         ],
       },
       {
         heading: "More on this service",
-        body: ["The Fire Fighting & Protection page of this site describes how UMS approaches this discipline."],
+        body: ["Our Fire Fighting & Protection page describes this discipline in more detail."],
       },
     ],
   },
@@ -189,19 +188,19 @@ export const companyArticles: Article[] = [
     slug: "electrical-and-elv-solutions-we-provide",
     title: "Electrical and ELV Solutions We Provide",
     category: "our-work",
-    excerpt: "Transmission, extra low voltage, fire alarm, public address and LT panels: the electrical work listed in the UMS company profile.",
+    excerpt: "Transmission, extra low voltage, fire alarm, public address and LT panels: the electrical work we do.",
     services: ["electrical-elv"],
-    intro: "The services page of the UMS company profile groups its electrical work under the heading Electrical Solutions.",
+    intro: "Our electrical work is grouped under the heading Electrical Solutions.",
     sections: [
       {
         heading: "What it covers",
         body: [
-          "The profile lists: high transmission line works, extra low voltage (ELV) systems, fire alarm systems, public address systems and low tension (LT) panels.",
+          "We provide: high transmission line works, extra low voltage (ELV) systems, fire alarm systems, public address systems and low tension (LT) panels.",
         ],
       },
       {
         heading: "More on this service",
-        body: ["The Electrical & ELV page of this site describes how UMS approaches this discipline."],
+        body: ["Our Electrical & ELV page describes this discipline in more detail."],
       },
     ],
   },
@@ -209,17 +208,17 @@ export const companyArticles: Article[] = [
     slug: "fountain-and-swimming-pool-solutions-we-provide",
     title: "Fountain and Swimming Pool Solutions We Provide",
     category: "our-work",
-    excerpt: "Swimming pool systems, fountains and water falls: the water feature work listed in the UMS company profile.",
+    excerpt: "Swimming pool systems, fountains and water falls: the water feature work we do.",
     services: ["pools-fountains"],
-    intro: "The services page of the UMS company profile groups its water feature work under the heading Fountain & Swimming Pool Solutions.",
+    intro: "Our water feature work is grouped under the heading Fountain & Swimming Pool Solutions.",
     sections: [
       {
         heading: "What it covers",
-        body: ["The profile lists: swimming pool systems, fountains and water falls."],
+        body: ["We provide: swimming pool systems, fountains and water falls."],
       },
       {
         heading: "More on this service",
-        body: ["The Pools & Fountains page of this site describes how UMS approaches this discipline."],
+        body: ["Our Pools & Fountains page describes this discipline in more detail."],
       },
     ],
   },
@@ -227,9 +226,9 @@ export const companyArticles: Article[] = [
     slug: "our-project-portfolio-at-a-glance",
     title: "Our Project Portfolio at a Glance",
     category: "our-work",
-    excerpt: `The ${profile.length} projects named in the UMS company profile: hospitals, malls and offices, apartments, and institutional buildings.`,
+    excerpt: `Our projects: hospitals, malls and offices, apartments, and institutional buildings.`,
     services: ["integrated-mep"],
-    intro: `The UMS company profile names ${profile.length} projects. Each has its own page, with its client, consultant and contractors as the profile gives them. The projects are grouped here by the kind of building their names describe.`,
+    intro: `Our projects include these ${profile.length}. Each has its own page, with its client, consultant and contractors. They are grouped here by the kind of building.`,
     sections: [
       {
         heading: `Healthcare (${portfolio.healthcare.length})`,

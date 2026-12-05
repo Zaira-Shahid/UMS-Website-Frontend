@@ -1,4 +1,4 @@
-import { Award, Handshake, HardHat, Layers, Ruler, ShieldCheck, type LucideIcon } from "@/components/ui/lucide";
+import { Award, CircleCheck, Handshake, HardHat, Search, ShieldCheck, type LucideIcon } from "@/components/ui/lucide";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CenterTitle } from "@/components/ui/CenterTitle";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -7,11 +7,11 @@ import { breadcrumbLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
   title: "Mission & Values",
-  description: "The mission and values that guide UMS — Ultimate Mechanical Solutions — in its MEP contracting work.",
+  description: "Our mission, vision and core values: trust, integrity, excellence, honesty, hard work and transparency. UMS — Ultimate Mechanical Solutions.",
   path: "/about/mission-values",
 });
 
-const icons: Record<string, LucideIcon> = { ruler: Ruler, hardhat: HardHat, shield: ShieldCheck, handshake: Handshake, layers: Layers, award: Award };
+const icons: Record<string, LucideIcon> = { handshake: Handshake, shield: ShieldCheck, award: Award, check: CircleCheck, hardhat: HardHat, search: Search };
 
 export default function MissionValuesPage() {
   return (
@@ -25,7 +25,7 @@ export default function MissionValuesPage() {
       />
       <PageBanner
         title="Mission & Values"
-        intro="The purpose UMS works towards and the values behind how it works."
+        intro="Our purpose, and the values behind how we work."
         crumbs={[{ label: "Home", href: "/" }, { label: "About UMS", href: "/about" }, { label: "Mission & Values" }]}
         titleId="mv-title"
       />

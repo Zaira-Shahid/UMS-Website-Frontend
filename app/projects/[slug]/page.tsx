@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const path = `/projects/${p.slug}`;
   const place = placeOf(p);
   const works = p.services?.map((s) => serviceLabel[s]).join(", ");
-  const description = `${p.name}${place ? `, ${place}` : ""}${p.client ? `. Client: ${p.client}` : ""}${p.source === "client" ? `. ${works} works.` : ". A project from the UMS company profile."}`;
+  const description = `${p.name}${place ? `, ${place}` : ""}${p.client ? `. Client: ${p.client}` : ""}${p.source === "client" ? `. ${works} works.` : ". A UMS project."}`;
   return {
     title: p.name,
     description,
