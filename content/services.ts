@@ -34,7 +34,7 @@ export const services: Service[] = [
     summary:
       "Mechanical, electrical and plumbing disciplines planned, procured and installed as a single coordinated scope. Services are resolved against the structure and each other on paper, so they fit the building before they reach site.",
     metaDescription:
-      "Integrated MEP contracting for complex buildings: tender review, shop drawings, coordination, procurement, installation, commissioning and handover as one package.",
+      "Integrated MEP for complex buildings: tender review, shop drawings, coordination, procurement, installation, commissioning and handover as one package.",
     accent: "cyan",
     systems: [
       {
