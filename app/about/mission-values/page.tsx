@@ -1,4 +1,4 @@
-import { Award, Eye, Handshake, HardHat, ShieldCheck, type LucideIcon } from "@/components/ui/lucide";
+import { Award, Compass, Eye, Handshake, HardHat, ShieldCheck, type LucideIcon } from "@/components/ui/lucide";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { CenterTitle } from "@/components/ui/CenterTitle";
 import { PageBanner } from "@/components/ui/PageBanner";
@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   path: "/about/mission-values",
 });
 
-const icons: Record<string, LucideIcon> = { handshake: Handshake, shield: ShieldCheck, award: Award, hardhat: HardHat, eye: Eye };
+const icons: Record<string, LucideIcon> = { shield: ShieldCheck, compass: Compass, award: Award, handshake: Handshake, hardhat: HardHat, eye: Eye };
 
 export default function MissionValuesPage() {
   return (

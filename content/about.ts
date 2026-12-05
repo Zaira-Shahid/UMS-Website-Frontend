@@ -25,9 +25,9 @@ export const capabilities: { title: string; text: string; icon: CapabilityIcon }
 ];
 
 /** Core values icons (mockup 14), by value title. */
-export const valueIcons: Record<string, "handshake" | "shield" | "award" | "hardhat" | "eye"> = {
-  Trust: "handshake",
-  Integrity: "shield",
+export const valueIcons: Record<string, "shield" | "compass" | "award" | "handshake" | "hardhat" | "eye"> = {
+  Trust: "shield",
+  Integrity: "compass",
   Excellence: "award",
   Honesty: "handshake",
   "Hard Work": "hardhat",
