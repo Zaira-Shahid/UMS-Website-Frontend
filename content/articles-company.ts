@@ -45,7 +45,7 @@ export const companyArticles: Article[] = [
       {
         heading: "Where we work",
         body: [
-          "We are executing a number of projects in commercial, residential and industrial premises. We have offices in Islamabad and Lahore; their addresses and contact details are on the Contact page, and our projects are on the Projects page.",
+          "Our work spans commercial, residential and industrial premises. We have offices in Islamabad and Lahore; their addresses and contact details are on the Contact page, and our projects are on the Projects page.",
         ],
       },
     ],

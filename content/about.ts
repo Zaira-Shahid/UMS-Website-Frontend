@@ -25,13 +25,13 @@ export const capabilities: { title: string; text: string; icon: CapabilityIcon }
 ];
 
 /** Core values icons (mockup 14), by value title. */
-export const valueIcons: Record<string, "handshake" | "shield" | "award" | "check" | "hardhat" | "search"> = {
+export const valueIcons: Record<string, "handshake" | "shield" | "award" | "hardhat" | "eye"> = {
   Trust: "handshake",
   Integrity: "shield",
   Excellence: "award",
-  Honesty: "check",
+  Honesty: "handshake",
   "Hard Work": "hardhat",
-  Transparency: "search",
+  Transparency: "eye",
 };
 
 /** "Who We Are" and "What We Do" on the About page, in the client's wording. */
