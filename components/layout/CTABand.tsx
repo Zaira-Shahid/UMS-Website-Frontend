@@ -1,34 +1,29 @@
-import Image from "@/components/ui/StaticImage";
+import { ArrowRight } from "@/components/ui/lucide";
+import Link from "next/link";
 import { Button } from "@/components/ui/Button";
 import { quoteHref } from "@/content/navigation";
 
-/** H8 CTA band (mockup 08). Navy, blue bar, heading, one line, two buttons and the wireframe building on the right. */
+/** The enquiry card above the footer: a light-blue rounded card with a short bar, heading, one line, a button and a link. */
 export function CTABand() {
   return (
-    <section aria-labelledby="cta-band-title" className="relative isolate overflow-hidden bg-[#052a45] text-white">
-      <Image
-        src="/images/sections/cta-wireframe-building.png"
-        alt=""
-        width={600}
-        height={453}
-        aria-hidden
-        sizes="40vw"
-        className="pointer-events-none absolute bottom-0 right-0 -z-10 hidden h-[88%] w-auto max-w-[46%] object-contain object-right-bottom opacity-90 [mask-image:linear-gradient(to_right,transparent,black_30%)] md:block"
-      />
-      <div className="wrap py-10 lg:py-12">
-        <div className="max-w-[56rem]">
-          <span aria-hidden className="block h-[7px] w-[6.5rem] bg-blue" />
-          <h2 id="cta-band-title" className="mt-5 text-[clamp(2rem,1rem+3vw,3.5rem)] font-extrabold leading-tight text-white">
-            Let&rsquo;s Discuss Your Project
-          </h2>
-          <p className="mt-4 text-base text-white/90 lg:text-xl">Tell us about your requirements and explore the right MEP engineering solution with UMS.</p>
-          <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href={quoteHref()} variant="primary" size="lg" className="text-lg sm:px-10">
+    <section aria-labelledby="cta-band-title" className="bg-white py-5 lg:py-6">
+      <div className="wrap">
+        <div className="flex flex-col gap-5 rounded-2xl bg-[#ddf3fd] px-5 py-6 md:flex-row md:items-center md:justify-between md:gap-8 lg:px-11">
+          <div>
+            <span aria-hidden className="block h-1.5 w-[5.5rem] bg-blue" />
+            <h2 id="cta-band-title" className="mt-4 text-[clamp(1.75rem,1.1rem+2vw,2.75rem)] font-extrabold leading-tight text-navy">
+              Let&rsquo;s Discuss Your Project
+            </h2>
+            <p className="mt-1 text-base text-navy lg:text-xl">Tell us what you&rsquo;re building and we&rsquo;ll help define the right MEP scope.</p>
+          </div>
+          <div className="flex shrink-0 flex-col gap-3 sm:flex-row sm:items-center sm:gap-8">
+            <Button href={quoteHref()} size="lg" className="px-9 text-lg">
               Request a Quote
+              <ArrowRight aria-hidden className="size-5" />
             </Button>
-            <Button href="/contact" variant="outline-light" size="lg" className="text-lg sm:px-10">
+            <Link href="/contact" className="py-2 text-center text-lg font-semibold text-navy hover:text-blue-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue">
               Contact UMS
-            </Button>
+            </Link>
           </div>
         </div>
       </div>

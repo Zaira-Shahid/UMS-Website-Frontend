@@ -195,10 +195,10 @@ Everything the company says about itself lives in `content/`. Edit the data, not
 
 ### Footer
 
-`components/layout/Footer.tsx`: a top row (official logo on a white badge, one-line intro, "Have a project
-in mind?" and Request a Quote), then Company, Services, Offices and Contact columns, and a bottom bar (© current year, Privacy
-Policy, Sitemap). On phones and tablets the columns are accordions (`FooterColumn.tsx`). Offices, phone and email come from
-`content/site.ts`; WhatsApp, Get Directions and the social icons appear only once set there. The bottom bar carries
+`components/layout/CTABand.tsx` (the light-blue enquiry card) and `components/layout/Footer.tsx`: logo, company name, social
+icons and building illustration, then Explore, Services, Offices and Contact Us columns divided by cyan lines, and a bottom bar
+with the company name and Privacy Policy. On phones and tablets the columns are accordions (`FooterColumn.tsx`). Addresses come
+from `content/site.ts`; a social icon appears only once its URL (or the WhatsApp number) is set there. The bottom bar carries
 `data-footer-bar`, which the chat button uses to lift itself above the bar.
 
 ### Our Services and Featured Projects

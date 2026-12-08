@@ -12,8 +12,12 @@ export function FooterColumn({ title, id, children, className }: { title: string
   const [open, setOpen] = useState(false);
   return (
     <div className={cn("min-w-0 border-t border-white/15 lg:border-t-0", className)}>
-      <h2 className="m-0 font-heading text-lg font-bold leading-tight text-white">
-        <span className="hidden pb-3 lg:block">{title}</span>
+      <h2 className="m-0 font-heading text-xl font-bold leading-tight text-white">
+        {/* From the large breakpoint: the heading with its cyan underline bar */}
+        <span className="hidden pb-3 lg:block">
+          {title}
+          <span aria-hidden className="mt-2 block h-1 w-20 rounded-full bg-cyan" />
+        </span>
         <button
           type="button"
           aria-expanded={open}

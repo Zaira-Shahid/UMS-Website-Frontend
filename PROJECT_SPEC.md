@@ -114,12 +114,11 @@ Sample exact values from the mockups with an eyedropper-style check (read the im
 - Services and About keep the light dropdown panels already built (vertical rows with thumbnails/icons, "Services overview ↗"), restyled to these colours and fonts.
 - Mobile: logo, "Get a Quote" navy pill, WhatsApp (only if configured), hamburger opening the existing full-screen menu restyled.
 
-### 4.2 Footer
-- Near-black navy with a cyan top line, compact.
-- Top row: the logo on a white badge, a one-line intro, "Have a project in mind?" and a cyan outlined "Request a Quote" button.
-- Columns: **Company** (About, Capabilities, Industries, Projects, Blog, Careers), **Services** (the service pages, in the site order), **Offices**, **Contact**. Contact fields come only from `content/site.ts`.
-- **Each social icon, WhatsApp and Get Directions render only when set in `content/site.ts`.**
-- Bottom bar: © current year, Privacy Policy, Sitemap. The chat button never covers it.
+### 4.2 Footer (owner's reference image)
+- Above it, a light-blue rounded card: "Let's Discuss Your Project", one line, a blue "Request a Quote" button and a "Contact UMS" link.
+- Navy footer. Columns separated by thin cyan lines, headings with cyan underline bars: brand (logo badge, company name, social icons, building illustration), **Explore** (About UMS, Projects, Industries, Blog, Careers), **Services** (in the site order), **Offices** (city and address), **Contact Us** (Office Locations, "Request a Quote").
+- **Each social icon renders only when set in `content/site.ts`.**
+- Bottom bar with a cyan line: company name left, Privacy Policy right. The chat button never covers it.
 - Below 1024px the columns are accordions.
 
 ---
