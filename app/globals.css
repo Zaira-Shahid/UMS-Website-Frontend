@@ -549,13 +549,13 @@ label[for],
   }
 }
 
-/* Footer logo: no badge behind it. A soft light sweeps across the lettering every few seconds, and the logo lifts and glows on
+/* Light logo on a dark background (footer, chat header): no badge behind it. A soft light sweeps across the lettering every few seconds, and the logo lifts and glows on
    hover or focus. The sweep is the logo's own shape (a mask), so it never lights the background. Off with reduced motion. */
-.footer-logo {
+.logo-shine {
   position: relative;
   transition: transform 0.3s ease, filter 0.3s ease;
 }
-.footer-logo::after {
+.logo-shine::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -565,14 +565,14 @@ label[for],
   background-position: 130% 0;
   -webkit-mask: url(/brand/ums-logo-official-light.png) left center / contain no-repeat;
   mask: url(/brand/ums-logo-official-light.png) left center / contain no-repeat;
-  animation: footer-logo-shine 6s ease-in-out 1.2s infinite;
+  animation: logo-shine-sweep 6s ease-in-out 1.2s infinite;
 }
-.footer-logo:hover,
-.footer-logo:focus-visible {
+.logo-shine:hover,
+.logo-shine:focus-visible {
   transform: translateY(-2px) scale(1.04);
   filter: drop-shadow(0 0 10px rgb(34 211 238 / 0.55));
 }
-@keyframes footer-logo-shine {
+@keyframes logo-shine-sweep {
   0% {
     background-position: 130% 0;
   }
@@ -582,13 +582,13 @@ label[for],
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .footer-logo::after {
+  .logo-shine::after {
     animation: none;
     display: none;
   }
-  .footer-logo,
-  .footer-logo:hover,
-  .footer-logo:focus-visible {
+  .logo-shine,
+  .logo-shine:hover,
+  .logo-shine:focus-visible {
     transition: none;
     transform: none;
   }
