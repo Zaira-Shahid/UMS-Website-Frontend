@@ -23,7 +23,6 @@ export function Hero() {
   const points = [
     { text: "5 MEP disciplines", href: "/services" },
     { text: "Design to delivery" },
-    { text: "Islamabad & Lahore offices" },
   ];
 
   return (
@@ -43,21 +42,10 @@ export function Hero() {
         {/* Stacked below 1024px. From 1024px the text column has a capped width and a 48px gap before the image, so the headline never runs under it. */}
         <HeroStage desktopSet={desktopSet ?? ""} mobileSet={mobileSet ?? ""} img={{ ...img, alt: common.alt }}>
           <div>
-            <p
-              className="hero-in inline-flex max-w-full items-center gap-2.5 rounded-3xl border border-[#5CC4EE]/40 bg-[rgb(27_166_232/0.12)] px-3.5 py-1.5 text-[12px] font-semibold uppercase leading-snug tracking-[0.14em] text-[#5CC4EE]"
-              style={{ ["--d" as string]: "0s" }}
-            >
-              <span aria-hidden className="relative flex size-2 shrink-0">
-                <span className="hero-ping absolute inline-flex size-full rounded-full bg-[#5CC4EE]" />
-                <span className="relative inline-flex size-2 rounded-full bg-[#5CC4EE]" />
-              </span>
-              MEP Contractors · Islamabad &amp; Lahore
-            </p>
-
             {/* Screen readers (and search engines) get the plain sentence; the rotating word is hidden from them. */}
             <h1
               id="home-title"
-              className="hero-in hero-in--head mt-5 text-balance text-[2.25rem] font-extrabold leading-[1.05] text-white lg:text-[clamp(46px,5vw,76px)]"
+              className="hero-in hero-in--head text-balance text-[2.25rem] font-extrabold leading-[1.05] text-white lg:text-[clamp(46px,5vw,76px)]"
               style={{ ["--d" as string]: "0.1s" }}
             >
               <span className="sr-only">MEP Specialist for Complex Buildings</span>

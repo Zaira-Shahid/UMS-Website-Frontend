@@ -21,8 +21,9 @@ details to the developer, or edit the named file yourself. (Last updated: v1.5.1
 
 Everything else below is the longer list of what is still open.
 
-> **Top item: WhatsApp number.** The header WhatsApp button is shown, but with no number set it links to the Contact page.
-> Add `contact.whatsapp` in `content/site.ts` (international format, e.g. +92…) and it opens WhatsApp chat instead.
+> **Top item: WhatsApp number.** The header and footer WhatsApp buttons open a chat with +92 333 1811113, the office mobile number
+> published on umss.pk, used as a placeholder. Please confirm that number is on WhatsApp, or give the right one
+> (`contact.whatsapp` in `content/site.ts`, international format).
 
 ## 1. Company contact details (`content/site.ts`, the `contact` object)
 
@@ -33,7 +34,7 @@ All of these are empty today and appear on the site only once filled.
       Please confirm they are still current
 - [ ] **Both offices:** opening hours and a map link (Google Maps "share" link)
 - [ ] **Company phone and emails:** `phone`, `email.general`, `email.tenders`, `email.careers`
-- [ ] **WhatsApp number** in international format (shows the green header button and footer icon)
+- [ ] **WhatsApp number** in international format: currently +92 333 1811113 (see the top note)
 - [ ] **Social profiles:** the footer icons currently link to each platform's home page as temporary placeholders. Send UMS's real LinkedIn, Facebook, Instagram, YouTube, X and TikTok URLs to replace them (`content/site.ts`, `social`)
 - [ ] **Domain:** set `NEXT_PUBLIC_SITE_URL` to the real address (default `https://umss.pk`)
 

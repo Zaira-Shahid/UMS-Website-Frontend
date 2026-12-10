@@ -45,8 +45,8 @@ export const contact = {
   email: { general: "", tenders: "", careers: "" },
   /** Main phone number, if the company has one that is not an office line. */
   phone: "",
-  /** International format, e.g. "+92 300 0000000". Used for the wa.me link. */
-  whatsapp: "",
+  /** International format. Used for the wa.me link. TEMPORARY: this is the office mobile number published on umss.pk (0333 1811113); confirm it is on WhatsApp (CONTENT_TO_VERIFY.md). */
+  whatsapp: "+92 333 1811113",
   /** Full profile URLs. */
   /** TEMPORARY placeholders: each points to the platform's own home page, not to a UMS page. Replace with UMS's real profile URLs (CONTENT_TO_VERIFY.md). */
   social: {
