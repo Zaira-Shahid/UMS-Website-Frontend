@@ -549,6 +549,51 @@ label[for],
   }
 }
 
+/* Footer logo: no badge behind it. A soft light sweeps across the lettering every few seconds, and the logo lifts and glows on
+   hover or focus. The sweep is the logo's own shape (a mask), so it never lights the background. Off with reduced motion. */
+.footer-logo {
+  position: relative;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+.footer-logo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgb(255 255 255 / 0.95) 50%, transparent 62%) no-repeat;
+  background-size: 280% 100%;
+  background-position: 130% 0;
+  -webkit-mask: url(/brand/ums-logo-official-light.png) left center / contain no-repeat;
+  mask: url(/brand/ums-logo-official-light.png) left center / contain no-repeat;
+  animation: footer-logo-shine 6s ease-in-out 1.2s infinite;
+}
+.footer-logo:hover,
+.footer-logo:focus-visible {
+  transform: translateY(-2px) scale(1.04);
+  filter: drop-shadow(0 0 10px rgb(34 211 238 / 0.55));
+}
+@keyframes footer-logo-shine {
+  0% {
+    background-position: 130% 0;
+  }
+  35%,
+  100% {
+    background-position: -30% 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .footer-logo::after {
+    animation: none;
+    display: none;
+  }
+  .footer-logo,
+  .footer-logo:hover,
+  .footer-logo:focus-visible {
+    transition: none;
+    transform: none;
+  }
+}
+
 /* Featured Projects: the text of a strip that has just opened fades in shortly after it starts to widen. */
 @keyframes fp-in {
   from {

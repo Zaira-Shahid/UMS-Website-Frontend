@@ -11,10 +11,12 @@ import { cn } from "@/lib/utils";
 const SRC = "/brand/ums-logo-official.png";
 const WIDTH = 668;
 const HEIGHT = 203;
+/** The same artwork recoloured for dark backgrounds (the dark gear and lettering turned white), so it needs no white badge. */
+const LIGHT_SRC = "/brand/ums-logo-official-light.png";
 
 /** The logo artwork. Pass `decorative` when text next to it already says the name, so it is hidden from assistive technology. */
-export function LogoMark({ className, decorative = false, priority = false }: { className?: string; decorative?: boolean; priority?: boolean }) {
-  return <Image src={SRC} width={WIDTH} height={HEIGHT} alt={decorative ? "" : site.fullName} priority={priority} sizes="(min-width: 1280px) 290px, 240px" quality={90} className={cn("h-auto w-auto", className)} />;
+export function LogoMark({ className, decorative = false, priority = false, light = false }: { className?: string; decorative?: boolean; priority?: boolean; light?: boolean }) {
+  return <Image src={light ? LIGHT_SRC : SRC} width={WIDTH} height={HEIGHT} alt={decorative ? "" : site.fullName} priority={priority} sizes="(min-width: 1280px) 290px, 240px" quality={90} className={cn("h-auto w-auto", className)} />;
 }
 
 /** The logo as a link to the homepage (header and mobile menu): about 40 to 44px high on phones and 52px on desktop. */

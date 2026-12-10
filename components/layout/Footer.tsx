@@ -48,8 +48,8 @@ export function Footer() {
         <div className="wrap grid pt-6 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-6 xl:grid-cols-[1.45fr_0.9fr_1.05fr_1.35fr_0.95fr]">
           {/* Brand */}
           <div className="min-w-0 pb-4 lg:col-span-4 lg:pb-0 xl:col-span-1">
-            <Link href="/" aria-label={`${site.name} — ${site.fullName}, home`} className="inline-block rounded-lg bg-white px-3 py-2">
-              <LogoMark className="h-10" />
+            <Link href="/" aria-label={`${site.name} — ${site.fullName}, home`} className="footer-logo inline-block">
+              <LogoMark light className="h-14" />
             </Link>
             <p className="mt-2 font-heading text-xl font-bold leading-tight text-white">{site.fullName}</p>
             <span aria-hidden className="mt-1 block h-[3px] w-14 rounded-full bg-cyan" />
