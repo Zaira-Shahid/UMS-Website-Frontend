@@ -53,8 +53,16 @@ export function Footer() {
             </Link>
             <p className="mt-2 font-heading text-xl font-bold leading-tight text-white">{site.fullName}</p>
             <span aria-hidden className="mt-1 block h-[3px] w-14 rounded-full bg-cyan" />
+            <Image
+              src="/images/sections/footer-building.png"
+              alt=""
+              width={417}
+              height={145}
+              sizes="15rem"
+              className="ml-4 mt-2 h-auto w-full max-w-[12rem] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
+            />
             {socials.length > 0 && (
-              <ul className="mt-2 flex flex-wrap gap-x-2 gap-y-1" aria-label="Social links">
+              <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1" aria-label="Social links">
                 {socials.map(({ label, href, Icon }) => (
                   <li key={label}>
                     <a
@@ -70,14 +78,6 @@ export function Footer() {
                 ))}
               </ul>
             )}
-            <Image
-              src="/images/sections/footer-building.png"
-              alt=""
-              width={417}
-              height={145}
-              sizes="15rem"
-              className="ml-4 mt-2 h-auto w-full max-w-[12rem] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
-            />
           </div>
 
           <FooterColumn title="Explore" id="footer-explore" className={divider}>
