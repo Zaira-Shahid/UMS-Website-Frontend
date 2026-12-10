@@ -12,9 +12,9 @@ export function FooterColumn({ title, id, children, className }: { title: string
   const [open, setOpen] = useState(false);
   return (
     <div className={cn("min-w-0 border-t border-white/15 lg:border-t-0", className)}>
-      <h2 className="m-0 font-heading text-base font-bold leading-tight text-white">
+      <h2 className="m-0 font-heading text-xl font-bold leading-tight text-white">
         {/* From the large breakpoint: the heading with its cyan underline bar */}
-        <span className="hidden pb-2 lg:block">
+        <span className="hidden pb-2.5 lg:block">
           {title}
           <span aria-hidden className="mt-1.5 block h-[3px] w-14 rounded-full bg-cyan" />
         </span>
@@ -23,7 +23,7 @@ export function FooterColumn({ title, id, children, className }: { title: string
           aria-expanded={open}
           aria-controls={`${id}-body`}
           onClick={() => setOpen((o) => !o)}
-          className="flex w-full cursor-pointer items-center justify-between py-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan lg:hidden"
+          className="flex w-full cursor-pointer items-center justify-between py-3 text-left focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan lg:hidden"
         >
           {title}
           <ChevronDown aria-hidden className={cn("size-5 text-cyan transition-transform", open && "rotate-180")} />

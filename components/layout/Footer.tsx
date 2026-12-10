@@ -36,7 +36,7 @@ const explore = [
   { label: "Careers", href: "/careers" },
 ];
 
-const link = "inline-block py-0.5 text-sm text-white/90 transition-colors hover:text-cyan focus-visible:text-cyan";
+const link = "inline-block py-[3px] text-base text-white/90 transition-colors hover:text-cyan focus-visible:text-cyan";
 /** From the large breakpoint the columns are separated by a thin cyan line. */
 const divider = "lg:border-l-2 lg:border-cyan/80 lg:pl-6 2xl:pl-10";
 
@@ -45,13 +45,13 @@ export function Footer() {
     <>
       <FooterCTA />
       <footer className="bg-[#04233f] text-white">
-        <div className="wrap grid pt-4 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-5 xl:grid-cols-[1.45fr_0.9fr_1.05fr_1.35fr_0.95fr]">
+        <div className="wrap grid pt-6 lg:grid-cols-4 lg:gap-x-6 lg:gap-y-6 xl:grid-cols-[1.45fr_0.9fr_1.05fr_1.35fr_0.95fr]">
           {/* Brand */}
           <div className="min-w-0 pb-4 lg:col-span-4 lg:pb-0 xl:col-span-1">
             <Link href="/" aria-label={`${site.name} — ${site.fullName}, home`} className="inline-block rounded-lg bg-white px-3 py-2">
-              <LogoMark className="h-14" />
+              <LogoMark className="h-10" />
             </Link>
-            <p className="mt-1.5 font-heading text-base font-bold leading-tight text-white">{site.fullName}</p>
+            <p className="mt-2 font-heading text-xl font-bold leading-tight text-white">{site.fullName}</p>
             <span aria-hidden className="mt-1 block h-[3px] w-14 rounded-full bg-cyan" />
             {socials.length > 0 && (
               <ul className="mt-2 flex flex-wrap gap-x-2 gap-y-1" aria-label="Social links">
@@ -64,7 +64,7 @@ export function Footer() {
                       aria-label={`${label} (opens in a new tab)`}
                       className="flex size-8 items-center justify-center text-white transition-colors hover:text-cyan focus-visible:text-cyan"
                     >
-                      <Icon className="size-5" />
+                      <Icon className="size-[1.375rem]" />
                     </a>
                   </li>
                 ))}
@@ -76,7 +76,7 @@ export function Footer() {
               width={417}
               height={145}
               sizes="15rem"
-              className="ml-4 mt-1 h-auto w-full max-w-[10rem] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
+              className="ml-4 mt-2 h-auto w-full max-w-[12rem] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)]"
             />
           </div>
 
@@ -109,11 +109,11 @@ export function Footer() {
           </FooterColumn>
 
           <FooterColumn title="Offices" id="footer-offices" className={divider}>
-            <ul className="space-y-2">
+            <ul className="space-y-3">
               {contact.offices.map((o) => (
                 <li key={o.city}>
-                  <p className="font-heading text-[0.9375rem] font-bold text-white">{o.city} —</p>
-                  {o.address && <p className="max-w-[19rem] text-[0.8125rem] leading-snug text-white/85">{o.address}</p>}
+                  <p className="font-heading text-[1.0625rem] font-bold text-white">{o.city} —</p>
+                  {o.address && <p className="max-w-[19rem] text-[0.9375rem] leading-snug text-white/85">{o.address}</p>}
                 </li>
               ))}
             </ul>
@@ -124,7 +124,7 @@ export function Footer() {
               Office Locations
             </Link>
             <div className="mt-2">
-              <Button href={quoteHref()} variant="outline-cyan" size="sm" className="h-9 px-3 text-sm">
+              <Button href={quoteHref()} variant="outline-cyan" size="sm" className="h-10 px-4 text-base">
                 Request a Quote
               </Button>
             </div>
@@ -133,7 +133,7 @@ export function Footer() {
 
         {/* Bottom bar. The chat button lifts itself above this bar (see components/chat/ChatWidget.tsx). */}
         <div data-footer-bar className="wrap">
-          <div className="mt-3 flex flex-col gap-1 border-t border-cyan/80 py-2 text-[0.8125rem] text-white/90 sm:flex-row sm:items-center sm:justify-between">
+          <div className="mt-4 flex flex-col gap-1 border-t border-cyan/80 py-3 text-[0.9375rem] text-white/90 sm:flex-row sm:items-center sm:justify-between">
             <p>{site.fullName}</p>
             <Link href="/privacy-policy" className="hover:text-cyan focus-visible:text-cyan">
               Privacy Policy
