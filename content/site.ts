@@ -48,7 +48,15 @@ export const contact = {
   /** International format, e.g. "+92 300 0000000". Used for the wa.me link. */
   whatsapp: "",
   /** Full profile URLs. */
-  social: { linkedin: "", facebook: "", instagram: "", youtube: "", x: "", tiktok: "" },
+  /** TEMPORARY placeholders: each points to the platform's own home page, not to a UMS page. Replace with UMS's real profile URLs (CONTENT_TO_VERIFY.md). */
+  social: {
+    linkedin: "https://www.linkedin.com/",
+    facebook: "https://www.facebook.com/",
+    instagram: "https://www.instagram.com/",
+    youtube: "https://www.youtube.com/",
+    x: "https://x.com/",
+    tiktok: "https://www.tiktok.com/",
+  },
 };
 
 export const site = {
