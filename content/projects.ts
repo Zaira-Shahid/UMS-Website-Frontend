@@ -88,9 +88,9 @@ const list: Project[] = [
 
   // Institutional
   // source: company profile p.15
-  { slug: "islamabad-high-court", name: "Islamabad High Court", sector: I, city: "Islamabad", area: "G-5", client: "PWD", consultant: "Matrix Design", civilContractor: "HRL", year: undefined, completionOrder: undefined, image: img("islamabad-high-court", 271, 150) },
+  { slug: "islamabad-high-court", name: "Islamabad High Court", sector: I, city: "Islamabad", area: "G-5", client: "PWD", consultant: "Matrix Design", civilContractor: "HRL", year: undefined, completionOrder: undefined, image: img("islamabad-high-court-hd", 1600, 840) },
   // source: company profile p.14
-  { slug: "pakistan-cricket-board-house", name: "Pakistan Cricket Board House", sector: I, city: "Lahore", area: "Jail Road", client: "PCB", consultant: "NESPAK", civilContractor: "Shahzaman", year: undefined, completionOrder: undefined, image: img("pakistan-cricket-board-house", 273, 210) },
+  { slug: "pakistan-cricket-board-house", name: "Pakistan Cricket Board House", sector: I, city: "Lahore", area: "Jail Road", client: "PCB", consultant: "NESPAK", civilContractor: "Shahzaman", year: undefined, completionOrder: undefined, illustrative: true, image: img("pakistan-cricket-board-house-hd", 1600, 840) },
   // source: company profile p.15
   { slug: "prime-minister-house-conference-hall-and-office-block", name: "Conference Hall and Office Block at Prime Minister House", sector: I, city: "Islamabad", client: "PWD", consultant: "NESPAK", civilContractor: "Ch. Mubarak", year: undefined, completionOrder: undefined, image: img("prime-minister-house-conference-hall-and-office-block", 268, 149) },
   // source: company profile p.17
@@ -100,7 +100,7 @@ const list: Project[] = [
   // source: company profile p.16
   { slug: "jordan-ambassador-residence", name: "Jordan Ambassador Residence", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Jordan Embassy", consultant: "Design Advisor", civilContractor: "Gold Roof", year: undefined, completionOrder: undefined, image: img("jordan-ambassador-residence", 278, 188) },
   // source: company profile p.14
-  { slug: "lecole-school-lahore", name: "Lecole School", sector: I, city: "Lahore", client: "Lecole School", consultant: "Suhail Ahmed Associates", civilContractor: "EMC", year: undefined, completionOrder: undefined, image: img("lecole-school-lahore", 310, 152) },
+  { slug: "lecole-school-lahore", name: "Lecole School", sector: I, city: "Lahore", client: "Lecole School", consultant: "Suhail Ahmed Associates", civilContractor: "EMC", year: undefined, completionOrder: undefined, illustrative: true, image: img("lecole-school-lahore-hd", 1600, 840) },
   // source: company profile p.20
   { slug: "fauji-foundation-nursing-college", name: "Fauji Foundation Nursing College", sector: I, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-nursing-college", 271, 147) },
 
