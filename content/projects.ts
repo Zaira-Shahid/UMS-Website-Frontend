@@ -40,7 +40,7 @@ const list: Project[] = [
   // source: company profile p.13
   { slug: "lady-reading-hospital", name: "Lady Reading Hospital", sector: H, city: "Peshawar", client: "C&W", consultant: "Allied Consultant", civilContractor: "Sarhad Construction", year: undefined, completionOrder: undefined, image: img("lady-reading-hospital", 270, 150) },
   // source: company profile p.12
-  { slug: "peshawar-general-hospital", name: "Peshawar General Hospital", sector: H, city: "Peshawar", client: "PGH", consultant: "Simode", year: undefined, completionOrder: undefined, image: img("peshawar-general-hospital", 300, 268) },
+  { slug: "peshawar-general-hospital", name: "Peshawar General Hospital", sector: H, city: "Peshawar", client: "PGH", consultant: "Simode", year: undefined, completionOrder: undefined, image: img("peshawar-general-hospital-hd", 1600, 1066) },
   // source: company profile p.13
   { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital", 276, 151) },
   // source: company profile p.11
