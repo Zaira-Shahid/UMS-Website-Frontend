@@ -125,6 +125,7 @@ Jazz Destiny) are listed under "More Projects".
 - [ ] **Where some projects are:** the profile gives no city for SEE 3 / BEE 3 / SEE 2 Development, Gulberg Mall and Signature
       Living, Trust One, the Fauji Foundation buildings, the Garden Residencia or the Children's Heart Hospital
 - [x] **Lady Reading Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px). It carries the photographer's watermark and is credited "Photo: Adnan Photography": please get the photographer's permission or an original without the watermark.
+- [x] **D8 Mall Gulberg** uses the rendering you supplied (840 px wide, enlarged to 1600 px) with the Zameen.com mark in its corner, credited "Image: Zameen.com". The building shows the name D8 Heights, so please confirm it is the D8 Mall Gulberg project, and get the developer's permission or the original file.
 - [x] **Elanza Mall** and **Mall of Sargodha** use the AI-made pictures you supplied (1600 px), labelled "Illustrative imagery" because they are not photos of the real buildings. Replace them with real photos when available.
 - [x] **500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital** uses the HD photo you supplied (2560 px wide).
 - [x] **Peshawar General Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px): send the original file if one exists.

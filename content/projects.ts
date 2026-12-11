@@ -62,7 +62,7 @@ const list: Project[] = [
   // source: company profile p.9
   { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", contractor: "Venture Engineering", year: undefined, completionOrder: undefined, illustrative: true, image: img("mall-of-sargodha-hd", 1600, 840) },
   // source: company profile p.10
-  { slug: "d8-mall-gulberg", name: "D8 Mall Gulberg", sector: C, city: "Islamabad", area: "Gulberg", client: "D8 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, image: img("d8-mall-gulberg-islamabad", 278, 190) },
+  { slug: "d8-mall-gulberg", name: "D8 Mall Gulberg", sector: C, city: "Islamabad", area: "Gulberg", client: "D8 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
   // source: company profile p.11
   { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living", 279, 199) },
   // source: company profile p.22
