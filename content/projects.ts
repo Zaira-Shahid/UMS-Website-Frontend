@@ -48,13 +48,13 @@ const list: Project[] = [
   // source: company profile p.25
   { slug: "ajwa-city-hospital-sahiwal", name: "Ajwa City Hospital", sector: H, city: "Sahiwal", client: "Ajwa City", year: undefined, completionOrder: undefined, image: img("ajwa-city-hospital-sahiwal", 269, 148) },
   // source: company profile p.21
-  { slug: "pakistan-childrens-heart-hospital", name: "Pakistan Children's Heart Hospital & Research Institute", sector: H, client: "PCHF", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("pakistan-childrens-heart-hospital", 336, 189) },
+  { slug: "pakistan-childrens-heart-hospital", name: "Pakistan Children's Heart Hospital & Research Institute", sector: H, client: "PCHF", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("pakistan-childrens-heart-hospital-hd", 1600, 842) },
   // source: company profile p.24
   { slug: "fauji-foundation-nursing-hospital", name: "Fauji Foundation Nursing Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-nursing-hospital", 269, 148) },
   // source: company profile p.24
   { slug: "fauji-foundation-private-hospital", name: "Fauji Foundation Private Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-private-hospital", 336, 165) },
   // source: company profile p.20
-  { slug: "fauji-foundation-artificial-limb-centre", name: "Fauji Foundation Artificial Limb Centre", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-artificial-limb-centre", 327, 179) },
+  { slug: "fauji-foundation-artificial-limb-centre", name: "Fauji Foundation Artificial Limb Centre", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("fauji-foundation-artificial-limb-centre-hd", 1600, 842) },
 
   // Commercial & Retail
   // source: company profile p.10
@@ -66,7 +66,7 @@ const list: Project[] = [
   // source: company profile p.11
   { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living", 279, 199) },
   // source: company profile p.22
-  { slug: "centro-commercial-eighteen", name: "Centro Commercial Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "Elite Estates", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("centro-commercial-eighteen-islamabad", 276, 267) },
+  { slug: "centro-commercial-eighteen", name: "Centro Commercial Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "Elite Estates", consultant: "Promag", year: undefined, completionOrder: undefined, illustrative: true, image: img("centro-commercial-eighteen-hd", 1600, 842) },
   // source: company profile p.23
   { slug: "cggc-head-office-eighteen", name: "CGGC Head Office at Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-head-office-eighteen", 273, 147) },
   // source: company profile p.18
@@ -78,7 +78,7 @@ const list: Project[] = [
 
   // Residential
   // source: company profile p.22
-  { slug: "the-garden-residencia", name: "The Garden Residencia", sector: R, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("the-garden-residencia", 297, 352) },
+  { slug: "the-garden-residencia", name: "The Garden Residencia", sector: R, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("the-garden-residencia-hd", 1600, 844) },
   // source: company profile p.23
   { slug: "cggc-apartment-building-eighteen", name: "CGGC Apartment Building at Eighteen", sector: R, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-apartment-building-eighteen", 327, 178) },
   // source: company profile p.17
@@ -118,7 +118,7 @@ const list: Project[] = [
   // source: company profile p.9
   { slug: "see-2-development", name: "SEE 2 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.21
-  { slug: "trust-one-diplomatic-enclave", name: "Trust One Diplomatic Enclave", client: "Trust One Diplomatic Enclave", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("trust-one-diplomatic-enclave", 270, 150) },
+  { slug: "trust-one-diplomatic-enclave", name: "Trust One Diplomatic Enclave", client: "Trust One Diplomatic Enclave", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("trust-one-diplomatic-enclave-hd", 1600, 842) },
   // source: company profile p.18
   { slug: "grand-hyatt-towers", name: "Grand Hyatt Towers", city: "Islamabad", area: "One Constitution Avenue", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("grand-hyatt-towers-hd", 1600, 842) },
   // source: company profile p.26
