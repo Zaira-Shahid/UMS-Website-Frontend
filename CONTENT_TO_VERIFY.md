@@ -124,7 +124,7 @@ Jazz Destiny) are listed under "More Projects".
       and umss.pk. The site uses (0333) 1811113 and umss.pk. Please confirm which phone number is right
 - [ ] **Where some projects are:** the profile gives no city for SEE 3 / BEE 3 / SEE 2 Development, Gulberg Mall and Signature
       Living, Trust One, the Fauji Foundation buildings, the Garden Residencia or the Children's Heart Hospital
-- [x] **UBL Tower** now has an HD photo by King Eliot (CC BY-SA 4.0, Wikimedia Commons), shown with its credit. No other project has a licensed HD photo yet.
+- [x] **UBL Tower** and **Lahore Railway Station** now have HD photos from Wikimedia Commons (CC BY-SA 4.0), shown with their credits. No other project has a licensed HD photo yet; Neela Gumbad still shows the neutral fountain picture.
 - [ ] **Better pictures:** the profile's pictures are small (about 270 to 330 px wide, and many are artist's renderings), so they look
       soft on large cards. Send the original photos or renderings (at least 1200 px wide) for each project
 - [ ] **Home page Featured Projects cards** still use stock architecture photos labelled "Illustrative imagery", because the profile

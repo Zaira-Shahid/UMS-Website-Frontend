@@ -106,7 +106,7 @@ const list: Project[] = [
 
   // Named by the client in the feedback notes (not in the company profile): the name, Lahore and fountain works only.
   // source: client feedback notes
-  { slug: "lahore-railway-station", name: "Lahore Railway Station", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", illustrative: true, year: undefined, completionOrder: undefined, image: fountain },
+  { slug: "lahore-railway-station", name: "Lahore Railway Station", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", photoCredit: { text: "Photo: Joe mon bkk, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Lahore-railway-station.jpg" }, year: undefined, completionOrder: undefined, image: { src: "/images/projects/real/lahore-railway-station-hd.jpg", width: 1600, height: 902 } },
   // source: client feedback notes
   { slug: "neela-gumbad-lahore", name: "Neela Gumbad", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", illustrative: true, year: undefined, completionOrder: undefined, image: fountain },
 

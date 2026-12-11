@@ -132,7 +132,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
               <ul className="mx-auto mt-6 grid max-w-3xl gap-5 sm:grid-cols-2">
                 {works.map((p) => (
                   <li key={p.slug} className="relative">
-                    <ProjectCard p={{ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, note: workNote, image: p.image }} />
+                    <ProjectCard p={{ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, credit: p.photoCredit?.text, note: workNote, image: p.image }} />
                   </li>
                 ))}
               </ul>
