@@ -58,9 +58,9 @@ const list: Project[] = [
 
   // Commercial & Retail
   // source: company profile p.10
-  { slug: "elanza-mall", name: "Elanza Mall", sector: C, city: "Islamabad", area: "Gulberg", client: "Elanza Mall", consultant: "UPDL", year: undefined, completionOrder: undefined, image: img("elanza-mall", 280, 200) },
+  { slug: "elanza-mall", name: "Elanza Mall", sector: C, city: "Islamabad", area: "Gulberg", client: "Elanza Mall", consultant: "UPDL", year: undefined, completionOrder: undefined, illustrative: true, image: img("elanza-mall-hd", 1600, 840) },
   // source: company profile p.9
-  { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", contractor: "Venture Engineering", year: undefined, completionOrder: undefined, image: img("mall-of-sargodha", 270, 283) },
+  { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", contractor: "Venture Engineering", year: undefined, completionOrder: undefined, illustrative: true, image: img("mall-of-sargodha-hd", 1600, 840) },
   // source: company profile p.10
   { slug: "d8-mall-gulberg", name: "D8 Mall Gulberg", sector: C, city: "Islamabad", area: "Gulberg", client: "D8 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, image: img("d8-mall-gulberg-islamabad", 278, 190) },
   // source: company profile p.11
