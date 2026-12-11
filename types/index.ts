@@ -124,6 +124,8 @@ export interface Project {
   status?: "Completed" | "Ongoing";
   services?: ServiceSlug[];
   stats?: { value: string; label: string }[];
+  /** Further pictures, in order, when a project has more than one (the first is `image`). The project page shows them as a gallery. */
+  images?: { src: string; width: number; height: number }[];
   /** The project's picture from the company profile, at its real pixel size. */
   image: { src: string; width: number; height: number };
 }

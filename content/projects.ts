@@ -36,7 +36,7 @@ const I: IndustrySlug = "education-institutional";
 const list: Project[] = [
   // Healthcare
   // source: company profile p.12
-  { slug: "buch-international-hospital", name: "Buch International Hospital", sector: H, city: "Multan", client: "Buch Villas", consultant: "Simod", civilContractor: "Pro-Health", year: undefined, completionOrder: undefined, image: img("buch-international-hospital-hd", 1600, 899) },
+  { slug: "buch-international-hospital", name: "Buch International Hospital", sector: H, city: "Multan", client: "Buch Villas", consultant: "Simod", civilContractor: "Pro-Health", year: undefined, completionOrder: undefined, images: [img("buch-international-hospital-night-hd", 1600, 899), img("buch-international-hospital-hd", 1600, 899)], image: img("buch-international-hospital-night-hd", 1600, 899) },
   // source: company profile p.13
   { slug: "lady-reading-hospital", name: "Lady Reading Hospital", sector: H, city: "Peshawar", client: "C&W", consultant: "Allied Consultant", civilContractor: "Sarhad Construction", year: undefined, completionOrder: undefined, photoCredit: { text: "Photo: Adnan Photography" }, image: img("lady-reading-hospital-hd", 1600, 1200) },
   // source: company profile p.12

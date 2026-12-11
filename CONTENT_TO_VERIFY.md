@@ -127,7 +127,8 @@ Jazz Destiny) are listed under "More Projects".
 - [x] **Lady Reading Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px). It carries the photographer's watermark and is credited "Photo: Adnan Photography": please get the photographer's permission or an original without the watermark.
 - [x] **500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital** uses the HD photo you supplied (2560 px wide).
 - [x] **Peshawar General Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px): send the original file if one exists.
-- [x] **Buch International Hospital** now uses the rendering you supplied (680 px wide, enlarged to 1600 px, so it is still soft at large sizes): send the original file if one exists.
+- [x] **Buch International Hospital** has two pictures: the night photo of the building (first, 680 px enlarged) and the rendering; the project page shows them as a gallery (click the picture for the next one)
+- [x] **Buch International Hospital** rendering: the one you supplied (680 px wide, enlarged to 1600 px, so it is still soft at large sizes): send the original file if one exists.
 - [x] **UBL Tower** and **Lahore Railway Station** now have HD photos from Wikimedia Commons (CC BY-SA 4.0), shown with their credits. No other project has a licensed HD photo yet; Neela Gumbad still shows the neutral fountain picture.
 - [ ] **Better pictures:** the profile's pictures are small (about 270 to 330 px wide, and many are artist's renderings), so they look
       soft on large cards. Send the original photos or renderings (at least 1200 px wide) for each project

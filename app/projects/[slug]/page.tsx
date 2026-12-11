@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ChevronRight } from "@/components/ui/lucide";
 import { ProjectCard } from "@/components/projects/ProjectCard";
+import { ProjectGallery } from "@/components/projects/ProjectGallery";
 import { SectorPills } from "@/components/projects/SectorPills";
 import { Button } from "@/components/ui/Button";
 import { projects, projectSectors } from "@/content/projects";
@@ -113,9 +114,13 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
           {/* The picture from the company profile, shown at about its real size, beside the facts the profile gives */}
           <div className="mt-8 grid items-start gap-8 lg:grid-cols-[minmax(0,26rem)_1fr] lg:gap-12">
             <figure className="max-w-[26rem]">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#e4eef7]">
-                <Image src={p.image.src} alt={`${p.name}`} fill sizes="(min-width: 1024px) 26rem, 94vw" priority className="object-cover object-[center_35%]" />
-              </div>
+              {p.images && p.images.length > 1 ? (
+                <ProjectGallery images={p.images} name={p.name} />
+              ) : (
+                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-[#e4eef7]">
+                  <Image src={p.image.src} alt={`${p.name}`} fill sizes="(min-width: 1024px) 26rem, 94vw" priority className="object-cover object-[center_35%]" />
+                </div>
+              )}
               {p.illustrative && <figcaption className="mt-2 text-sm italic text-muted">Illustrative imagery</figcaption>}
               {p.photoCredit && (
                 <figcaption className="mt-2 text-sm text-muted">
