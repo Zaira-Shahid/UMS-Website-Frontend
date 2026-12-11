@@ -112,11 +112,11 @@ const list: Project[] = [
 
   // The name does not say what kind of building these are: listed under "More Projects"
   // source: company profile p.8
-  { slug: "see-3-development", name: "SEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("see-3-development", 270, 284) },
+  { slug: "see-3-development", name: "SEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.8
-  { slug: "bee-3-development", name: "BEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("bee-3-development", 270, 284) },
+  { slug: "bee-3-development", name: "BEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.9
-  { slug: "see-2-development", name: "SEE 2 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("see-2-development", 270, 284) },
+  { slug: "see-2-development", name: "SEE 2 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.21
   { slug: "trust-one-diplomatic-enclave", name: "Trust One Diplomatic Enclave", client: "Trust One Diplomatic Enclave", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("trust-one-diplomatic-enclave", 270, 150) },
   // source: company profile p.18
