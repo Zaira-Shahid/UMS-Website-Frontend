@@ -82,7 +82,7 @@ const list: Project[] = [
   // source: company profile p.23
   { slug: "cggc-apartment-building-eighteen", name: "CGGC Apartment Building at Eighteen", sector: R, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-apartment-building-eighteen", 327, 178) },
   // source: company profile p.17
-  { slug: "mint-properties-apartments-lahore", name: "Mint Properties Apartments", sector: R, city: "Lahore", client: "60L Apartment (Pvt.) Ltd", consultant: "Innovative Engineering Services", year: undefined, completionOrder: undefined, image: img("mint-properties-apartments-lahore", 294, 188) },
+  { slug: "mint-properties-apartments-lahore", name: "Mint Properties Apartments", sector: R, city: "Lahore", client: "60L Apartment (Pvt.) Ltd", consultant: "Innovative Engineering Services", year: undefined, completionOrder: undefined, illustrative: true, image: img("mint-properties-apartments-lahore-hd", 1600, 843) },
   // source: company profile p.25
   { slug: "rhodium-apartment-building", name: "Rhodium Apartment Building", sector: R, city: "Islamabad", client: "Potohar Builders", consultant: "S. Mehboob & Company", year: undefined, completionOrder: undefined, image: img("rhodium-apartment-building-islamabad", 279, 194) },
 
@@ -92,13 +92,13 @@ const list: Project[] = [
   // source: company profile p.14
   { slug: "pakistan-cricket-board-house", name: "Pakistan Cricket Board House", sector: I, city: "Lahore", area: "Jail Road", client: "PCB", consultant: "NESPAK", civilContractor: "Shahzaman", year: undefined, completionOrder: undefined, illustrative: true, image: img("pakistan-cricket-board-house-hd", 1600, 840) },
   // source: company profile p.15
-  { slug: "prime-minister-house-conference-hall-and-office-block", name: "Conference Hall and Office Block at Prime Minister House", sector: I, city: "Islamabad", client: "PWD", consultant: "NESPAK", civilContractor: "Ch. Mubarak", year: undefined, completionOrder: undefined, image: img("prime-minister-house-conference-hall-and-office-block", 268, 149) },
+  { slug: "prime-minister-house-conference-hall-and-office-block", name: "Conference Hall and Office Block at Prime Minister House", sector: I, city: "Islamabad", client: "PWD", consultant: "NESPAK", civilContractor: "Ch. Mubarak", year: undefined, completionOrder: undefined, illustrative: true, image: img("prime-minister-house-conference-hall-and-office-block-hd", 1600, 843) },
   // source: company profile p.17
-  { slug: "philippine-embassy", name: "Philippine Embassy", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Philippine Embassy", consultant: "SEM Engineers", civilContractor: "Gold Roof", year: undefined, completionOrder: undefined, image: img("philippine-embassy", 270, 156) },
+  { slug: "philippine-embassy", name: "Philippine Embassy", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Philippine Embassy", consultant: "SEM Engineers", civilContractor: "Gold Roof", year: undefined, completionOrder: undefined, illustrative: true, image: img("philippine-embassy-hd", 1600, 842) },
   // source: company profile p.16
-  { slug: "turkish-embassy-staff-lodges", name: "Turkish Embassy Staff Lodges", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Ministry of Foreign Affairs", consultant: "Gürmen Mühendislik Ltd. Şti.", civilContractor: "Siyah Kalem", mepContractor: "Cozmuler", year: undefined, completionOrder: undefined, image: img("turkish-embassy-staff-lodges", 270, 150) },
+  { slug: "turkish-embassy-staff-lodges", name: "Turkish Embassy Staff Lodges", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Ministry of Foreign Affairs", consultant: "Gürmen Mühendislik Ltd. Şti.", civilContractor: "Siyah Kalem", mepContractor: "Cozmuler", year: undefined, completionOrder: undefined, illustrative: true, image: img("turkish-embassy-staff-lodges-hd", 1600, 842) },
   // source: company profile p.16
-  { slug: "jordan-ambassador-residence", name: "Jordan Ambassador Residence", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Jordan Embassy", consultant: "Design Advisor", civilContractor: "Gold Roof", year: undefined, completionOrder: undefined, image: img("jordan-ambassador-residence", 278, 188) },
+  { slug: "jordan-ambassador-residence", name: "Jordan Ambassador Residence", sector: I, city: "Islamabad", area: "Diplomatic Enclave", client: "Jordan Embassy", consultant: "Design Advisor", civilContractor: "Gold Roof", year: undefined, completionOrder: undefined, illustrative: true, image: img("jordan-ambassador-residence-hd", 1600, 842) },
   // source: company profile p.14
   { slug: "lecole-school-lahore", name: "Lecole School", sector: I, city: "Lahore", client: "Lecole School", consultant: "Suhail Ahmed Associates", civilContractor: "EMC", year: undefined, completionOrder: undefined, illustrative: true, image: img("lecole-school-lahore-hd", 1600, 840) },
   // source: company profile p.20
