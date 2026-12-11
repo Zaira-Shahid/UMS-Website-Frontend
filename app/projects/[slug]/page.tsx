@@ -119,10 +119,14 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
               {p.illustrative && <figcaption className="mt-2 text-sm italic text-muted">Illustrative imagery</figcaption>}
               {p.photoCredit && (
                 <figcaption className="mt-2 text-sm text-muted">
-                  <a href={p.photoCredit.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
-                    {p.photoCredit.text}
-                    <span className="sr-only"> (opens in a new tab)</span>
-                  </a>
+                  {p.photoCredit.href ? (
+                    <a href={p.photoCredit.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
+                      {p.photoCredit.text}
+                      <span className="sr-only"> (opens in a new tab)</span>
+                    </a>
+                  ) : (
+                    p.photoCredit.text
+                  )}
                 </figcaption>
               )}
             </figure>

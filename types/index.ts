@@ -116,7 +116,7 @@ export interface Project {
   /** Order of completion within one year (a higher number was completed later). Used after `year` when sorting. */
   completionOrder?: number;
   /** Credit for a picture used under a licence that asks for one (for example Creative Commons). */
-  photoCredit?: { text: string; href: string };
+  photoCredit?: { text: string; href?: string };
   /** True when the picture is not of this project; it is then always labelled "Illustrative imagery". */
   illustrative?: boolean;
   /** Set when the project is not in the company profile but was named by the client. */

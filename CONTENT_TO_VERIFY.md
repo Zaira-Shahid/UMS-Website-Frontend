@@ -124,6 +124,7 @@ Jazz Destiny) are listed under "More Projects".
       and umss.pk. The site uses (0333) 1811113 and umss.pk. Please confirm which phone number is right
 - [ ] **Where some projects are:** the profile gives no city for SEE 3 / BEE 3 / SEE 2 Development, Gulberg Mall and Signature
       Living, Trust One, the Fauji Foundation buildings, the Garden Residencia or the Children's Heart Hospital
+- [x] **Lady Reading Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px). It carries the photographer's watermark and is credited "Photo: Adnan Photography": please get the photographer's permission or an original without the watermark.
 - [x] **500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital** uses the HD photo you supplied (2560 px wide).
 - [x] **Peshawar General Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px): send the original file if one exists.
 - [x] **Buch International Hospital** now uses the rendering you supplied (680 px wide, enlarged to 1600 px, so it is still soft at large sizes): send the original file if one exists.
