@@ -61,10 +61,6 @@ export const featuredSectors: { label: string; industry: IndustrySlug }[] = [
  * Replace them with real project photos when supplied (see CONTENT_TO_VERIFY.md).
  */
 export const featuredGallery: Record<string, { src: string; width: number; height: number }[]> = {
-  "buch-international-hospital": [
-    { src: "/images/projects/featured/buch-1.jpg", width: 640, height: 892 },
-    { src: "/images/projects/featured/buch-2.jpg", width: 640, height: 892 },
-  ],
   "lady-reading-hospital": [
     { src: "/images/projects/featured/lady-1.jpg", width: 480, height: 871 },
     { src: "/images/projects/featured/lady-2.jpg", width: 480, height: 871 },
