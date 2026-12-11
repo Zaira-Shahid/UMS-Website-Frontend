@@ -42,7 +42,7 @@ const list: Project[] = [
   // source: company profile p.12
   { slug: "peshawar-general-hospital", name: "Peshawar General Hospital", sector: H, city: "Peshawar", client: "PGH", consultant: "Simode", year: undefined, completionOrder: undefined, image: img("peshawar-general-hospital-hd", 1600, 1066) },
   // source: company profile p.13
-  { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital", 276, 151) },
+  { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital-hd", 1920, 1153) },
   // source: company profile p.11
   { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, image: img("sahiwal-international-hospital", 278, 191) },
   // source: company profile p.25
