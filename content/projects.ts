@@ -72,9 +72,9 @@ const list: Project[] = [
   // source: company profile p.18
   { slug: "ubl-tower-karachi", name: "UBL Tower", sector: C, city: "Karachi", client: "UBL", consultant: "S. Mehboob & Company", mepContractor: "Mecatech (Pvt.) Ltd", year: undefined, completionOrder: undefined, photoCredit: { text: "Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Ubl_Tower_HQ.jpg" }, image: img("ubl-tower-karachi-hd", 1600, 1200) },
   // source: company profile p.19
-  { slug: "eobi-house-g-10-4", name: "EOBI House", sector: C, city: "Islamabad", area: "G-10/4", client: "EOBI", consultant: "NESPAK", civilContractor: "Builder Associate (Pvt.) Ltd.", year: undefined, completionOrder: undefined, image: img("eobi-house-g-10-4-islamabad", 277, 155) },
+  { slug: "eobi-house-g-10-4", name: "EOBI House", sector: C, city: "Islamabad", area: "G-10/4", client: "EOBI", consultant: "NESPAK", civilContractor: "Builder Associate (Pvt.) Ltd.", year: undefined, completionOrder: undefined, illustrative: true, image: img("eobi-house-g-10-4-hd", 1600, 842) },
   // source: company profile p.19
-  { slug: "ptet-tele-house-g-10-4", name: "PTET Tele House", sector: C, city: "Islamabad", area: "G-10/4", client: "EOBI", consultant: "Naqvi and Siddique", mepContractor: "Builder Associate (Pvt.) Ltd.", year: undefined, completionOrder: undefined, image: img("ptet-tele-house-g-10-4-islamabad", 221, 274) },
+  { slug: "ptet-tele-house-g-10-4", name: "PTET Tele House", sector: C, city: "Islamabad", area: "G-10/4", client: "EOBI", consultant: "Naqvi and Siddique", mepContractor: "Builder Associate (Pvt.) Ltd.", year: undefined, completionOrder: undefined, illustrative: true, image: img("ptet-tele-house-g-10-4-hd", 1600, 842) },
 
   // Residential
   // source: company profile p.22
@@ -102,7 +102,7 @@ const list: Project[] = [
   // source: company profile p.14
   { slug: "lecole-school-lahore", name: "Lecole School", sector: I, city: "Lahore", client: "Lecole School", consultant: "Suhail Ahmed Associates", civilContractor: "EMC", year: undefined, completionOrder: undefined, illustrative: true, image: img("lecole-school-lahore-hd", 1600, 840) },
   // source: company profile p.20
-  { slug: "fauji-foundation-nursing-college", name: "Fauji Foundation Nursing College", sector: I, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-nursing-college", 271, 147) },
+  { slug: "fauji-foundation-nursing-college", name: "Fauji Foundation Nursing College", sector: I, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("fauji-foundation-nursing-college-hd", 1600, 842) },
 
   // Named by the client in the feedback notes (not in the company profile): the name, Lahore and fountain works only.
   // source: client feedback notes
@@ -120,7 +120,7 @@ const list: Project[] = [
   // source: company profile p.21
   { slug: "trust-one-diplomatic-enclave", name: "Trust One Diplomatic Enclave", client: "Trust One Diplomatic Enclave", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, image: img("trust-one-diplomatic-enclave", 270, 150) },
   // source: company profile p.18
-  { slug: "grand-hyatt-towers", name: "Grand Hyatt Towers", city: "Islamabad", area: "One Constitution Avenue", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, image: img("grand-hyat-towers-islamabad", 1121, 544) },
+  { slug: "grand-hyatt-towers", name: "Grand Hyatt Towers", city: "Islamabad", area: "One Constitution Avenue", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("grand-hyatt-towers-hd", 1600, 842) },
   // source: company profile p.26
   { slug: "jazz-destiny", name: "Jazz Destiny", city: "Islamabad", client: "Mobilink Jazz", consultant: "SRDW Design Works", year: undefined, completionOrder: undefined, image: img("jazz-destiny", 272, 335) },
 ];
