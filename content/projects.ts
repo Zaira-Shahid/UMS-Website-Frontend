@@ -46,13 +46,13 @@ const list: Project[] = [
   // source: company profile p.11
   { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, image: img("sahiwal-international-hospital", 278, 191) },
   // source: company profile p.25
-  { slug: "ajwa-city-hospital-sahiwal", name: "Ajwa City Hospital", sector: H, city: "Sahiwal", client: "Ajwa City", year: undefined, completionOrder: undefined, image: img("ajwa-city-hospital-sahiwal", 269, 148) },
+  { slug: "ajwa-city-hospital-sahiwal", name: "Ajwa City Hospital", sector: H, city: "Sahiwal", client: "Ajwa City", year: undefined, completionOrder: undefined, illustrative: true, image: img("ajwa-city-hospital-sahiwal-hd", 1600, 842) },
   // source: company profile p.21
   { slug: "pakistan-childrens-heart-hospital", name: "Pakistan Children's Heart Hospital & Research Institute", sector: H, client: "PCHF", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("pakistan-childrens-heart-hospital-hd", 1600, 842) },
   // source: company profile p.24
-  { slug: "fauji-foundation-nursing-hospital", name: "Fauji Foundation Nursing Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-nursing-hospital", 269, 148) },
+  { slug: "fauji-foundation-nursing-hospital", name: "Fauji Foundation Nursing Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("fauji-foundation-nursing-hospital-hd", 1600, 842) },
   // source: company profile p.24
-  { slug: "fauji-foundation-private-hospital", name: "Fauji Foundation Private Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, image: img("fauji-foundation-private-hospital", 336, 165) },
+  { slug: "fauji-foundation-private-hospital", name: "Fauji Foundation Private Hospital", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("fauji-foundation-private-hospital-hd", 1600, 843) },
   // source: company profile p.20
   { slug: "fauji-foundation-artificial-limb-centre", name: "Fauji Foundation Artificial Limb Centre", sector: H, client: "Pro Health", consultant: "Global Hi-Tech", year: undefined, completionOrder: undefined, illustrative: true, image: img("fauji-foundation-artificial-limb-centre-hd", 1600, 842) },
 
@@ -68,7 +68,7 @@ const list: Project[] = [
   // source: company profile p.22
   { slug: "centro-commercial-eighteen", name: "Centro Commercial Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "Elite Estates", consultant: "Promag", year: undefined, completionOrder: undefined, illustrative: true, image: img("centro-commercial-eighteen-hd", 1600, 842) },
   // source: company profile p.23
-  { slug: "cggc-head-office-eighteen", name: "CGGC Head Office at Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-head-office-eighteen", 273, 147) },
+  { slug: "cggc-head-office-eighteen", name: "CGGC Head Office at Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, illustrative: true, image: img("cggc-head-office-eighteen-hd", 1600, 843) },
   // source: company profile p.18
   { slug: "ubl-tower-karachi", name: "UBL Tower", sector: C, city: "Karachi", client: "UBL", consultant: "S. Mehboob & Company", mepContractor: "Mecatech (Pvt.) Ltd", year: undefined, completionOrder: undefined, photoCredit: { text: "Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Ubl_Tower_HQ.jpg" }, image: img("ubl-tower-karachi-hd", 1600, 1200) },
   // source: company profile p.19
@@ -80,11 +80,11 @@ const list: Project[] = [
   // source: company profile p.22
   { slug: "the-garden-residencia", name: "The Garden Residencia", sector: R, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("the-garden-residencia-hd", 1600, 844) },
   // source: company profile p.23
-  { slug: "cggc-apartment-building-eighteen", name: "CGGC Apartment Building at Eighteen", sector: R, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-apartment-building-eighteen", 327, 178) },
+  { slug: "cggc-apartment-building-eighteen", name: "CGGC Apartment Building at Eighteen", sector: R, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, illustrative: true, image: img("cggc-apartment-building-eighteen-hd", 1600, 842) },
   // source: company profile p.17
   { slug: "mint-properties-apartments-lahore", name: "Mint Properties Apartments", sector: R, city: "Lahore", client: "60L Apartment (Pvt.) Ltd", consultant: "Innovative Engineering Services", year: undefined, completionOrder: undefined, illustrative: true, image: img("mint-properties-apartments-lahore-hd", 1600, 843) },
   // source: company profile p.25
-  { slug: "rhodium-apartment-building", name: "Rhodium Apartment Building", sector: R, city: "Islamabad", client: "Potohar Builders", consultant: "S. Mehboob & Company", year: undefined, completionOrder: undefined, image: img("rhodium-apartment-building-islamabad", 279, 194) },
+  { slug: "rhodium-apartment-building", name: "Rhodium Apartment Building", sector: R, city: "Islamabad", client: "Potohar Builders", consultant: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("rhodium-apartment-building-hd", 1600, 843) },
 
   // Institutional
   // source: company profile p.15
@@ -122,7 +122,7 @@ const list: Project[] = [
   // source: company profile p.18
   { slug: "grand-hyatt-towers", name: "Grand Hyatt Towers", city: "Islamabad", area: "One Constitution Avenue", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("grand-hyatt-towers-hd", 1600, 842) },
   // source: company profile p.26
-  { slug: "jazz-destiny", name: "Jazz Destiny", city: "Islamabad", client: "Mobilink Jazz", consultant: "SRDW Design Works", year: undefined, completionOrder: undefined, image: img("jazz-destiny", 272, 335) },
+  { slug: "jazz-destiny", name: "Jazz Destiny", city: "Islamabad", client: "Mobilink Jazz", consultant: "SRDW Design Works", year: undefined, completionOrder: undefined, illustrative: true, image: img("jazz-destiny-hd", 1600, 842) },
 ];
 
 export const projects: Project[] = byRecency(list);
