@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 const banner = { src: "/images/projects/projects-banner.jpg", position: "center" };
 
 export default function ProjectsPage() {
-  const items: BrowserProject[] = projects.map((p) => ({ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, sectorParam: sectorOf(p)?.param, image: p.image }));
+  const items: BrowserProject[] = projects.map((p) => ({ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, credit: p.photoCredit?.text, sectorParam: sectorOf(p)?.param, image: p.image }));
   const structuredData = [
     {
       "@context": "https://schema.org",

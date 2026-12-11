@@ -15,6 +15,8 @@ export interface BrowserProject {
   place?: string;
   client?: string;
   illustrative?: boolean;
+  /** Credit text for a licensed picture. */
+  credit?: string;
   /** A short line on what was done, where it is known. */
   note?: string;
   /** The ?sector= value of the project's sector, only when its sector is set. */

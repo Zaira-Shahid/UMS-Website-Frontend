@@ -70,7 +70,7 @@ const list: Project[] = [
   // source: company profile p.23
   { slug: "cggc-head-office-eighteen", name: "CGGC Head Office at Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "CGGC (China Energy)", consultant: "Promag", year: undefined, completionOrder: undefined, image: img("cggc-head-office-eighteen", 273, 147) },
   // source: company profile p.18
-  { slug: "ubl-tower-karachi", name: "UBL Tower", sector: C, city: "Karachi", client: "UBL", consultant: "S. Mehboob & Company", mepContractor: "Mecatech (Pvt.) Ltd", year: undefined, completionOrder: undefined, image: img("ubl-tower-karachi", 221, 280) },
+  { slug: "ubl-tower-karachi", name: "UBL Tower", sector: C, city: "Karachi", client: "UBL", consultant: "S. Mehboob & Company", mepContractor: "Mecatech (Pvt.) Ltd", year: undefined, completionOrder: undefined, photoCredit: { text: "Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Ubl_Tower_HQ.jpg" }, image: img("ubl-tower-karachi-hd", 1600, 1200) },
   // source: company profile p.19
   { slug: "eobi-house-g-10-4", name: "EOBI House", sector: C, city: "Islamabad", area: "G-10/4", client: "EOBI", consultant: "NESPAK", civilContractor: "Builder Associate (Pvt.) Ltd.", year: undefined, completionOrder: undefined, image: img("eobi-house-g-10-4-islamabad", 277, 155) },
   // source: company profile p.19

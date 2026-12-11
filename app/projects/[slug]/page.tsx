@@ -117,6 +117,14 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
                 <Image src={p.image.src} alt={`${p.name}`} fill sizes="(min-width: 1024px) 26rem, 94vw" priority className="object-cover object-[center_35%]" />
               </div>
               {p.illustrative && <figcaption className="mt-2 text-sm italic text-muted">Illustrative imagery</figcaption>}
+              {p.photoCredit && (
+                <figcaption className="mt-2 text-sm text-muted">
+                  <a href={p.photoCredit.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
+                    {p.photoCredit.text}
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </figcaption>
+              )}
             </figure>
             <section aria-labelledby="snapshot-title">
               <h2 id="snapshot-title" className="text-[1.625rem] font-extrabold text-navy md:text-3xl">
@@ -146,7 +154,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
             <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((r) => (
                 <li key={r.slug} className="relative">
-                  <ProjectCard p={{ slug: r.slug, name: r.name, place: placeOf(r) || undefined, client: r.client, illustrative: r.illustrative, image: r.image }} />
+                  <ProjectCard p={{ slug: r.slug, name: r.name, place: placeOf(r) || undefined, client: r.client, illustrative: r.illustrative, credit: r.photoCredit?.text, image: r.image }} />
                 </li>
               ))}
             </ul>
