@@ -110,8 +110,8 @@ Jazz Destiny) are listed under "More Projects".
 - [ ] **Please check the sectors** and tell the developer which to change (for example Grand Hyat Towers, Jazz Destiny, Trust One)
 - [ ] **UMS's role and scope on each project** (the profile does not say which services UMS delivered): send them and each
       project page can show its scope, dates and values
-- [ ] **Wording to confirm:** "Capital Builder" / "Contr. Venture Enginring" on Mall of Sargodha (shown as client "Capital Builder"
-      and contractor "Venture Engineering"); "Fuji" / "Fauji Foundation" (shown as "Fauji Foundation"); Lecole School (the profile
+- [ ] **Wording to confirm:** "Capital Builder" on Mall of Sargodha (the profile also names "Venture Enginring" as
+      contractor; it was removed from the site at your request); "Fuji" / "Fauji Foundation" (shown as "Fauji Foundation"); Lecole School (the profile
       says "Khybabn-e Khair ud Din, Lahore" but the company website says "Johar Town, Lahore", so only "Lecole School, Lahore" is
       shown); "Grand Hyatt Towers" (the profile has "Hyat", the company website has "Hyatt")
 - [ ] **Status:** the old company website (2019) lists Buch International Hospital, Pakistan Cricket Board House, Islamabad High

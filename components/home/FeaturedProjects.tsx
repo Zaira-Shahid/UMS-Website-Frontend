@@ -290,7 +290,8 @@ function Backdrop({ project: p, sizes, strong }: { project: Project; sizes: stri
         aria-hidden
         className={cn(
           "absolute inset-0 -z-10 bg-gradient-to-t",
-          strong ? "from-navy-950/95 via-navy-950/55 to-navy-950/20" : "from-navy-950/90 via-navy-950/60 to-navy-950/30",
+          // Light shading only, darkest at the foot: the pictures stay clear and the text carries its own shadow.
+          strong ? "from-navy-950/80 via-navy-950/30 to-transparent" : "from-navy-950/65 via-navy-950/20 to-transparent",
         )}
       />
     </>
@@ -336,13 +337,13 @@ function Panel({
         className="absolute inset-0 z-10 focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-sky-300"
       />
       {active ? (
-        <div className="fp-in pointer-events-none relative z-20 flex h-full w-[var(--open-w)] shrink-0 flex-col justify-end gap-2.5 py-6 pl-[calc(var(--sl)+1rem)] pr-[calc(var(--sl)+0.5rem)] [&_a]:pointer-events-auto">
+        <div className="fp-in pointer-events-none relative z-20 flex h-full w-[var(--open-w)] [text-shadow:0_1px_8px_rgb(0_0_0/0.75)] shrink-0 flex-col justify-end gap-2.5 py-6 pl-[calc(var(--sl)+1rem)] pr-[calc(var(--sl)+0.5rem)] [&_a]:pointer-events-auto">
           <Details project={p} sectorLabel={sectorLabel} />
           {illustrative && <p className="absolute right-[calc(var(--sl)+0.5rem)] top-3 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
         </div>
       ) : (
         // Narrow strip: the name and city run along the slant, the number sits under them.
-        <div aria-hidden className="pointer-events-none absolute inset-0">
+        <div aria-hidden className="pointer-events-none absolute inset-0 [text-shadow:0_1px_6px_rgb(0_0_0/0.9)]">
           <div className="absolute left-[calc(50%+0.2rem)] top-[calc(50%-1.25rem)] w-[16.5rem] -translate-x-1/2 -translate-y-1/2 -rotate-[81deg]">
             <span className="line-clamp-2 font-heading text-[0.9375rem] font-bold leading-tight text-white">{p.name}</span>
             {p.city && <span className="block truncate text-[0.8125rem] leading-snug text-white/80">{p.city}</span>}
@@ -362,7 +363,7 @@ function Card({ project: p, sectorLabel }: { project: Project; sectorLabel: stri
   return (
     <article className="relative isolate overflow-hidden rounded-card bg-navy-950 text-white">
       <Backdrop project={p} sizes="100vw" strong />
-      <div className="flex min-h-[22rem] flex-col justify-end gap-3 p-6">
+      <div className="flex min-h-[22rem] flex-col justify-end gap-3 p-6 [text-shadow:0_1px_8px_rgb(0_0_0/0.75)]">
         <Details project={p} sectorLabel={sectorLabel} />
       </div>
       {illustrative && <p className="absolute right-4 top-3 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
