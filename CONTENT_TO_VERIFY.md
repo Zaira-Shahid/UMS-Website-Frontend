@@ -150,7 +150,7 @@ Jazz Destiny) are listed under "More Projects".
 
 ## 5. Clients and partners (`content/clients.ts`)
 
-- [ ] Confirm the client relationship for BNP, Venture Engineering, Banu Mukhtar, Mecatech and Gold Roof, and supply their
+- [ ] Confirm the client relationship for BNP, Banu Mukhtar, Mecatech and Gold Roof, and supply their
   logo files. The homepage section stays hidden until at least one is verified.
 
 ## 6. Team page (`content/team.ts`)
@@ -240,4 +240,4 @@ These appear in the design mockups but are unverified, so they are not used unti
 - "across commercial, residential and industrial sectors" on the projects band (the site says "by sector")
 
 ## Clients & Project Partners (home page)
-- [ ] **Logos:** BNP, Venture Engineering (Pvt) Ltd, Banu Mukhtar, Mecatech and Gold Roof Private Limited are shown as "Clients & Project Partners". The logo images were cropped from the design mockup, so they are low resolution. Please confirm each is a client or partner and send the original logo files
+- [ ] **Logos:** BNP, Banu Mukhtar, Mecatech and Gold Roof Private Limited are shown as "Clients & Project Partners". The logo images were cropped from the design mockup, so they are low resolution. Please confirm each is a client or partner and send the original logo files
