@@ -46,7 +46,7 @@ export default function PrivacyPolicyPage() {
                 .
               </p>
               <p className="mt-6 text-sm text-slate-600">
-                Photo credit: Home page Integrated MEP image, “First Floor Lobby”, Oregon Department of Transportation (CC BY 2.0), cropped.
+                Photo credit: Home page Integrated MEP image, “Teknisk rom”, Wolfmann via Wikimedia Commons (CC BY-SA 4.0), cropped.
               </p>
             </div>
           </div>

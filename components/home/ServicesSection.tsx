@@ -31,7 +31,7 @@ export function ServicesSection() {
         <article className="mt-8 grid overflow-hidden rounded-2xl bg-navy-950 text-white md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div className="relative min-h-[11rem] bg-navy-900 md:min-h-[16rem]">
             <Image
-              src="/images/services/integrated-mep/core-offer.jpg"
+              src="/images/services/integrated-mep/plant-room.jpg"
               alt="Ducts, fire lines and cable trays coordinated in one ceiling void"
               fill
               sizes="(min-width: 768px) 40vw, 100vw"
