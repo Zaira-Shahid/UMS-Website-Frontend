@@ -44,7 +44,7 @@ const list: Project[] = [
   // source: company profile p.13
   { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital-hd", 1920, 1153) },
   // source: company profile p.11
-  { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, image: img("sahiwal-international-hospital", 278, 191) },
+  { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, image: img("sahiwal-international-hospital-up", 1280, 879) },
   // source: company profile p.25
   { slug: "ajwa-city-hospital-sahiwal", name: "Ajwa City Hospital", sector: H, city: "Sahiwal", client: "Ajwa City", year: undefined, completionOrder: undefined, illustrative: true, image: img("ajwa-city-hospital-sahiwal-hd", 1600, 842) },
   // source: company profile p.21
@@ -64,7 +64,7 @@ const list: Project[] = [
   // source: company profile p.10
   { slug: "d8-mall-gulberg", name: "D8 Mall Gulberg", sector: C, city: "Islamabad", area: "Gulberg", client: "D8 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
   // source: company profile p.11
-  { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living", 279, 199) },
+  { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living-up", 1280, 913) },
   // source: company profile p.22
   { slug: "centro-commercial-eighteen", name: "Centro Commercial Eighteen", sector: C, city: "Islamabad", area: "Eighteen", client: "Elite Estates", consultant: "Promag", year: undefined, completionOrder: undefined, illustrative: true, image: img("centro-commercial-eighteen-hd", 1600, 842) },
   // source: company profile p.23

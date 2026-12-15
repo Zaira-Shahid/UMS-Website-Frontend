@@ -138,6 +138,7 @@ Jazz Destiny) are listed under "More Projects".
 - [x] **Peshawar General Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px): send the original file if one exists.
 - [x] **Buch International Hospital** has two pictures: the night photo of the building (first, 680 px enlarged) and the rendering; the project page shows them as a gallery (click the picture for the next one)
 - [x] **Buch International Hospital** rendering: the one you supplied (680 px wide, enlarged to 1600 px, so it is still soft at large sizes): send the original file if one exists.
+- [ ] **Sahiwal International Hospital** and **Gulberg Mall and Signature Living** still have only the profile's tiny pictures (about 280 px). They are smoothed and enlarged so they no longer look blocky, but cannot get real detail back: send originals.
 - [x] **UBL Tower** and **Lahore Railway Station** now have HD photos from Wikimedia Commons (CC BY-SA 4.0), shown with their credits. No other project has a licensed HD photo yet; Neela Gumbad still shows the neutral fountain picture.
 - [ ] **Better pictures:** the profile's pictures are small (about 270 to 330 px wide, and many are artist's renderings), so they look
       soft on large cards. Send the original photos or renderings (at least 1200 px wide) for each project
