@@ -59,6 +59,7 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
   if (!a) notFound();
 
   const category = insightCategories.find((c) => c.slug === a.category);
+  const photo = blogImage(a);
   const url = absoluteUrl(`/blog/${a.slug}`);
   const toc = [...a.sections.map((s) => ({ id: headingId(s.heading), label: s.heading })), ...(a.faqs ? [{ id: "faq", label: "Frequently asked questions" }] : [])];
   const related = relatedInsights(a);
@@ -101,7 +102,7 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
         intro={a.excerpt}
         crumbs={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }, { label: a.title }]}
         titleId="article-title"
-        image={blogImage(a)}
+        image={photo}
       >
         <p className="text-sm font-semibold text-white/90">
           {category?.name ? `${category.name} · ` : ""}
@@ -149,6 +150,14 @@ export default async function InsightPage({ params }: { params: Promise<Params> 
               <div className="mt-10">
                 <CtaBar title="Planning this work for your building?" href={quoteHref({ service: a.services[0] })} />
               </div>
+              {photo.credit && (
+                <p className="mt-6 text-sm text-muted">
+                  <a href={photo.credit.href} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-navy">
+                    {photo.credit.text}
+                    <span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </p>
+              )}
             </div>
           </article>
         </div>

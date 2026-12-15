@@ -5,6 +5,8 @@ export interface BlogImage {
   src: string;
   width: number;
   height: number;
+  /** Credit for a licensed picture; shown at the foot of the article. */
+  credit?: { text: string; href: string };
 }
 
 const p = (service: string, file: string, width: number, height: number): BlogImage => ({ src: `/images/services/${service}/${file}`, width, height });
@@ -31,7 +33,12 @@ const stock = (key: PhotoKey): BlogImage => {
  * here falls back to a photo of its first service.
  */
 const bySlug: Record<string, BlogImage> = {
-  "fire-sprinkler-system-types-installation-maintenance": stock("redPipes"),
+  "fire-sprinkler-system-types-installation-maintenance": {
+    src: "/images/blog/sprinkler-valve-room.jpg",
+    width: 1600,
+    height: 1200,
+    credit: { text: "Photo: Kgbo, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Automatic_Fire_Sprinkler_Systems,_Brisbane,_2021.jpg" },
+  },
   "fire-hose-reel-vs-hydrant-installation-testing": p("fire-fighting", "card.jpg", 460, 159),
   "concealed-plumbing-fixtures-pros-cons-installation": p("plumbing", "card.jpg", 461, 159),
   "fire-protection-inspection-records": stock("breakerPanel"),
