@@ -5,7 +5,7 @@ export const serviceLabel: Record<ServiceSlug, string> = {
   "integrated-mep": "Integrated MEP",
   hvac: "HVAC",
   "fire-fighting": "Fire Fighting",
-  plumbing: "Plumbing",
+  plumbing: "Public Health",
   "electrical-elv": "Electrical & ELV",
   "pools-fountains": "Pools & Fountains",
 };

@@ -325,8 +325,8 @@ export const services: Service[] = [
   /* ---------------------------------------------------------------- Plumbing */
   {
     slug: "plumbing",
-    name: "Plumbing & Public Health",
-    shortName: "Plumbing",
+    name: "Public Health",
+    shortName: "Public Health",
     tagline: "Water in, waste out, and everything between.",
     summary:
       "Public-health engineering for large buildings: water supply and filtration, drainage, rainwater, irrigation, sewage treatment and gas distribution — tested for tightness and delivered ready to use.",

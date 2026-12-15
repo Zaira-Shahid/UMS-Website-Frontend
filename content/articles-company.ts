@@ -142,7 +142,7 @@ export const companyArticles: Article[] = [
       },
       {
         heading: "More on this service",
-        body: ["Our Plumbing & Public Health page describes this discipline in more detail."],
+        body: ["Our Public Health page describes this discipline in more detail."],
       },
     ],
   },

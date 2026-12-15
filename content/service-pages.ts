@@ -173,7 +173,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         photo: "facade",
       },
     ],
-    ctaName: "Plumbing",
+    ctaName: "Public Health",
     includedPhoto: "pumpRoom",
   },
   "electrical-elv": {

@@ -85,7 +85,7 @@ function PanelHead({ eyebrow, title, href, linkLabel, onNavigate }: { eyebrow: s
 export function ServicesPanel({ onNavigate }: { onNavigate?: () => void }) {
   return (
     <div className={cn(card, "w-[600px]")}>
-      <PanelHead eyebrow="HVAC · Fire · Electrical · Plumbing · MEP · Pools" title="Services" onNavigate={onNavigate} />
+      <PanelHead eyebrow="HVAC · Fire · Electrical · Public Health · MEP · Pools" title="Services" onNavigate={onNavigate} />
       <ul className={cn("mt-4 max-h-[calc(100svh-15rem)] space-y-0.5 overflow-y-auto pr-1", scrollbar)}>
         <li>
           <AllServicesRow onNavigate={onNavigate} />

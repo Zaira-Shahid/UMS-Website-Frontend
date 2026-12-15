@@ -9,7 +9,7 @@ export const serviceCardOrder: Exclude<ServiceSlug, "integrated-mep">[] = ["hvac
 export const sliderTitle: Record<ServiceSlug, string> = {
   hvac: "HVAC Systems",
   "fire-fighting": "Fire Fighting & Protection",
-  plumbing: "Plumbing & Public Health",
+  plumbing: "Public Health",
   "electrical-elv": "Electrical & ELV",
   "pools-fountains": "Pools & Fountains",
   "integrated-mep": "Integrated MEP Solutions",
@@ -35,7 +35,7 @@ export const serviceBullets: Record<Exclude<ServiceSlug, "integrated-mep">, stri
 };
 
 /** The large "Our core offer" card: the disciplines it brings together. */
-export const integratedChips = ["HVAC", "Fire Fighting", "Plumbing", "Pools & Fountains", "Electrical & ELV", "BIM coordination", "Testing & commissioning"];
+export const integratedChips = ["HVAC", "Fire Fighting", "Public Health", "Pools & Fountains", "Electrical & ELV", "BIM coordination", "Testing & commissioning"];
 
 /** How We Deliver (mockup 03). */
 export const deliverySteps = [
