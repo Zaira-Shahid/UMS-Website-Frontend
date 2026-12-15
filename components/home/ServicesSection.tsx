@@ -31,12 +31,20 @@ export function ServicesSection() {
         <article className="mt-8 grid overflow-hidden rounded-2xl bg-navy-950 text-white md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]">
           <div className="relative min-h-[11rem] bg-navy-900 md:min-h-[16rem]">
             <Image
-              src="/images/services/integrated-mep/hero.jpg"
+              src="/images/services/integrated-mep/hero-hd.jpg"
               alt="Ducts, fire lines and cable trays coordinated in one ceiling void"
               fill
               sizes="(min-width: 768px) 40vw, 100vw"
               className="object-cover"
             />
+            <a
+              href="https://commons.wikimedia.org/wiki/File:Air_duct.jpg"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute bottom-1.5 right-2 text-[10px] text-white/70 [text-shadow:0_1px_2px_rgb(0_0_0/0.7)] hover:text-white"
+            >
+              Photo: Mk2010, CC BY-SA 3.0
+            </a>
           </div>
           <div className="flex flex-col items-start justify-center gap-4 p-6 md:p-9">
             <span className="bg-sky-300 px-3 py-1 text-xs font-semibold uppercase tracking-[0.12em] text-navy-950">Our core offer</span>
