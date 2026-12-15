@@ -90,6 +90,20 @@
 /* Base styles live in @layer base so Tailwind utilities (text-white, text-[...])
    can override them: unlayered CSS would always win over layered utilities. */
 @layer base {
+  /* Every heading and the main navigation are set in capitals. Descriptions and body text keep their case. */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  [data-main-nav] > ul > li > a,
+  [data-main-nav] > ul > li > div > a,
+  nav[aria-label="Main"] > ul > li > a,
+  nav[aria-label="Main"] > ul > li > div > a {
+    text-transform: uppercase;
+  }
+
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;

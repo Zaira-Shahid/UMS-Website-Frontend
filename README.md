@@ -90,6 +90,8 @@ Taken from the live site at 1440 px (desktop) and 390 px (phone), with reduced m
 - **Content honesty:** nothing about the company is shown as fact until the owner has confirmed it. No invented contact details,
   clients, people, numbers or project facts. [`CONTENT_TO_VERIFY.md`](CONTENT_TO_VERIFY.md) starts with a short list of what the
   client must approve now, followed by the longer list of everything still open.
+- **Capitals:** every heading (h1 to h6) and the main navigation are set in capitals by one rule in `app/globals.css`; descriptions and
+  body text keep their case. Remove that rule to go back.
 - **Company voice:** visitor-facing text speaks as UMS ("we", "our"), never as a report about a source document. Source
   notes belong in code comments only.
 - **Public repository:** never commit client-confidential material (company profile PDF, design packs, raw photo drops) or any
