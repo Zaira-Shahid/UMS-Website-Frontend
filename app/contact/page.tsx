@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowRight, Mail, MapPin, MessageCircle, Phone, type LucideIcon } from "@/components/ui/lucide";
 import { ContactForm } from "@/components/forms/ContactForm";
-import { ServicesIntro } from "@/components/services/ServicesIntro";
 import { Button } from "@/components/ui/Button";
 import { CenterTitle } from "@/components/ui/CenterTitle";
 import { quoteHref } from "@/content/navigation";
@@ -83,7 +82,6 @@ export default function ContactPage() {
       />
       <div className="bg-white pb-12 pt-[calc(var(--header-h)+1.5rem)] md:pb-16">
         <div className="wrap">
-          <ServicesIntro />
           <div className="mt-6">
             <CenterTitle as="h1" lead="Contact Us" />
           </div>

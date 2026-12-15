@@ -121,7 +121,6 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
                   <Image src={p.image.src} alt={`${p.name}`} fill sizes="(min-width: 1024px) 26rem, 94vw" priority className="object-cover object-[center_35%]" />
                 </div>
               )}
-              {p.illustrative && <figcaption className="mt-2 text-sm italic text-muted">Illustrative imagery</figcaption>}
               {p.photoCredit && (
                 <figcaption className="mt-2 text-sm text-muted">
                   {p.photoCredit.href ? (

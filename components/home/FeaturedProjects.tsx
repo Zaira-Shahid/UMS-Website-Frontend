@@ -318,7 +318,6 @@ function Panel({
   onPointerEnter: (e: PointerEvent) => void;
   onPointerLeave: () => void;
 }) {
-  const illustrative = photoOf(p).illustrative;
   return (
     <article
       onPointerEnter={onPointerEnter}
@@ -339,7 +338,6 @@ function Panel({
       {active ? (
         <div className="fp-in pointer-events-none relative z-20 flex h-full w-[var(--open-w)] [text-shadow:0_1px_8px_rgb(0_0_0/0.75)] shrink-0 flex-col justify-end gap-2.5 py-6 pl-[calc(var(--sl)+1rem)] pr-[calc(var(--sl)+0.5rem)] [&_a]:pointer-events-auto">
           <Details project={p} sectorLabel={sectorLabel} />
-          {illustrative && <p className="absolute right-[calc(var(--sl)+0.5rem)] top-3 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
         </div>
       ) : (
         // Narrow strip: the name and city run along the slant, the number sits under them.
@@ -359,14 +357,12 @@ function Panel({
 
 /** The open project as a full-width card (phones). */
 function Card({ project: p, sectorLabel }: { project: Project; sectorLabel: string }) {
-  const illustrative = photoOf(p).illustrative;
   return (
     <article className="relative isolate overflow-hidden rounded-card bg-navy-950 text-white">
       <Backdrop project={p} sizes="100vw" strong />
       <div className="flex min-h-[22rem] flex-col justify-end gap-3 p-6 [text-shadow:0_1px_8px_rgb(0_0_0/0.75)]">
         <Details project={p} sectorLabel={sectorLabel} />
       </div>
-      {illustrative && <p className="absolute right-4 top-3 text-xs italic text-white/90 [text-shadow:0_1px_3px_rgb(0_0_0/0.7)]">Illustrative imagery</p>}
     </article>
   );
 }

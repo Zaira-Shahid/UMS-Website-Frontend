@@ -13,7 +13,6 @@ import { absoluteUrl, jsonLd, organizationRef } from "@/lib/seo";
 import type { Service } from "@/types";
 import { IncludedIcon } from "./IncludedIcon";
 import { ServicePhoto } from "./ServicePhoto";
-import { ServicesIntro } from "./ServicesIntro";
 
 /** Section title with the short blue underline used on the Services pages. */
 function Title({ id, children, center }: { id: string; children: string; center?: boolean }) {
@@ -77,7 +76,6 @@ export function ServiceTemplate({ service }: { service: Service }) {
       <div className="bg-white pb-12 pt-[calc(var(--header-h)+1.5rem)] md:pb-16">
         <div className="wrap">
          <div>
-          <ServicesIntro />
 
           <header className="mx-auto mt-6 max-w-4xl text-center">
             <Breadcrumbs items={[{ label: "Services", href: "/services" }, { label: title }]} className="flex justify-center [&_ol]:justify-center" />
@@ -88,9 +86,6 @@ export function ServiceTemplate({ service }: { service: Service }) {
           {/* Hero photo */}
           <figure className="mt-8">
             <ServicePhoto asset={heroImage} ratio="aspect-[16/7] md:aspect-[4/1]" priority sizes="(min-width: 1400px) 1330px, 96vw" className="overflow-hidden rounded-2xl" />
-            <figcaption className="mt-2 text-center text-sm italic text-navy">
-              {page.caption} · Illustrative imagery
-            </figcaption>
           </figure>
 
           {/* Photo + What's Included */}
@@ -175,7 +170,6 @@ export function ServiceTemplate({ service }: { service: Service }) {
                 );
               })}
             </ul>
-            <p className="mt-3 text-center text-sm italic text-navy">Illustrative previews</p>
           </section>
 
           <div className="mt-10">

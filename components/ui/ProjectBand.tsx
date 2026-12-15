@@ -28,7 +28,6 @@ export function ProjectBand() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-sm italic text-white/80">Illustrative imagery</p>
         </div>
       </div>
     </section>

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Image from "@/components/ui/StaticImage";
 import Link from "next/link";
 import { ArrowRight } from "@/components/ui/lucide";
-import { ServicesIntro } from "@/components/services/ServicesIntro";
 import { CtaBar } from "@/components/ui/CtaBar";
 import { ServicePhoto } from "@/components/services/ServicePhoto";
 import { quoteHref } from "@/content/navigation";
@@ -51,7 +50,6 @@ export default function ServicesPage() {
 
       <div className="bg-white pb-12 pt-[calc(var(--header-h)+1.5rem)] md:pb-16">
         <div className="wrap">
-          <ServicesIntro />
 
           <section aria-labelledby="services-title" className="mt-8 text-center">
             <h1 id="services-title" className="text-[clamp(2.25rem,1.2rem+3.6vw,4rem)] font-extrabold text-navy">
@@ -112,7 +110,6 @@ export default function ServicesPage() {
               View Projects
               <ArrowRight aria-hidden className="size-5" />
             </Link>
-            <p className="mt-3 text-sm italic text-muted">Illustrative imagery</p>
           </section>
 
           <div className="mt-10">
