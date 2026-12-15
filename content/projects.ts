@@ -3,9 +3,9 @@ import type { IndustrySlug, Project } from "@/types";
 
 /** The four sector filters on /projects. `param` is the ?sector= value; `industry` is the matching sector in the data. */
 export const projectSectors: { param: string; industry: IndustrySlug; label: string; heading: string }[] = [
-  { param: "healthcare", industry: "healthcare", label: "Healthcare", heading: "Healthcare Projects" },
-  { param: "commercial-retail", industry: "commercial-retail", label: "Commercial & Retail", heading: "Commercial & Retail Projects" },
   { param: "residential", industry: "residential-mixed-use", label: "Residential", heading: "Residential Projects" },
+  { param: "commercial-retail", industry: "commercial-retail", label: "Commercial & Retail", heading: "Commercial & Retail Projects" },
+  { param: "healthcare", industry: "healthcare", label: "Healthcare", heading: "Healthcare Projects" },
   { param: "institutional", industry: "education-institutional", label: "Institutional", heading: "Institutional Projects" },
 ];
 
@@ -112,11 +112,11 @@ const list: Project[] = [
 
   // The name does not say what kind of building these are: listed under "More Projects"
   // source: company profile p.8
-  { slug: "see-3-development", name: "SEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
+  { slug: "see-3-development", name: "SEE 3 Development", sector: C, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.8
-  { slug: "bee-3-development", name: "BEE 3 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
+  { slug: "bee-3-development", name: "BEE 3 Development", sector: C, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.9
-  { slug: "see-2-development", name: "SEE 2 Development", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
+  { slug: "see-2-development", name: "SEE 2 Development", sector: C, client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("arctec-tower-development-hd", 1600, 840) },
   // source: company profile p.21
   { slug: "trust-one-diplomatic-enclave", name: "Trust One Diplomatic Enclave", client: "Trust One Diplomatic Enclave", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("trust-one-diplomatic-enclave-hd", 1600, 842) },
   // source: company profile p.18
