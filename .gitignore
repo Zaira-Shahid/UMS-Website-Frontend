@@ -48,3 +48,6 @@ next-env.d.ts
 /UMS_SERVICE_PHOTOS/
 /logo (1).png
 s.ss*.jpeg
+
+# Local client reports (not published)
+/client-reports/

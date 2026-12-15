@@ -22,6 +22,6 @@
 - HD picture on the Integrated MEP card; matching picture for the fire sprinkler article.
 
 ### Docs
-- README rewritten with fresh screenshots; client progress report in `docs/reports/`.
+- README rewritten with fresh screenshots.
 
 See `CONTENT_TO_VERIFY.md` for the items still waiting on the client (social links, WhatsApp number, project years, missing pictures).
