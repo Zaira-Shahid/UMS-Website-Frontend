@@ -239,8 +239,9 @@ Pictures live in `public/images/projects/real/` and are set in `content/projects
 - **Hero** (`components/home/Hero.tsx`): "MEP Specialist for Complex [rotating word]", three key points, six service chips
   that highlight a system in the building.
 - **Enquiry card and footer** (`components/layout/CTABand.tsx`, `Footer.tsx`, `FooterColumn.tsx`): a light-blue card above a
-  navy footer with the logo (no badge, a light sweep and a hover glow), company name, building illustration, social icons, and
-  Explore, Services, Offices and Contact Us columns divided by cyan lines. Below 1024 px the columns are accordions. A social icon
+  navy footer with the logo (larger, no badge, a light sweep and a hover glow) with the building illustration beside it, the company
+  name, larger social icons, and Islamabad Office, Lahore Office and Contact Us columns divided by cyan lines. The bottom bar holds
+  only the Privacy Policy link. Below 1024 px the columns are accordions. A social icon
   appears only when its URL is set. The bottom bar carries `data-footer-bar`, which the chat button uses to lift itself above it.
 - **Our Services** (`components/home/ServicesSection.tsx`): plain server HTML, one "Our core offer" card (Integrated MEP) and five
   discipline cards. Text lives in `sliderTitle`, `sliderLine`, `serviceBullets` and `integratedChips` in `content/home.ts`.

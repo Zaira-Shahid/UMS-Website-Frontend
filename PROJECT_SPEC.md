@@ -116,7 +116,7 @@ Sample exact values from the mockups with an eyedropper-style check (read the im
 
 ### 4.2 Footer (owner's reference image)
 - Above it, a light-blue rounded card: "Let's Discuss Your Project", one line, a blue "Request a Quote" button and a "Contact UMS" link.
-- Navy footer. Columns separated by thin cyan lines, headings with cyan underline bars: brand (logo badge, company name, social icons, building illustration), **Explore** (About UMS, Projects, Industries, Blog, Careers), **Services** (in the site order), **Offices** (city and address), **Contact Us** (Office Locations, "Request a Quote").
+- Navy footer. Columns separated by thin cyan lines, headings with cyan underline bars: brand (logo badge, company name, social icons, building illustration), **Explore** (About UMS, Projects, Industries, Blog, Careers), **Islamabad Office** and **Lahore Office** (address and phone, one column each), **Contact Us** (Office Locations, "Request a Quote").
 - **Each social icon renders only when set in `content/site.ts`.**
 - Bottom bar with a cyan line: company name left, Privacy Policy right. The chat button never covers it.
 - Below 1024px the columns are accordions.
