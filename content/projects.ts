@@ -41,7 +41,7 @@ const list: Project[] = [
   // source: company profile p.13
   { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital-hd", 1920, 1153) },
   // source: company profile p.11
-  { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, image: img("sahiwal-international-hospital-hq", 1600, 1099) },
+  { slug: "sahiwal-international-hospital", name: "Sahiwal International Hospital", sector: H, city: "Sahiwal", client: "Sahiwal International Hospital", year: undefined, completionOrder: undefined, illustrative: true, image: img("sahiwal-international-hospital-ai", 1600, 1111) },
   // source: company profile p.25
   { slug: "ajwa-city-hospital-sahiwal", name: "Ajwa City Hospital", sector: H, city: "Sahiwal", client: "Ajwa City", year: undefined, completionOrder: undefined, illustrative: true, image: img("ajwa-city-hospital-sahiwal-hd", 1600, 842) },
   // source: company profile p.21
