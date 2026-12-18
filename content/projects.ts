@@ -12,9 +12,6 @@ export const projectSectors: { param: string; industry: IndustrySlug; label: str
 /** A project's picture from the company profile (public/images/projects/real/). The pixel size is the real size of the picture. */
 const img = (slug: string, width: number, height: number) => ({ src: `/images/projects/real/${slug}.jpg`, width, height });
 
-/** A neutral fountain picture (not of any project), for projects without a picture of their own. */
-const fountain = { src: "/images/projects/fountain-illustrative.jpg", width: 240, height: 150 };
-
 const H: IndustrySlug = "healthcare";
 const C: IndustrySlug = "commercial-retail";
 const R: IndustrySlug = "residential-mixed-use";
@@ -106,9 +103,9 @@ const list: Project[] = [
 
   // Named by the client in the feedback notes (not in the company profile): the name, Lahore and fountain works only.
   // source: client feedback notes
-  { slug: "lahore-railway-station", name: "Lahore Railway Station", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", photoCredit: { text: "Photo: Joe mon bkk, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Lahore-railway-station.jpg" }, year: undefined, completionOrder: undefined, image: { src: "/images/projects/real/lahore-railway-station-hd.jpg", width: 1600, height: 902 } },
+  { slug: "lahore-railway-station", name: "Lahore Railway Station", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", illustrative: true, year: undefined, completionOrder: undefined, image: { src: "/images/projects/real/lahore-railway-station-ai.jpg", width: 1600, height: 1200 } },
   // source: client feedback notes
-  { slug: "neela-gumbad-lahore", name: "Neela Gumbad", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", illustrative: true, year: undefined, completionOrder: undefined, image: fountain },
+  { slug: "neela-gumbad-lahore", name: "Neela Gumbad", sector: I, city: "Lahore", services: ["pools-fountains"], source: "client", illustrative: true, year: undefined, completionOrder: undefined, image: { src: "/images/projects/real/neela-gumbad-ai.jpg", width: 1600, height: 900 } },
 
   // The name does not say what kind of building these are: listed under "More Projects"
   // source: company profile p.8

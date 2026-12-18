@@ -124,7 +124,7 @@ export function ServiceTemplate({ service }: { service: Service }) {
           {works.length > 0 && (
             <section aria-labelledby="works-title" className="mt-10">
               <Title id="works-title" center>Projects</Title>
-              <ul className="mx-auto mt-6 grid max-w-3xl gap-5 sm:grid-cols-2">
+              <ul className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
                 {works.map((p) => (
                   <li key={p.slug} className="relative">
                     <ProjectCard p={{ slug: p.slug, name: p.name, place: placeOf(p) || undefined, client: p.client, illustrative: p.illustrative, credit: p.photoCredit?.text, note: workNote, image: p.image }} />
