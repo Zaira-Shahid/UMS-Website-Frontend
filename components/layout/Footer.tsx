@@ -69,8 +69,6 @@ export function Footer() {
                 className="hidden h-auto w-full max-w-[9rem] [mask-image:radial-gradient(ellipse_at_center,black_62%,transparent_100%)] sm:block"
               />
             </div>
-            <p className="mt-2 font-heading text-xl font-bold leading-tight text-white">{site.fullName}</p>
-            <span aria-hidden className="mt-1 block h-[3px] w-14 rounded-full bg-cyan" />
             {socials.length > 0 && (
               <ul className="mt-3 flex flex-wrap gap-x-2 gap-y-1" aria-label="Social links">
                 {socials.map(({ label, href, Icon }) => (
