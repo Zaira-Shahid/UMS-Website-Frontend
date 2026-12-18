@@ -152,9 +152,9 @@ export function ServiceTemplate({ service }: { service: Service }) {
           {/* Typical Applications */}
           <section aria-labelledby="apps-title" className="mt-10">
             <Title id="apps-title" center>{`${title} Typical Applications`}</Title>
-            <ul className="mt-6 grid gap-5 md:grid-cols-2 md:gap-6">
+            <ul className="mt-6 grid gap-5 md:grid-cols-2 md:gap-6 lg:grid-cols-3">
               {page.applications.map((a, i) => {
-                const img = serviceImage(service.slug, i === 0 ? "app-1" : "app-2", a.photo, a.position);
+                const img = serviceImage(service.slug, i === 0 ? "app-1" : i === 1 ? "app-2" : "app-extra", a.photo, a.position);
                 return (
                   <li key={a.title} className="overflow-hidden rounded-card border border-blue/70 bg-white shadow-card">
                     <ServicePhoto asset={img} ratio="aspect-[16/5]" sizes="(min-width: 768px) 660px, 92vw" />

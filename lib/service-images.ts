@@ -3,7 +3,7 @@ import path from "node:path";
 import { photo, type PhotoKey } from "@/content/images";
 import type { ImageAsset, ServiceSlug } from "@/types";
 
-export type ServiceImageRole = "card" | "hero" | "included" | "app-1" | "app-2";
+export type ServiceImageRole = "card" | "hero" | "included" | "app-1" | "app-2" | "app-extra";
 
 const EXTENSIONS = ["jpg", "jpeg", "webp", "png"] as const;
 
@@ -29,7 +29,10 @@ function jpegSize(file: string): { width: number; height: number } | null {
 /** A file saved as public/images/services/<slug>/<role>.(jpg|webp|png), if there is one. */
 function localImage(slug: ServiceSlug, role: ServiceImageRole, position?: string, alt = ""): ImageAsset | null {
   for (const ext of EXTENSIONS) {
-    const rel = `/images/services/${slug}/${role}.${ext}`;
+    // A file named <role>-hd is the sharper picture for that role and is used first.
+    const hd = `/images/services/${slug}/${role}-hd.${ext}`;
+    const hdOk = existsSync(path.join(process.cwd(), "public", hd));
+    const rel = hdOk ? hd : `/images/services/${slug}/${role}.${ext}`;
     const file = path.join(process.cwd(), "public", rel);
     if (!existsSync(file)) continue;
     const size = ext === "jpg" || ext === "jpeg" ? jpegSize(file) : null;

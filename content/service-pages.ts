@@ -36,7 +36,7 @@ export interface ServicePage {
   included: IncludedItem[];
   /** The documents and training passed over at the end, shown as their own section where given. */
   handoverPack?: { title: string; text: string }[];
-  applications: [ApplicationCard, ApplicationCard];
+  applications: ApplicationCard[];
   /** Short name used in "Discuss Your ___ Project". */
   ctaName: string;
   /**
@@ -81,6 +81,25 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         text: "Coordinated MEP systems for an industrial facility, aligning service routes, equipment installation and commissioning to support reliable operations.",
         photo: "facade",
       },
+      {
+        title: "Hospital",
+        industry: "healthcare",
+        text: "Coordinated mechanical, electrical and plumbing systems for a hospital, aligned across trades so clinical and support areas are served without clashes.",
+        photo: "wavyRoof",
+      },
+      {
+        title: "Residential Building",
+        industry: "residential-mixed-use",
+        text: "Coordinated MEP systems for apartments and shared areas, with layouts, installation and testing aligned across disciplines.",
+        photo: "highRise",
+        position: "center 40%",
+      },
+      {
+        title: "Educational Institution",
+        industry: "education-institutional",
+        text: "Coordinated MEP systems for classrooms, laboratories and washrooms, planned so that each service fits the building and the others.",
+        photo: "facade",
+      },
     ],
     ctaName: "MEP",
     includedPhoto: null,
@@ -111,6 +130,26 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         text: "Comfort cooling and fresh-air ventilation for guest rooms, lobbies and shared spaces, balanced to suit how each area is used.",
         photo: "glassReflection",
       },
+      {
+        title: "Commercial Building",
+        industry: "commercial-retail",
+        text: "Usually the largest energy user in the building and the one tenants notice first, so plant and distribution are arranged around how each floor is used.",
+        photo: "glassTower",
+        position: "center 40%",
+      },
+      {
+        title: "Residential Building",
+        industry: "residential-mixed-use",
+        text: "Cooling and fresh-air ventilation for apartments and shared areas, arranged around how each space is used.",
+        photo: "highRise",
+        position: "center 40%",
+      },
+      {
+        title: "Educational Institution",
+        industry: "education-institutional",
+        text: "Fresh air and comfort in classrooms and halls that fill quickly, with ventilation sized for peak occupancy.",
+        photo: "facade",
+      },
     ],
     ctaName: "HVAC",
     includedPhoto: null,
@@ -140,6 +179,18 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         industry: "residential-mixed-use",
         text: "Riser, pump and detection systems that protect shared corridors, stairs and basements in a multi-storey residential building.",
         photo: "highRise",
+      },
+      {
+        title: "Hospital",
+        industry: "healthcare",
+        text: "Protection that holds while patients are moved in stages, with risers, pumps, detection and alarm arranged around the ward layout.",
+        photo: "wavyRoof",
+      },
+      {
+        title: "Educational Institution",
+        industry: "education-institutional",
+        text: "Sprinklers, hydrants and detection for classrooms, laboratories and halls, arranged around how the building is used.",
+        photo: "facade",
       },
     ],
     ctaName: "Fire Protection",
@@ -174,6 +225,19 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         text: "Sanitary, water and drainage systems for classrooms, laboratories and washrooms with high peak use.",
         photo: "facade",
       },
+      {
+        title: "Hospital",
+        industry: "healthcare",
+        text: "Safe hot water, clinical sanitary fittings and segregated drainage for wards, theatres and support areas.",
+        photo: "wavyRoof",
+      },
+      {
+        title: "Commercial Building",
+        industry: "commercial-retail",
+        text: "Many washrooms, food outlets and tenants sharing risers and drains, with supply and drainage arranged to serve each tenant.",
+        photo: "glassTower",
+        position: "center 40%",
+      },
     ],
     ctaName: "Public Health",
     includedPhoto: "pumpRoom",
@@ -204,6 +268,25 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         text: "Power distribution and containment for plant, machinery and warehouse areas, with provision for future load.",
         photo: "facade",
         position: "center 60%",
+      },
+      {
+        title: "Hospital",
+        industry: "healthcare",
+        text: "Essential and uninterruptible supplies, nurse call and alarm systems for clinical areas.",
+        photo: "wavyRoof",
+      },
+      {
+        title: "Residential Building",
+        industry: "residential-mixed-use",
+        text: "Metered supplies, common-area lighting, intercom and access control for apartments and shared areas.",
+        photo: "highRise",
+        position: "center 40%",
+      },
+      {
+        title: "Educational Institution",
+        industry: "education-institutional",
+        text: "Campus distribution, security, public address and data for classrooms, laboratories and halls.",
+        photo: "facade",
       },
     ],
     ctaName: "Electrical & ELV",
@@ -236,6 +319,19 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
         text: "Shared pools and fountains for residential communities, set up for steady circulation and straightforward upkeep.",
         photo: "highRise",
         position: "center 30%",
+      },
+      {
+        title: "Commercial Building",
+        industry: "commercial-retail",
+        text: "Fountains and water features for plazas, forecourts and atria, with the pumps, filtration and controls that keep them running.",
+        photo: "glassTower",
+        position: "center 40%",
+      },
+      {
+        title: "Institutional Building",
+        industry: "education-institutional",
+        text: "Fountains and water features for public spaces and institutional buildings, sized to the feature and how it will be used.",
+        photo: "facade",
       },
     ],
     ctaName: "Pools & Fountains",

@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { ArrowRight } from "@/components/ui/lucide";
 import { projectSectors } from "@/content/projects";
-import { MoreProjects } from "./MoreProjects";
 import { ProjectCard } from "./ProjectCard";
 import { SectorPills } from "./SectorPills";
 
@@ -26,8 +25,8 @@ export interface BrowserProject {
 
 /**
  * Filter pills and the project sections (mockup 19). "All Projects" lists each sector as its own section; a pill filters
- * to one sector through ?sector=… so the back button works. Projects without a confirmed sector are listed under
- * "More Projects" on the All view only. `ProjectsView` is the plain view; `ProjectsBrowser` reads the URL.
+ * to one sector through ?sector=… so the back button works. Projects without a confirmed sector follow the sections
+ * as ordinary cards (no heading) on the All view only. `ProjectsView` is the plain view; `ProjectsBrowser` reads the URL.
  */
 export function ProjectsView({ projects, sector }: { projects: BrowserProject[]; sector: string }) {
   const sectors = projectSectors.filter((s) => projects.some((p) => p.sectorParam === s.param));
@@ -72,7 +71,15 @@ export function ProjectsView({ projects, sector }: { projects: BrowserProject[];
         );
       })}
 
-      {active === "all" && more.length > 0 && <MoreProjects projects={more} />}
+      {active === "all" && more.length > 0 && (
+        <ul className="mt-8 grid gap-5 sm:grid-cols-2 md:mt-10 lg:grid-cols-3">
+          {more.map((p) => (
+            <li key={p.slug} className="relative">
+              <ProjectCard p={p} />
+            </li>
+          ))}
+        </ul>
+      )}
     </>
   );
 }

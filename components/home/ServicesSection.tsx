@@ -61,7 +61,7 @@ export function ServicesSection() {
             <li key={slug} className="flex">
               <article className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-[#dce7f1] bg-white shadow-card transition duration-200 hover:-translate-y-1 hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:translate-y-0">
                 <div className="relative h-[120px] shrink-0 overflow-hidden bg-[#e4eef7] lg:h-[110px] xl:h-[130px]">
-                  <Image src={`/images/services/${slug}/card.jpg`} alt="" fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+                  <Image src={`/images/services/${slug}/card-hd.jpg`} alt="" fill sizes="(min-width: 1024px) 20vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
                   <h3 className="font-heading text-xl font-bold leading-tight text-navy">{sliderTitle[slug]}</h3>
