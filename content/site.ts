@@ -48,14 +48,14 @@ export const contact = {
   /** International format. Used for the wa.me link. TEMPORARY: this is the office mobile number published on umss.pk (0333 1811113); confirm it is on WhatsApp (CONTENT_TO_VERIFY.md). */
   whatsapp: "+92 333 1811113",
   /** Full profile URLs. */
-  /** TEMPORARY placeholders: each points to the platform's own home page, not to a UMS page. Replace with UMS's real profile URLs (CONTENT_TO_VERIFY.md). */
+  /** UMS's own accounts, supplied by the client. LinkedIn and YouTube are empty on purpose (no account supplied) and so show no icon. */
   social: {
-    linkedin: "https://www.linkedin.com/",
-    facebook: "https://www.facebook.com/",
-    instagram: "https://www.instagram.com/",
-    youtube: "https://www.youtube.com/",
-    x: "https://x.com/",
-    tiktok: "https://www.tiktok.com/",
+    linkedin: "",
+    facebook: "https://www.facebook.com/profile.php?id=61597598309307",
+    instagram: "https://www.instagram.com/ums.pk/",
+    youtube: "",
+    x: "https://x.com/umsspk",
+    tiktok: "https://www.tiktok.com/@ums.pk",
   },
 };
 

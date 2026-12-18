@@ -35,7 +35,7 @@ All of these are empty today and appear on the site only once filled.
 - [ ] **Both offices:** opening hours and a map link (Google Maps "share" link)
 - [ ] **Company phone and emails:** `phone`, `email.general`, `email.tenders`, `email.careers`
 - [ ] **WhatsApp number** in international format: currently +92 333 1811113 (see the top note)
-- [ ] **Social profiles:** the footer icons currently link to each platform's home page as temporary placeholders. Send UMS's real LinkedIn, Facebook, Instagram, YouTube, X and TikTok URLs to replace them (`content/site.ts`, `social`)
+- [x] **Social profiles:** Facebook, Instagram, X and TikTok are set to UMS's own accounts. LinkedIn and YouTube have no account yet, so they show no icon; send the URLs if UMS has them (`content/site.ts`, `social`)
 - [ ] **Domain:** set `NEXT_PUBLIC_SITE_URL` to the real address (default `https://umss.pk`)
 
 ## 2. Email for the forms (Vercel environment variables)
