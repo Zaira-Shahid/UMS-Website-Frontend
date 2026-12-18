@@ -148,7 +148,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
   plumbing: {
     cardLine: "Water supply and drainage.",
     intro:
-      "Plumbing and public health systems ensure the safe and efficient supply of potable water and the distribution of hot and cold water with the help of transfer and booster pumps. They also include the proper collection and disposal of wastewater, sewage and rainwater. UMS provides comprehensive solutions covering water supply, drainage, storm water management, sanitary fixtures and associated pumping systems.",
+      "Public health systems ensure the safe and efficient supply of potable water and the distribution of hot and cold water with the help of transfer and booster pumps. They also include the proper collection and disposal of wastewater, sewage and rainwater. UMS provides comprehensive solutions covering water supply, drainage, storm water management, sanitary fixtures and associated pumping systems.",
     caption: "Pumps, valves and water pipework",
     included: [
       { icon: "droplets", text: "Cold and hot water supply" },
@@ -156,6 +156,8 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       { icon: "droplets", text: "Rainwater / storm water drainage" },
       { icon: "settings", text: "Pumps and storage tanks" },
       { icon: "wrench", text: "Sanitary fixtures and fittings" },
+      { icon: "layers", text: "Sewage treatment plants (STP)" },
+      { icon: "filter", text: "Reverse Osmosis (RO) Water Treatment Plants" },
       { icon: "clipboard", text: "Pressure testing and flushing" },
     ],
     applications: [

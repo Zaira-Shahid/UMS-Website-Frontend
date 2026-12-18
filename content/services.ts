@@ -331,7 +331,7 @@ export const services: Service[] = [
     summary:
       "Public-health engineering for large buildings: water supply and filtration, drainage, rainwater, irrigation, sewage treatment and gas distribution — tested for tightness and delivered ready to use.",
     metaDescription:
-      "Plumbing and public health contracting: water supply, filtration, drainage, rainwater, irrigation, sewage treatment and LPG/NG systems for large buildings.",
+      "Public health contracting: water supply, filtration, drainage, rainwater, irrigation, sewage treatment and LPG/NG systems for large buildings.",
     accent: "cyan",
     systems: [
       {
@@ -422,9 +422,9 @@ export const services: Service[] = [
           "Approved materials and fittings, pressure and leak testing, ventilation of gas-using spaces, isolation valves and, where required, gas detection. Authorities usually inspect and approve gas installations before they are used.",
       },
       {
-        question: "What information do you need to quote plumbing works?",
+        question: "What information do you need to quote public health works?",
         answer:
-          "Plumbing and drainage drawings, riser diagrams, equipment schedules, specifications, programme and tender deadline. Gaps are recorded as assumptions in the quotation.",
+          "Water supply and drainage drawings, riser diagrams, equipment schedules, specifications, programme and tender deadline. Gaps are recorded as assumptions in the quotation.",
       },
     ],
   },
