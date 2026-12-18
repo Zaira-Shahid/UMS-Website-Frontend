@@ -45,9 +45,6 @@ export default function PrivacyPolicyPage() {
                 </Link>
                 .
               </p>
-              <p className="mt-6 text-sm text-slate-600">
-                Photo credit: Home page Integrated MEP image, “Teknisk rom”, Wolfmann via Wikimedia Commons (CC BY-SA 4.0), cropped.
-              </p>
             </div>
           </div>
         </div>

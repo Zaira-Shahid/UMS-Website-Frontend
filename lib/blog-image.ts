@@ -1,4 +1,3 @@
-import { photo, type PhotoKey } from "@/content/images";
 import type { Insight, ServiceSlug } from "@/types";
 
 export interface BlogImage {
@@ -21,42 +20,33 @@ const pool: Record<ServiceSlug, BlogImage[]> = {
   "pools-fountains": [p("pools-fountains", "card.jpg", 461, 150)],
 };
 
-/** A stock photo from the site's photo list (content/images.ts), as a blog picture. */
-const stock = (key: PhotoKey): BlogImage => {
-  const p = photo(key);
-  return { src: p.src, width: p.width, height: p.height };
-};
+/** The picture supplied for one article, saved as public/images/blog/<slug>.jpg. */
+const own = (slug: string, width: number, height: number): BlogImage => ({ src: `/images/blog/${slug}.jpg`, width, height });
 
 /**
- * Every article has a picture of its own, so no two cards in the list repeat. Local pictures are the Services photos; the
- * others are the stock photos the site already uses (labelled as illustrative where shown). A new article without an entry
+ * Every article has a picture of its own, so no two cards in the list repeat. Each picture is saved as public/images/blog/<slug>.jpg. A new article without an entry
  * here falls back to a photo of its first service.
  */
 const bySlug: Record<string, BlogImage> = {
-  "fire-sprinkler-system-types-installation-maintenance": {
-    src: "/images/blog/sprinkler-valve-room.jpg",
-    width: 1600,
-    height: 1200,
-    credit: { text: "Photo: Kgbo, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Automatic_Fire_Sprinkler_Systems,_Brisbane,_2021.jpg" },
-  },
-  "fire-hose-reel-vs-hydrant-installation-testing": p("fire-fighting", "card.jpg", 460, 159),
-  "concealed-plumbing-fixtures-pros-cons-installation": p("plumbing", "card.jpg", 461, 159),
-  "fire-protection-inspection-records": stock("breakerPanel"),
-  "fire-fighting-works-we-provide": stock("pumpRoom"),
-  "plumbing-solutions-we-provide": stock("highRise"),
-  "vrf-and-chilled-water-systems": p("integrated-mep", "app-2.jpg", 458, 146),
-  "hvac-maintenance-planning": stock("glassTower"),
-  "hvac-solutions-we-provide": p("hvac", "card.jpg", 461, 159),
-  "electrical-and-elv-solutions-we-provide": p("electrical-elv", "card.jpg", 460, 150),
-  "fountain-and-swimming-pool-solutions-we-provide": p("pools-fountains", "card.jpg", 461, 150),
+  "fire-sprinkler-system-types-installation-maintenance": own("fire-sprinkler-system-types-installation-maintenance", 1600, 900),
+  "fire-hose-reel-vs-hydrant-installation-testing": own("fire-hose-reel-vs-hydrant-installation-testing", 1600, 800),
+  "hvac-solutions-we-provide": own("hvac-solutions-we-provide", 1344, 756),
+  "about-ultimate-mechanical-solutions": own("about-ultimate-mechanical-solutions", 1344, 756),
+  "our-mission-vision-and-commitment": own("our-mission-vision-and-commitment", 1344, 756),
+  "our-core-values": own("our-core-values", 1344, 756),
+  "plumbing-solutions-we-provide": own("plumbing-solutions-we-provide", 1344, 756),
+  "fire-fighting-works-we-provide": own("fire-fighting-works-we-provide", 1344, 756),
+  "electrical-and-elv-solutions-we-provide": own("electrical-and-elv-solutions-we-provide", 1344, 756),
+  "fountain-and-swimming-pool-solutions-we-provide": own("fountain-and-swimming-pool-solutions-we-provide", 1344, 756),
+  "our-project-portfolio-at-a-glance": own("our-project-portfolio-at-a-glance", 1344, 756),
+  "concealed-plumbing-fixtures-pros-cons-installation": own("concealed-plumbing-fixtures-pros-cons-installation", 1344, 756),
+  "fire-protection-inspection-records": own("fire-protection-inspection-records", 1493, 640),
+  "vrf-and-chilled-water-systems": own("vrf-and-chilled-water-systems", 1493, 640),
+  "coordinating-mep-shop-drawings": own("coordinating-mep-shop-drawings", 1493, 640),
+  "hvac-maintenance-planning": own("hvac-maintenance-planning", 1493, 640),
+  "mep-handover-documentation": own("mep-handover-documentation", 1493, 640),
+  "how-our-team-is-organised": own("how-our-team-is-organised", 1493, 640),
   "site-safety-planning-for-mep-works": p("integrated-mep", "hero.jpg", 948, 233),
-  "coordinating-mep-shop-drawings": p("integrated-mep", "included.jpg", 460, 245),
-  "mep-handover-documentation": p("integrated-mep", "app-1.jpg", 459, 146),
-  "about-ultimate-mechanical-solutions": stock("wavyRoof"),
-  "our-mission-vision-and-commitment": stock("facade"),
-  "our-core-values": p("integrated-mep", "card.jpg", 460, 159),
-  "how-our-team-is-organised": stock("glassReflection"),
-  "our-project-portfolio-at-a-glance": stock("poolFountain"),
 };
 
 /** The post's own picture; otherwise the first service decides it, and for the general MEP posts the slug picks among the MEP photos. */

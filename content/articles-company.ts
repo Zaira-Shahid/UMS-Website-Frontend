@@ -25,7 +25,7 @@ export const companyArticles: Article[] = [
     slug: "about-ultimate-mechanical-solutions",
     title: "About Ultimate Mechanical Solutions",
     category: "company",
-    excerpt: "UMS is an MEP contractor working in fire fighting and suppression, electrical, plumbing and HVAC, with offices in Islamabad and Lahore.",
+    excerpt: "UMS is an MEP contractor working in fire fighting and suppression, electrical, plumbing and HVAC.",
     services: ["integrated-mep"],
     intro:
       "Ultimate Mechanical Solutions (UMS) is an MEP contractor with expertise in MEP works, including fire fighting and fire suppression systems, electrical works, plumbing works and HVAC services.",
@@ -206,15 +206,15 @@ export const companyArticles: Article[] = [
   },
   {
     slug: "fountain-and-swimming-pool-solutions-we-provide",
-    title: "Fountain and Swimming Pool Solutions We Provide",
+    title: "Swimming Pools & Dancing Musical Fountains",
     category: "our-work",
-    excerpt: "Swimming pool systems, fountains and water falls: the water feature work we do.",
+    excerpt: "Swimming pool systems, dancing musical fountains and waterfalls: the water feature work we do.",
     services: ["pools-fountains"],
-    intro: "Our water feature work is grouped under the heading Fountain & Swimming Pool Solutions.",
+    intro: "Our water feature work is grouped under the heading Swimming Pools & Dancing Musical Fountains.",
     sections: [
       {
         heading: "What it covers",
-        body: ["We provide: swimming pool systems, fountains and water falls."],
+        body: ["We provide: swimming pool systems, dancing musical fountains and waterfalls."],
       },
       {
         heading: "More on this service",
@@ -224,7 +224,7 @@ export const companyArticles: Article[] = [
   },
   {
     slug: "our-project-portfolio-at-a-glance",
-    title: "Our Project Portfolio at a Glance",
+    title: "Our Project Portfolio",
     category: "our-work",
     excerpt: `Our projects: hospitals, malls and offices, apartments, and institutional buildings.`,
     services: ["integrated-mep"],
