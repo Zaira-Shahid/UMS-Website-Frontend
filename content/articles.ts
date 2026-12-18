@@ -28,7 +28,7 @@ export const articles: Article[] = [
       "MEP installation overlaps with many trades. A written safety plan, agreed before mobilisation, keeps that overlap under control.",
     services: ["integrated-mep", "hvac", "fire-fighting", "plumbing", "pools-fountains", "electrical-elv"],
     intro:
-      "On a busy building site, the mechanical, electrical and plumbing crews are rarely alone. They share ceilings, shafts and plant rooms with structure, blockwork, finishes and fit-out teams, and the work changes shape every week. A safety plan that was written once and filed away does not survive that pace. A plan that was written for the actual activities, and is reviewed as often as the programme changes, does.",
+      "On a busy building site, the mechanical, electrical and public health crews are rarely alone. They share ceilings, shafts and plant rooms with structure, blockwork, finishes and fit-out teams, and the work changes shape every week. A safety plan that was written once and filed away does not survive that pace. A plan that was written for the actual activities, and is reviewed as often as the programme changes, does.",
     sections: [
       {
         heading: "Start with the work, not the template",
@@ -47,7 +47,7 @@ export const articles: Article[] = [
       {
         heading: "Plan for the hazards specific to each discipline",
         body: [
-          "Each building service brings its own hazards. HVAC work involves heavy plant, refrigerant handling and sheet-metal edges. Fire fighting work involves pressurised pipework, testing with water at height and, in suppression rooms, gases that must be isolated before anyone enters. Electrical and ELV work involves isolation, lock-out and tag-out, and the discipline of proving a circuit dead before it is touched. Plumbing and public health work involves excavation, confined spaces such as tanks and manholes, and biological hazards around sewage systems.",
+          "Each building service brings its own hazards. HVAC work involves heavy plant, refrigerant handling and sheet-metal edges. Fire fighting work involves pressurised pipework, testing with water at height and, in suppression rooms, gases that must be isolated before anyone enters. Electrical and ELV work involves isolation, lock-out and tag-out, and the discipline of proving a circuit dead before it is touched. Public health work involves excavation, confined spaces such as tanks and manholes, and biological hazards around sewage systems.",
           "A site plan that names these hazards by discipline, and assigns a competent person to each, is far more credible to an auditor and far more useful to a crew than a generic checklist of fifty items.",
         ],
       },

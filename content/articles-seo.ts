@@ -167,7 +167,7 @@ export const seoArticles: Article[] = [
         heading: "Planning for maintenance access",
         body: [
           "The question to ask of every hidden part is how it will be replaced. Concealed cisterns are normally serviced through the flush plate opening, so tiles must not restrict it. Mixer cartridges should be reachable from the front behind the trim. Valves, traps and junctions in ducts and ceilings need access panels large enough for hands and tools, preferably from a corridor or service shaft.",
-          "Give the building owner the product list, manuals and as-built drawings at handover. For design and installation of water supply and drainage, see our [plumbing and public health service](/services/plumbing).",
+          "Give the building owner the product list, manuals and as-built drawings at handover. For design and installation of water supply and drainage, see our [public health service](/services/plumbing).",
         ],
       },
     ],

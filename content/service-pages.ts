@@ -51,7 +51,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
   "integrated-mep": {
     cardLine: "Coordinated building systems.",
     intro:
-      "Integrated MEP brings mechanical, electrical and plumbing work into one coordinated project scope. System layouts, installation schedules and testing requirements are aligned across disciplines.",
+      "Integrated MEP brings mechanical, electrical and public health work into one coordinated project scope. System layouts, installation schedules and testing requirements are aligned across disciplines.",
     caption: "Coordinated building services",
     included: [
       { icon: "ruler", text: "Drawing coordination and clash reviews" },
@@ -71,7 +71,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       {
         title: "Commercial Building",
         industry: "commercial-retail",
-        text: "Coordinated mechanical, electrical and plumbing systems for a multi-storey commercial building, with aligned layouts, installation and testing across trades.",
+        text: "Coordinated mechanical, electrical and public health systems for a multi-storey commercial building, with aligned layouts, installation and testing across trades.",
         photo: "glassTower",
         position: "center 40%",
       },
@@ -84,7 +84,7 @@ export const servicePages: Record<ServiceSlug, ServicePage> = {
       {
         title: "Hospital",
         industry: "healthcare",
-        text: "Coordinated mechanical, electrical and plumbing systems for a hospital, aligned across trades so clinical and support areas are served without clashes.",
+        text: "Coordinated mechanical, electrical and public health systems for a hospital, aligned across trades so clinical and support areas are served without clashes.",
         photo: "wavyRoof",
       },
       {

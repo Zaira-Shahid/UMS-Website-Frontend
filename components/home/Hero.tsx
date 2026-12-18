@@ -14,7 +14,7 @@ import { RotatingWord } from "./RotatingWord";
  * The text column fades up once on load, part by part (the .hero-in classes; none with reduced motion).
  */
 export function Hero() {
-  const common = { alt: "Cutaway of a multi-storey building showing the HVAC, fire, plumbing, electrical and pool systems inside it" };
+  const common = { alt: "Cutaway of a multi-storey building showing the HVAC, fire, public health, electrical and pool systems inside it" };
   const { props: desktop } = getImageProps({ ...common, src: "/images/hero/hero-building-desktop.png", width: 855, height: 512, priority: true, sizes: "(min-width: 1024px) 860px, 100vw" });
   const { props: mobile } = getImageProps({ ...common, src: "/images/hero/hero-building-mobile.png", width: 980, height: 590, priority: true, sizes: "100vw" });
   const { srcSet: desktopSet } = desktop;
@@ -61,7 +61,7 @@ export function Hero() {
               className="hero-in mt-6 max-w-[540px] border-l-[3px] border-blue pl-4 text-base leading-relaxed text-white/80 xl:text-lg"
               style={{ ["--d" as string]: "0.2s" }}
             >
-              HVAC, fire protection, plumbing, pools and fountains, and electrical work — on their own or as one integrated MEP scope, from design to delivery.
+              HVAC, fire protection, public health, pools and fountains, and electrical work — on their own or as one integrated MEP scope, from design to delivery.
             </p>
 
             <div className="hero-in mt-8 flex flex-col gap-4 sm:flex-row" style={{ ["--d" as string]: "0.3s" }}>

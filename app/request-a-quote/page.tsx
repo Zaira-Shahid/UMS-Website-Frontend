@@ -7,7 +7,7 @@ import { site } from "@/content/site";
 import { breadcrumbLd, jsonLd, ogImage, ogImages } from "@/lib/seo";
 
 const description =
-  "Send UMS a tender or project brief in five short steps — HVAC, fire fighting, electrical and ELV, plumbing, pools and fountains, or the full integrated MEP package.";
+  "Send UMS a tender or project brief in five short steps — HVAC, fire fighting, electrical and ELV, public health, pools and fountains, or the full integrated MEP package.";
 
 export const metadata: Metadata = {
   title: "Request a Quote",

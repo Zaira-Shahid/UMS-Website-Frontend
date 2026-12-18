@@ -39,7 +39,7 @@ export default function CareersPage() {
       />
       <PageBanner
         title="Work with UMS"
-        intro="Interested in building mechanical, electrical and plumbing systems with us? Send us your CV."
+        intro="Interested in building mechanical, electrical and public health systems with us? Send us your CV."
         crumbs={[{ label: "Home", href: "/" }, { label: "Careers" }]}
       />
 

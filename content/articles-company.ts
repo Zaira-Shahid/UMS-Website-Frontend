@@ -25,10 +25,10 @@ export const companyArticles: Article[] = [
     slug: "about-ultimate-mechanical-solutions",
     title: "About Ultimate Mechanical Solutions",
     category: "company",
-    excerpt: "UMS is an MEP contractor working in fire fighting and suppression, electrical, plumbing and HVAC.",
+    excerpt: "UMS is an MEP contractor working in fire fighting and suppression, electrical, public health and HVAC.",
     services: ["integrated-mep"],
     intro:
-      "Ultimate Mechanical Solutions (UMS) is an MEP contractor with expertise in MEP works, including fire fighting and fire suppression systems, electrical works, plumbing works and HVAC services.",
+      "Ultimate Mechanical Solutions (UMS) is an MEP contractor with expertise in MEP works, including fire fighting and fire suppression systems, electrical works, public health works and HVAC services.",
     sections: [
       {
         heading: "How we work with clients",
@@ -128,11 +128,11 @@ export const companyArticles: Article[] = [
   },
   {
     slug: "plumbing-solutions-we-provide",
-    title: "Plumbing Solutions We Provide",
+    title: "Public Health Solutions We Provide",
     category: "our-work",
-    excerpt: "From hot and cold water supply to drainage and sewage treatment: the plumbing work we do.",
+    excerpt: "From hot and cold water supply to drainage and sewage treatment: the public health work we do.",
     services: ["plumbing"],
-    intro: "Our plumbing work is grouped under the heading Plumbing Solutions.",
+    intro: "Our public health work is grouped under the heading Public Health Solutions.",
     sections: [
       {
         heading: "What it covers",

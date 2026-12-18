@@ -32,7 +32,7 @@ export const services: Service[] = [
     shortName: "Integrated MEP",
     tagline: "One coordinated package for every building service.",
     summary:
-      "Mechanical, electrical and plumbing disciplines planned, procured and installed as a single coordinated scope. Services are resolved against the structure and each other on paper, so they fit the building before they reach site.",
+      "Mechanical, electrical and public health disciplines planned, procured and installed as a single coordinated scope. Services are resolved against the structure and each other on paper, so they fit the building before they reach site.",
     metaDescription:
       "Integrated MEP for complex buildings: tender review, shop drawings, coordination, procurement, installation, commissioning and handover as one package.",
     accent: "cyan",
@@ -102,7 +102,7 @@ export const services: Service[] = [
       {
         question: "Why procure MEP services as one integrated package?",
         answer:
-          "Mechanical, electrical and plumbing systems share ceilings, shafts and plant rooms. When one party coordinates them, clashes are resolved on drawings instead of on site, responsibility at interfaces is clearer, and procurement, installation and commissioning run to one programme.",
+          "Mechanical, electrical and public health systems share ceilings, shafts and plant rooms. When one party coordinates them, clashes are resolved on drawings instead of on site, responsibility at interfaces is clearer, and procurement, installation and commissioning run to one programme.",
       },
       {
         question: "What is the difference between coordination and clash detection?",

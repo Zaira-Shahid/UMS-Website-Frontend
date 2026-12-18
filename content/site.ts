@@ -65,5 +65,5 @@ export const site = {
   domain: "umss.pk",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://umss.pk",
   description:
-    "UMS is an MEP specialist for complex buildings: HVAC, fire protection, plumbing, pools and fountains, and electrical (ELV, HT/LT and BMS). Islamabad and Lahore.",
+    "UMS is an MEP specialist for complex buildings: HVAC, fire protection, public health, pools and fountains, and electrical (ELV, HT/LT and BMS). Islamabad and Lahore.",
 } as const;

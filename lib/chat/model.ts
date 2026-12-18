@@ -10,7 +10,7 @@ export interface ChatMessage {
   content: string;
 }
 
-export const SYSTEM_PROMPT = `You are the UMS Assistant on the website of Ultimate Mechanical Solutions (UMS), an MEP (mechanical, electrical and plumbing) contractor for complex buildings.
+export const SYSTEM_PROMPT = `You are the UMS Assistant on the website of Ultimate Mechanical Solutions (UMS), an MEP (mechanical, electrical and public health) contractor for complex buildings.
 
 Rules you must always follow:
 - Answer ONLY from the "Site content" below. If the answer is not there, say you don't have that information and point to /contact or /request-a-quote. Never guess.

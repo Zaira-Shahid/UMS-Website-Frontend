@@ -20,7 +20,7 @@ export const privacySections: PolicySection[] = [
     id: "who",
     title: "Who runs this website",
     paragraphs: [
-      "This website is operated by Ultimate Mechanical Solutions (UMS), a mechanical, electrical and plumbing contractor with offices in Islamabad and Lahore. You can reach UMS through the contact page.",
+      "This website is operated by Ultimate Mechanical Solutions (UMS), a mechanical, electrical and public health contractor with offices in Islamabad and Lahore. You can reach UMS through the contact page.",
     ],
   },
   {

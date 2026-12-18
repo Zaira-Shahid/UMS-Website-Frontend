@@ -12,7 +12,7 @@ import { serviceImage } from "@/lib/service-images";
 import { absoluteUrl, jsonLd, ogImage, ogImages } from "@/lib/seo";
 
 const description =
-  "5 MEP disciplines — HVAC, fire protection, plumbing, pools and fountains, electrical and ELV — delivered separately or as one Integrated MEP package.";
+  "5 MEP disciplines — HVAC, fire protection, public health, pools and fountains, electrical and ELV — delivered separately or as one Integrated MEP package.";
 
 export const metadata: Metadata = {
   title: "Services",
@@ -56,7 +56,7 @@ export default function ServicesPage() {
               Our Services
             </h1>
             <span aria-hidden className="mx-auto mt-2 block h-1 w-[5.5rem] rounded bg-blue" />
-            <p className="mx-auto mt-5 max-w-2xl text-lg text-navy sm:text-xl">Mechanical, electrical and plumbing services for complex buildings.</p>
+            <p className="mx-auto mt-5 max-w-2xl text-lg text-navy sm:text-xl">Mechanical, electrical and public health services for complex buildings.</p>
           </section>
 
           <ul className="mt-8 grid gap-5 md:grid-cols-2 md:gap-6">

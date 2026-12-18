@@ -65,7 +65,7 @@ export const featuredGallery: Record<string, { src: string; width: number; heigh
 
 /** Homepage FAQ (mockup 07). The answers describe how the site works and make no claims about UMS. */
 export const homeFaqs = [
-  { question: "What services does UMS provide?", answer: "UMS covers five MEP disciplines: HVAC, fire protection, plumbing and public health, pools and fountains, and electrical (ELV, HT/LT and BMS). Each can be taken on its own or combined as one Integrated MEP package." },
+  { question: "What services does UMS provide?", answer: "UMS covers five MEP disciplines: HVAC, fire protection, public health, pools and fountains, and electrical (ELV, HT/LT and BMS). Each can be taken on its own or combined as one Integrated MEP package." },
   { question: "How do I request a project quote?", answer: "Use the Request a Quote page. Choose the service, describe the building and your timeline, and attach drawings if you have them." },
   { question: "Can I review projects by sector?", answer: "Yes. The Featured Projects section and the Projects page group work by sector, and the Industries page explains the sectors we serve." },
   { question: "What should I include in my project brief?", answer: "The building type and location, the services you need, your target timeline, and any drawings or specifications you already have." },
