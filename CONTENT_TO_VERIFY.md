@@ -78,7 +78,7 @@ Jazz Destiny) are listed under "More Projects".
       - Fauji Foundation Artificial Limb Centre (`fauji-foundation-artificial-limb-centre`): year needed
       - Elanza Mall (`elanza-mall`): year needed
       - Mall of Sargodha (`mall-of-sargodha`): year needed
-      - D8 Mall Gulberg (`d8-mall-gulberg`): year needed
+      - D4 Mall Gulberg (`d4-mall-gulberg`): year needed
       - Gulberg Mall and Signature Living (`gulberg-mall-and-signature-living`): year needed
       - Centro Commercial Eighteen (`centro-commercial-eighteen`): year needed
       - CGGC Head Office at Eighteen (`cggc-head-office-eighteen`): year needed
@@ -125,7 +125,7 @@ Jazz Destiny) are listed under "More Projects".
 - [ ] **Where some projects are:** the profile gives no city for SEE 3 / BEE 3 / SEE 2 Development, Gulberg Mall and Signature
       Living, Trust One, the Fauji Foundation buildings, the Garden Residencia or the Children's Heart Hospital
 - [x] **Lady Reading Hospital** uses the photo you supplied (680 px wide, enlarged to 1600 px). It carries the photographer's watermark and is credited "Photo: Adnan Photography": please get the photographer's permission or an original without the watermark.
-- [x] **D8 Mall Gulberg** uses the rendering you supplied (840 px wide, enlarged to 1600 px) with the Zameen.com mark in its corner, credited "Image: Zameen.com". The building shows the name D8 Heights, so please confirm it is the D8 Mall Gulberg project, and get the developer's permission or the original file.
+- [x] **D4 Mall Gulberg** uses the rendering you supplied (840 px wide, enlarged to 1600 px) with the Zameen.com mark in its corner, credited "Image: Zameen.com". The building shows the name D8 Heights, so please confirm it is the D4 Mall Gulberg project, and get the developer's permission or the original file.
 - [x] **Jazz Destiny, Rhodium Apartment Building, Ajwa City Hospital, Fauji Foundation Private Hospital, Fauji Foundation Nursing Hospital, CGGC Apartment Building** and **CGGC Head Office** use the pictures you supplied (1600 px), labelled "Illustrative imagery". If the Jazz Destiny picture is a real photo of the building, tell us and the label can go.
 - [x] **Centro Commercial Eighteen, The Garden Residencia, Pakistan Children's Heart Hospital, Trust One Diplomatic Enclave** and **Fauji Foundation Artificial Limb Centre** use the pictures you supplied (1600 px), labelled "Illustrative imagery" because they look generated.
 - [x] **Fauji Foundation Nursing College, PTET Tele House, EOBI House** and **Grand Hyatt Towers** use the pictures you supplied (1600 px), labelled "Illustrative imagery" because they look generated. UBL Tower keeps its real licensed photo; the generated UBL picture you supplied is not used.
@@ -190,7 +190,7 @@ The Services and circle photos are crops of the approved mockups (about 460 px w
   - Commercial & Retail:
     - Elanza Mall
     - Mall of Sargodha
-    - D8 Mall Gulberg
+    - D4 Mall Gulberg
     - Gulberg Mall and Signature Living, city
     - Centro Commercial Eighteen
   - Residential:

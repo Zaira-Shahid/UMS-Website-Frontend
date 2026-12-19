@@ -60,7 +60,7 @@ const list: Project[] = [
   // source: company profile p.9
   { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, category: "mixed-use", city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("mall-of-sargodha-hd", 1600, 840) },
   // source: company profile p.10
-  { slug: "d8-mall-gulberg", name: "D8 Mall Gulberg", sector: C, category: "mixed-use", city: "Islamabad", area: "Gulberg", client: "D8 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
+  { slug: "d4-mall-gulberg", name: "D4 Mall Gulberg", sector: C, category: "mixed-use", city: "Islamabad", area: "Gulberg", client: "D4 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
   // source: company profile p.10
   { slug: "elanza-mall", name: "Elanza Mall", sector: C, category: "mixed-use", city: "Islamabad", area: "Gulberg", client: "Elanza Mall", consultant: "UPDL", year: undefined, completionOrder: undefined, illustrative: true, image: img("elanza-mall-hd", 1600, 840) },
 
