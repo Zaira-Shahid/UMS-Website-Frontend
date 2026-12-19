@@ -44,7 +44,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
 
   const sector = sectorOf(p);
   const place = placeOf(p);
-  const pillSectors = projectSectors.filter((s) => projects.some((x) => x.sector === s.industry));
+  const pillSectors = projectSectors.filter((s) => projects.some((x) => x.category === s.param));
   const crumbs = [
     { label: "Projects", href: "/projects" },
     ...(sector ? [{ label: sector.label, href: `/projects?sector=${sector.param}` }] : []),
@@ -73,7 +73,7 @@ export default async function ProjectDetailPage({ params }: { params: Promise<Pa
     p.contractor && { label: "Contractor", value: p.contractor },
   ].filter((r): r is { label: string; value: string } => !!r);
 
-  const related = sector ? projects.filter((x) => x.sector === p.sector && x.slug !== p.slug).slice(0, 3) : [];
+  const related = sector ? projects.filter((x) => x.category === p.category && x.slug !== p.slug).slice(0, 3) : [];
 
   return (
     <>

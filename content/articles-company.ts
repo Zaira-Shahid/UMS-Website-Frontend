@@ -9,16 +9,17 @@ import { projects } from "./projects";
 
 /** The profile's own projects (not the ones the client named later). */
 const profile = projects.filter((p) => p.source !== "client");
-const inSector = (sector: string) => profile.filter((p) => p.sector === sector);
+const inCategory = (category: string) => profile.filter((p) => p.category === category);
 const names = (list: { name: string }[], n: number) => list.slice(0, n).map((p) => p.name).join(", ");
 
 const portfolio = {
-  healthcare: inSector("healthcare"),
-  commercial: inSector("commercial-retail"),
-  residential: inSector("residential-mixed-use"),
-  institutional: inSector("education-institutional"),
+  healthcare: inCategory("healthcare"),
+  mixed: inCategory("mixed-use"),
+  commercial: inCategory("commercial-corporate"),
+  residential: inCategory("residential"),
+  government: inCategory("government-diplomatic"),
+  education: inCategory("education"),
 };
-const unsorted = profile.filter((p) => !p.sector);
 
 export const companyArticles: Article[] = [
   {
@@ -226,30 +227,16 @@ export const companyArticles: Article[] = [
     slug: "our-project-portfolio-at-a-glance",
     title: "Our Project Portfolio",
     category: "our-work",
-    excerpt: `Our projects: hospitals, malls and offices, apartments, and institutional buildings.`,
+    excerpt: `Our projects: hospitals, mixed-use buildings, offices, apartments, government and diplomatic buildings, and schools.`,
     services: ["integrated-mep"],
     intro: `Our projects include these ${profile.length}. Each has its own page, with its client, consultant and contractors. They are grouped here by the kind of building.`,
     sections: [
-      {
-        heading: `Healthcare (${portfolio.healthcare.length})`,
-        body: [`Hospitals and medical buildings, including ${names(portfolio.healthcare, 5)}.`],
-      },
-      {
-        heading: `Commercial and retail (${portfolio.commercial.length})`,
-        body: [`Malls, offices and commercial buildings, including ${names(portfolio.commercial, 5)}.`],
-      },
-      {
-        heading: `Residential (${portfolio.residential.length})`,
-        body: [`Apartment buildings and residences: ${names(portfolio.residential, 4)}.`],
-      },
-      {
-        heading: `Institutional (${portfolio.institutional.length})`,
-        body: [`Courts, embassies, schools and public buildings, including ${names(portfolio.institutional, 5)}.`],
-      },
-      {
-        heading: `More projects (${unsorted.length})`,
-        body: [`Projects whose names do not say what kind of building they are: ${names(unsorted, unsorted.length)}.`],
-      },
+      { heading: `Healthcare (${portfolio.healthcare.length})`, body: [`Hospitals and medical buildings, including ${names(portfolio.healthcare, 5)}.`] },
+      { heading: `Mixed-use (${portfolio.mixed.length})`, body: [`${names(portfolio.mixed, 5)}.`] },
+      { heading: `Commercial and corporate (${portfolio.commercial.length})`, body: [`Offices and commercial buildings, including ${names(portfolio.commercial, 5)}.`] },
+      { heading: `Residential (${portfolio.residential.length})`, body: [`Apartment buildings and residences: ${names(portfolio.residential, 4)}.`] },
+      { heading: `Government and diplomatic (${portfolio.government.length})`, body: [`Courts, government buildings and embassies: ${names(portfolio.government, 5)}.`] },
+      { heading: `Education (${portfolio.education.length})`, body: [`${names(portfolio.education, 2)}.`] },
     ],
   },
 ];

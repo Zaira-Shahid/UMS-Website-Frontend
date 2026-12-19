@@ -23,7 +23,7 @@ const HOVER_DELAY = 120;
 
 /** Only sectors that have projects get a tab. */
 const sectors = featuredSectors
-  .map((s) => ({ ...s, list: projects.filter((p) => p.sector === s.industry).slice(0, MAX_PANELS) }))
+  .map((s) => ({ ...s, list: projects.filter((p) => p.category === s.param).slice(0, MAX_PANELS) }))
   .filter((s) => s.list.length > 0);
 
 /** The sharpest picture there is for a project: its stock photo where the home page has one (labelled), otherwise its profile picture. */
@@ -129,7 +129,7 @@ export function FeaturedProjects() {
         >
           {sectors.map((s, i) => (
             <SlantedTab
-              key={s.industry}
+              key={s.param}
               ref={(el) => {
                 tabs.current[i] = el;
               }}

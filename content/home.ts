@@ -1,4 +1,4 @@
-import type { IndustrySlug, ServiceSlug } from "@/types";
+import type { ProjectCategory, ServiceSlug } from "@/types";
 
 /* Homepage content (PROJECT_SPEC.md section 5). Copy is general and makes no factual claims about UMS. */
 
@@ -48,11 +48,13 @@ export const deliverySteps = [
 ] as const;
 
 /** Sector tabs on Featured Projects (mockup 04), each mapped to an industry. */
-export const featuredSectors: { label: string; industry: IndustrySlug }[] = [
-  { label: "Healthcare", industry: "healthcare" },
-  { label: "Commercial & Retail", industry: "commercial-retail" },
-  { label: "Residential", industry: "residential-mixed-use" },
-  { label: "Institutional", industry: "education-institutional" },
+export const featuredSectors: { label: string; param: ProjectCategory }[] = [
+  { label: "Healthcare", param: "healthcare" },
+  { label: "Mixed-Use", param: "mixed-use" },
+  { label: "Commercial & Corporate", param: "commercial-corporate" },
+  { label: "Residential", param: "residential" },
+  { label: "Government & Diplomatic", param: "government-diplomatic" },
+  { label: "Education", param: "education" },
 ];
 
 /**

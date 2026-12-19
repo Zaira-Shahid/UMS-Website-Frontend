@@ -5,7 +5,7 @@ import { ServiceIcon, serviceColor } from "@/components/ui/ServiceIcon";
 import { quoteHref } from "@/content/navigation";
 import { projects } from "@/content/projects";
 import { serviceBySlug } from "@/content/services";
-import { placeOf, sectorOf } from "@/lib/projects";
+import { placeOf } from "@/lib/projects";
 import { cn } from "@/lib/utils";
 import type { Industry } from "@/types";
 
@@ -18,7 +18,6 @@ const MAX_PROJECTS = 6;
  */
 export function SectorSection({ industry: i, index }: { industry: Industry; index: number }) {
   const inSector = projects.filter((p) => p.sector === i.slug);
-  const sector = inSector[0] ? sectorOf(inSector[0]) : undefined;
 
   return (
     <section id={i.slug} aria-labelledby={`${i.slug}-title`} className={cn("scroll-mt-32 py-10 md:py-14", index % 2 === 0 ? "bg-white" : "bg-[#f2f7fb]")}>
@@ -69,7 +68,7 @@ export function SectorSection({ industry: i, index }: { industry: Industry; inde
             </ol>
           </div>
 
-          {inSector.length > 0 && sector && (
+          {inSector.length > 0 && (
             <div>
               <h3 className="font-heading text-xl font-bold text-navy">Related projects</h3>
               <ul className="mt-3 divide-y divide-line rounded-card border border-line bg-white px-4">
@@ -82,8 +81,8 @@ export function SectorSection({ industry: i, index }: { industry: Industry; inde
                   </li>
                 ))}
               </ul>
-              <Link href={`/projects?sector=${sector.param}`} className="mt-3 inline-flex items-center gap-1.5 font-heading font-bold text-blue-700 hover:text-navy">
-                All {sector.label} projects
+              <Link href="/projects" className="mt-3 inline-flex items-center gap-1.5 font-heading font-bold text-blue-700 hover:text-navy">
+                All projects
                 <ArrowRight aria-hidden className="size-4" />
               </Link>
             </div>

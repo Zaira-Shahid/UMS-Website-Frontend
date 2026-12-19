@@ -98,6 +98,8 @@ export interface Industry {
 export interface Project {
   slug: string;
   name: string;
+  /** The project category on the Projects page, from the owner’s project sheet. */
+  category: ProjectCategory;
   /** The sector, set only when the project's name says what kind of building it is. */
   sector?: IndustrySlug;
   /** The city, where the company profile gives one. */
@@ -180,3 +182,5 @@ export interface NavLink {
 export interface NavItem extends NavLink {
   children?: NavLink[];
 }
+
+export type ProjectCategory = "healthcare" | "mixed-use" | "commercial-corporate" | "residential" | "government-diplomatic" | "education";
