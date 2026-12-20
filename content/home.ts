@@ -49,10 +49,10 @@ export const deliverySteps = [
 
 /** Sector tabs on Featured Projects (mockup 04), each mapped to an industry. */
 export const featuredSectors: { label: string; param: ProjectCategory }[] = [
+  { label: "Residential", param: "residential" },
+  { label: "Commercial & Corporate", param: "commercial-corporate" },
   { label: "Healthcare", param: "healthcare" },
   { label: "Mixed-Use", param: "mixed-use" },
-  { label: "Commercial & Corporate", param: "commercial-corporate" },
-  { label: "Residential", param: "residential" },
   { label: "Government & Diplomatic", param: "government-diplomatic" },
   { label: "Education", param: "education" },
 ];

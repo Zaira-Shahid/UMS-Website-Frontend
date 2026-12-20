@@ -1,11 +1,11 @@
 import type { IndustrySlug, Project, ProjectCategory } from "@/types";
 
-/** The six project categories (the owner’s project sheet), in the sheet’s order. `param` is the ?sector= value. */
+/** The six project categories (the owner’s project sheet), in the order the owner asked for (Residential, Commercial, Healthcare first). `param` is the ?sector= value. */
 export const projectSectors: { param: ProjectCategory; label: string; heading: string }[] = [
+  { param: "residential", label: "Residential", heading: "Residential Projects" },
+  { param: "commercial-corporate", label: "Commercial & Corporate", heading: "Commercial & Corporate Projects" },
   { param: "healthcare", label: "Healthcare", heading: "Healthcare Projects" },
   { param: "mixed-use", label: "Mixed-Use", heading: "Mixed-Use Projects" },
-  { param: "commercial-corporate", label: "Commercial & Corporate", heading: "Commercial & Corporate Projects" },
-  { param: "residential", label: "Residential", heading: "Residential Projects" },
   { param: "government-diplomatic", label: "Government & Diplomatic", heading: "Government & Diplomatic Projects" },
   { param: "education", label: "Education", heading: "Education Projects" },
 ];
