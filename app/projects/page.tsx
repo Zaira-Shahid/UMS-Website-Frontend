@@ -8,7 +8,7 @@ import { site } from "@/content/site";
 import { placeOf, sectorOf } from "@/lib/projects";
 import { absoluteUrl, jsonLd, ogImage, ogImages } from "@/lib/seo";
 
-const description = "UMS projects by sector: healthcare, mixed-use, commercial and corporate, residential, government and diplomatic, and education.";
+const description = "UMS projects by sector: healthcare, retail and hospitality, commercial and corporate, residential, government and diplomatic, and education.";
 
 export const metadata: Metadata = {
   title: "Projects",

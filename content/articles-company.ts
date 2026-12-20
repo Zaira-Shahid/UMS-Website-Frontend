@@ -14,7 +14,7 @@ const names = (list: { name: string }[], n: number) => list.slice(0, n).map((p) 
 
 const portfolio = {
   healthcare: inCategory("healthcare"),
-  mixed: inCategory("mixed-use"),
+  retail: inCategory("retail-hospitality"),
   commercial: inCategory("commercial-corporate"),
   residential: inCategory("residential"),
   government: inCategory("government-diplomatic"),
@@ -227,12 +227,12 @@ export const companyArticles: Article[] = [
     slug: "our-project-portfolio-at-a-glance",
     title: "Our Project Portfolio",
     category: "our-work",
-    excerpt: `Our projects: hospitals, mixed-use buildings, offices, apartments, government and diplomatic buildings, and schools.`,
+    excerpt: `Our projects: hospitals, malls and hotels, offices, apartments, government and diplomatic buildings, and schools.`,
     services: ["integrated-mep"],
     intro: `Our projects include these ${profile.length}. Each has its own page, with its client, consultant and contractors. They are grouped here by the kind of building.`,
     sections: [
       { heading: `Healthcare (${portfolio.healthcare.length})`, body: [`Hospitals and medical buildings, including ${names(portfolio.healthcare, 5)}.`] },
-      { heading: `Mixed-use (${portfolio.mixed.length})`, body: [`${names(portfolio.mixed, 5)}.`] },
+      { heading: `Retail and hospitality (${portfolio.retail.length})`, body: [`${names(portfolio.retail, 5)}.`] },
       { heading: `Commercial and corporate (${portfolio.commercial.length})`, body: [`Offices and commercial buildings, including ${names(portfolio.commercial, 5)}.`] },
       { heading: `Residential (${portfolio.residential.length})`, body: [`Apartment buildings and residences: ${names(portfolio.residential, 4)}.`] },
       { heading: `Government and diplomatic (${portfolio.government.length})`, body: [`Courts, government buildings and embassies: ${names(portfolio.government, 5)}.`] },

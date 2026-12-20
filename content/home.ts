@@ -52,7 +52,7 @@ export const featuredSectors: { label: string; param: ProjectCategory }[] = [
   { label: "Residential", param: "residential" },
   { label: "Commercial & Corporate", param: "commercial-corporate" },
   { label: "Healthcare", param: "healthcare" },
-  { label: "Mixed-Use", param: "mixed-use" },
+  { label: "Retail & Hospitality", param: "retail-hospitality" },
   { label: "Government & Diplomatic", param: "government-diplomatic" },
   { label: "Education", param: "education" },
 ];

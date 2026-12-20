@@ -5,7 +5,7 @@ export const projectSectors: { param: ProjectCategory; label: string; heading: s
   { param: "residential", label: "Residential", heading: "Residential Projects" },
   { param: "commercial-corporate", label: "Commercial & Corporate", heading: "Commercial & Corporate Projects" },
   { param: "healthcare", label: "Healthcare", heading: "Healthcare Projects" },
-  { param: "mixed-use", label: "Mixed-Use", heading: "Mixed-Use Projects" },
+  { param: "retail-hospitality", label: "Retail & Hospitality", heading: "Retail & Hospitality Projects" },
   { param: "government-diplomatic", label: "Government & Diplomatic", heading: "Government & Diplomatic Projects" },
   { param: "education", label: "Education", heading: "Education Projects" },
 ];
@@ -32,11 +32,11 @@ const I: IndustrySlug = "education-institutional";
  */
 const list: Project[] = [
   // source: company profile p.18
-  { slug: "grand-hyatt-towers", name: "One Constitution Avenue (Grand Hyatt)", category: "mixed-use", city: "Islamabad", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("grand-hyatt-towers-hd", 1600, 842) },
+  { slug: "grand-hyatt-towers", name: "One Constitution Avenue (Grand Hyatt)", category: "retail-hospitality", city: "Islamabad", client: "BNP (Pvt.) Ltd", civilContractor: "S. Mehboob & Company", year: undefined, completionOrder: undefined, illustrative: true, image: img("grand-hyatt-towers-hd", 1600, 842) },
   // source: company profile p.18
   { slug: "ubl-tower-karachi", name: "UBL Tower", sector: C, category: "commercial-corporate", city: "Karachi", client: "UBL", consultant: "S. Mehboob & Company", mepContractor: "Mecatech (Pvt.) Ltd", year: undefined, completionOrder: undefined, photoCredit: { text: "Photo: King Eliot, CC BY-SA 4.0, via Wikimedia Commons", href: "https://commons.wikimedia.org/wiki/File:Ubl_Tower_HQ.jpg" }, image: img("ubl-tower-karachi-hd", 1600, 1200) },
   // source: company profile p.11
-  { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, category: "mixed-use", city: "Islamabad", client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living-up", 1280, 913) },
+  { slug: "gulberg-mall-and-signature-living", name: "Gulberg Mall and Signature Living", sector: C, category: "retail-hospitality", city: "Islamabad", client: "GMSL", consultant: "Sohail Ahmed Associates", year: undefined, completionOrder: undefined, image: img("gulberg-mall-and-signature-living-up", 1280, 913) },
   // source: company profile p.13
   { slug: "mukhtar-a-sheikh-memorial-welfare-hospital", name: "500 Bed Mukhtar A. Sheikh Memorial Welfare Hospital", sector: H, category: "healthcare", city: "Multan", client: "MASWMH", consultant: "NESPAK", civilContractor: "Banu Mukhtar Constructor Private Limited", stats: [{ value: "500", label: "Beds" }], year: undefined, completionOrder: undefined, image: img("mukhtar-a-sheikh-memorial-welfare-hospital-hd", 1920, 1153) },
   // source: company profile p.15
@@ -56,11 +56,11 @@ const list: Project[] = [
   // source: company profile p.22
   { slug: "the-garden-residencia", name: "The Garden Residencia", sector: R, category: "residential", client: "Arctec Design Consultant", consultant: "Sohail Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("the-garden-residencia-hd", 1600, 844) },
   // source: company profile p.9
-  { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, category: "mixed-use", city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("mall-of-sargodha-hd", 1600, 840) },
+  { slug: "mall-of-sargodha", name: "Mall of Sargodha", sector: C, category: "retail-hospitality", city: "Sargodha", client: "Capital Builder", consultant: "Rahim Associate", year: undefined, completionOrder: undefined, illustrative: true, image: img("mall-of-sargodha-hd", 1600, 840) },
   // source: company profile p.10
-  { slug: "d4-mall-gulberg", name: "D4 Mall Gulberg", sector: C, category: "mixed-use", city: "Islamabad", area: "Gulberg", client: "D4 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
+  { slug: "d4-mall-gulberg", name: "D4 Mall Gulberg", sector: C, category: "retail-hospitality", city: "Islamabad", area: "Gulberg", client: "D4 Mall", consultant: "HM Consultant", year: undefined, completionOrder: undefined, photoCredit: { text: "Image: Zameen.com" }, image: img("d8-mall-gulberg-hd", 1600, 694) },
   // source: company profile p.10
-  { slug: "elanza-mall", name: "Elanza Mall", sector: C, category: "mixed-use", city: "Islamabad", area: "Gulberg", client: "Elanza Mall", consultant: "UPDL", year: undefined, completionOrder: undefined, illustrative: true, image: img("elanza-mall-hd", 1600, 840) },
+  { slug: "elanza-mall", name: "Elanza Mall", sector: C, category: "retail-hospitality", city: "Islamabad", area: "Gulberg", client: "Elanza Mall", consultant: "UPDL", year: undefined, completionOrder: undefined, illustrative: true, image: img("elanza-mall-hd", 1600, 840) },
   // source: company profile p.15
   { slug: "prime-minister-house-conference-hall-and-office-block", name: "Conference Hall and Office Block at Prime Minister House", sector: I, category: "government-diplomatic", city: "Islamabad", client: "PWD", consultant: "NESPAK", civilContractor: "Ch. Mubarak", year: undefined, completionOrder: undefined, illustrative: true, image: img("prime-minister-house-conference-hall-and-office-block-hd", 1600, 843) },
   // source: company profile p.25
