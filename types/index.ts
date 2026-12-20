@@ -183,4 +183,4 @@ export interface NavItem extends NavLink {
   children?: NavLink[];
 }
 
-export type ProjectCategory = "healthcare" | "retail-hospitality" | "commercial-corporate" | "residential" | "government-diplomatic" | "education";
+export type ProjectCategory = "healthcare" | "malls-retail" | "commercial-corporate" | "residential" | "government-diplomatic" | "education";
